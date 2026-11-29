@@ -70,13 +70,20 @@ def motion(t):
 class Renderer:
     def __init__(self, w, h):
         self.w, self.h = w, h
-        self.s = h / 1080.0
-        half = h / 2.0
+        short = min(w, h)                          # Maßstab: kurze Bildseite (1080 = Referenz)
+        self.s = short / 1080.0
+        half = short / 2.0
         ys, xs = np.mgrid[0:h, 0:w].astype(np.float32)
-        self.px = (xs + 0.5 - w / 2) / half
-        self.py = (ys + 0.5 - h / 2) / half
+        sx = (xs + 0.5 - w / 2) / half
+        sy = (ys + 0.5 - h / 2) / half
+        if h > w:
+            # Hochformat (z. B. 9:16): die Querformat-Szene um 90° gedreht, damit
+            # Wölbung und Hauptbewegung entlang der langen Seite laufen
+            self.px, self.py = sy, -sx
+        else:
+            self.px, self.py = sx, sy
         # elliptische Vignette wie beim Vorbild: Mitte hell, Ecken fast schwarz
-        e = np.sqrt((self.px / (w / h)) ** 2 + self.py ** 2)
+        e = np.sqrt((self.px / (max(w, h) / short)) ** 2 + self.py ** 2)
         self.vig = np.exp(-0.85 * e ** 2.4).astype(np.float32)[..., None]
         self.center = np.exp(-(self.px ** 2 + self.py ** 2) / 0.55).astype(np.float32)[..., None]
         # statisches Dither-Rauschen gegen Farbstufen im dunklen Verlauf
@@ -168,25 +175,30 @@ def main():
     ap.add_argument("--seconds", type=float, default=DURATION)
     ap.add_argument("--crf", type=int, default=17)
     ap.add_argument("--blur", type=int, default=4, help="Zwischenbilder für Bewegungsunschärfe (1 = aus)")
-    ap.add_argument("--preview", action="store_true", help="960x540, 10 s, nach build/")
+    ap.add_argument("--hochformat", action="store_true", help="9:16 (1080x1920) statt 16:9")
+    ap.add_argument("--preview", action="store_true", help="halbe Auflösung, 10 s, nach build/")
     ap.add_argument("--still", type=float, help="nur ein Einzelbild bei dieser Zeit (s) als PNG")
     ap.add_argument("--out", type=Path)
     ap.add_argument("--jobs", type=int, default=mp.cpu_count())
     args = ap.parse_args()
 
+    suffix = ""
+    if args.hochformat:
+        args.width, args.height = 1080, 1920
+        suffix = "_9x16"
     if args.preview:
-        args.width, args.height, args.seconds = 960, 540, 10.0
+        args.width, args.height, args.seconds = args.width // 2, args.height // 2, 10.0
 
     if args.still is not None:
         from PIL import Image
-        out = args.out or HERE / "build" / f"still_{args.still:05.2f}s.png"
+        out = args.out or HERE / "build" / f"still{suffix}_{args.still:05.2f}s.png"
         out.parent.mkdir(parents=True, exist_ok=True)
         Image.fromarray(Renderer(args.width, args.height).frame(args.still, args.fps, args.blur)).save(out)
         print(out)
         return
 
-    out = args.out or (HERE / "build" / "preview.mp4" if args.preview
-                       else HERE / "output" / "lila_gitter_hintergrund_50s.mp4")
+    out = args.out or (HERE / "build" / f"preview{suffix}.mp4" if args.preview
+                       else HERE / "output" / f"lila_gitter_hintergrund_50s{suffix}.mp4")
     out.parent.mkdir(parents=True, exist_ok=True)
     n = int(round(args.seconds * args.fps))
     times = [i / args.fps for i in range(n)]
