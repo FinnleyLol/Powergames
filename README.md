@@ -57,5 +57,6 @@ cd fiiller-video && python make_video.py
 | [Was auf dem Mond liegt](tiktok-mond/) | Deutsch, Fun Fact/Weltraum: Golfbälle, Familienfoto, 96 Beutel, Fußabdrücke für Millionen Jahre | 30 s |
 | [Geld stinkt nicht](tiktok-rom/) | Deutsch, Geschichte/Geld: Urin im alten Rom, Vespasians Steuer, „Pecunia non olet“ | 30 s |
 | [Krähen merken sich Gesichter](tiktok-kraehen/) | Deutsch, Story/Tiere: Masken-Experiment, Krähen bringen es sich gegenseitig bei | 30 s |
+| [Der Mona-Lisa-Diebstahl](tiktok-monalisa/) | Deutsch, Story/Geschichte: Louvre 1911, zwei Jahre verschwunden, Festnahme in Florenz, erste Doku-Motion-Graphics | 1:30 |
 
 The host of the shorts is the green character in [`character/`](character/) (poses: `serious`, `thinking`, `thumbsup`, with transparent backgrounds).
