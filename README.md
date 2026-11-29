@@ -55,5 +55,6 @@ cd fiiller-video && python make_video.py
 | [Napoleon war gar nicht klein](tiktok-napoleon/) | Deutsch, Geschichte/Mythos: 168 cm, französische vs. englische Zoll, Karikaturen, große Garde | 30 s |
 | [Der erste Computer-Bug](tiktok-bug/) | Deutsch, Story/Technik: 1947, Motte in Schalter 70, eingeklebt ins Logbuch | 30 s |
 | [Was auf dem Mond liegt](tiktok-mond/) | Deutsch, Fun Fact/Weltraum: Golfbälle, Familienfoto, 96 Beutel, Fußabdrücke für Millionen Jahre | 30 s |
+| [Geld stinkt nicht](tiktok-rom/) | Deutsch, Geschichte/Geld: Urin im alten Rom, Vespasians Steuer, „Pecunia non olet“ | 30 s |
 
 The host of the shorts is the green character in [`character/`](character/) (poses: `serious`, `thinking`, `thumbsup`, with transparent backgrounds).
