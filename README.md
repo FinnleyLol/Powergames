@@ -18,6 +18,12 @@ Lernvideos für Deutschsprachige, die Türkisch lernen, mit türkischer Aussprac
 | [Meslekler – Berufe](meslek-video/) | 40 Berufe, Endung *-cı* (*postacı*), „ich bin …“ (*öğretmenim*), Sätze über die Arbeit | ca. 10 min |
 | [Günler ve Aylar – Wochentage & Monate](takvim-video/) | 12 Monate, 7 Wochentage, Kalender-Wörter, Merkhilfen (*Pazartesi*), Jahreszeiten, *pazartesi günü* (am Montag) | ca. 8 min |
 
+## Deutsch lernen – für Türkischsprachige 🇹🇷 → 🇩🇪
+
+| Video | Thema | Länge |
+|---|---|---|
+| [Goethe A2 · Sprechen](a2-sprechen-video/) | Mündliche Prüfung Goethe-Zertifikat A2, Teil 1–3: Fragen zur Person, über sich erzählen, gemeinsam planen · Erklärungen auf Türkisch, Redemittel, Grammatik, Aussprache, Übungen | ca. 61 min |
+
 Die Videos liegen jeweils im Ordner `output/`. Die Wortlisten stehen in den READMEs der Ordner.
 
 ## Technik
@@ -25,6 +31,7 @@ Die Videos liegen jeweils im Ordner `output/`. Die Wortlisten stehen in den READ
 - `lernvideo/engine.py`: gemeinsame Engine mit Stimmen (Piper TTS), optionalem Aussprache-Check (Whisper), Grafik, Szenen und Rendern (ffmpeg)
 - `lernvideo/nouns.py`: Bausteine für Wortkarten-Videos (Karte, Kapitel, Quiz, Übersicht …)
 - `<video>/make_video.py`: Inhalte und Szenen eines Videos
+- `a2-sprechen-video/`: Folien-Video (HTML-Folien mit Playwright gerendert, türkische Erklärstimme + zwei deutsche Stimmen), siehe dortige README
 
 ```bash
 pip install -r requirements.txt
