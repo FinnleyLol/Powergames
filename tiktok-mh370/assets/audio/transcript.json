@@ -1,0 +1,841 @@
+[
+ {
+  "start": 0.0,
+  "end": 4.44,
+  "text": " Stell dir vor, du steigst in ein Flugzeug, das plötzlich spurlos verschwindet.",
+  "words": [
+   {
+    "w": " Stell",
+    "s": 0.0,
+    "e": 0.24
+   },
+   {
+    "w": " dir",
+    "s": 0.24,
+    "e": 0.46
+   },
+   {
+    "w": " vor,",
+    "s": 0.46,
+    "e": 0.74
+   },
+   {
+    "w": " du",
+    "s": 0.9,
+    "e": 1.0
+   },
+   {
+    "w": " steigst",
+    "s": 1.0,
+    "e": 1.4
+   },
+   {
+    "w": " in",
+    "s": 1.4,
+    "e": 1.54
+   },
+   {
+    "w": " ein",
+    "s": 1.54,
+    "e": 1.66
+   },
+   {
+    "w": " Flugzeug,",
+    "s": 1.66,
+    "e": 2.3
+   },
+   {
+    "w": " das",
+    "s": 2.34,
+    "e": 2.56
+   },
+   {
+    "w": " plötzlich",
+    "s": 2.56,
+    "e": 3.04
+   },
+   {
+    "w": " spurlos",
+    "s": 3.04,
+    "e": 3.72
+   },
+   {
+    "w": " verschwindet.",
+    "s": 3.72,
+    "e": 4.44
+   }
+  ]
+ },
+ {
+  "start": 4.5,
+  "end": 6.26,
+  "text": " Genau das ist wirklich passiert!",
+  "words": [
+   {
+    "w": " Genau",
+    "s": 4.5,
+    "e": 5.06
+   },
+   {
+    "w": " das",
+    "s": 5.06,
+    "e": 5.32
+   },
+   {
+    "w": " ist",
+    "s": 5.32,
+    "e": 5.52
+   },
+   {
+    "w": " wirklich",
+    "s": 5.52,
+    "e": 5.82
+   },
+   {
+    "w": " passiert!",
+    "s": 5.82,
+    "e": 6.26
+   }
+  ]
+ },
+ {
+  "start": 6.72,
+  "end": 14.52,
+  "text": " Am 8. März 2014 startet der Flug MH370 mit 239 Menschen an Bord.",
+  "words": [
+   {
+    "w": " Am",
+    "s": 6.72,
+    "e": 7.24
+   },
+   {
+    "w": " 8.",
+    "s": 7.24,
+    "e": 7.46
+   },
+   {
+    "w": " März",
+    "s": 7.68,
+    "e": 8.06
+   },
+   {
+    "w": " 2014",
+    "s": 8.06,
+    "e": 8.82
+   },
+   {
+    "w": " startet",
+    "s": 8.82,
+    "e": 9.84
+   },
+   {
+    "w": " der",
+    "s": 9.84,
+    "e": 9.92
+   },
+   {
+    "w": " Flug",
+    "s": 9.92,
+    "e": 10.2
+   },
+   {
+    "w": " MH370",
+    "s": 10.2,
+    "e": 11.54
+   },
+   {
+    "w": " mit",
+    "s": 11.54,
+    "e": 12.2
+   },
+   {
+    "w": " 239",
+    "s": 12.2,
+    "e": 13.5
+   },
+   {
+    "w": " Menschen",
+    "s": 13.5,
+    "e": 13.88
+   },
+   {
+    "w": " an",
+    "s": 13.88,
+    "e": 14.22
+   },
+   {
+    "w": " Bord.",
+    "s": 14.22,
+    "e": 14.52
+   }
+  ]
+ },
+ {
+  "start": 15.18,
+  "end": 17.22,
+  "text": " Alles scheint völlig normal zu sein.",
+  "words": [
+   {
+    "w": " Alles",
+    "s": 14.96,
+    "e": 15.32
+   },
+   {
+    "w": " scheint",
+    "s": 15.32,
+    "e": 15.72
+   },
+   {
+    "w": " völlig",
+    "s": 15.72,
+    "e": 16.12
+   },
+   {
+    "w": " normal",
+    "s": 16.12,
+    "e": 16.62
+   },
+   {
+    "w": " zu",
+    "s": 16.62,
+    "e": 16.9
+   },
+   {
+    "w": " sein.",
+    "s": 16.9,
+    "e": 17.22
+   }
+  ]
+ },
+ {
+  "start": 17.94,
+  "end": 20.5,
+  "text": " Doch plötzlich bricht der Kontakt ab.",
+  "words": [
+   {
+    "w": " Doch",
+    "s": 17.94,
+    "e": 18.66
+   },
+   {
+    "w": " plötzlich",
+    "s": 18.66,
+    "e": 19.2
+   },
+   {
+    "w": " bricht",
+    "s": 19.2,
+    "e": 19.72
+   },
+   {
+    "w": " der",
+    "s": 19.72,
+    "e": 19.82
+   },
+   {
+    "w": " Kontakt",
+    "s": 19.82,
+    "e": 20.1
+   },
+   {
+    "w": " ab.",
+    "s": 20.1,
+    "e": 20.5
+   }
+  ]
+ },
+ {
+  "start": 20.6,
+  "end": 23.44,
+  "text": " Das Flugzeug verschwindet vom zivilen Radar.",
+  "words": [
+   {
+    "w": " Das",
+    "s": 20.6,
+    "e": 21.04
+   },
+   {
+    "w": " Flugzeug",
+    "s": 21.04,
+    "e": 21.62
+   },
+   {
+    "w": " verschwindet",
+    "s": 21.62,
+    "e": 22.28
+   },
+   {
+    "w": " vom",
+    "s": 22.28,
+    "e": 22.42
+   },
+   {
+    "w": " zivilen",
+    "s": 22.42,
+    "e": 23.04
+   },
+   {
+    "w": " Radar.",
+    "s": 23.04,
+    "e": 23.44
+   }
+  ]
+ },
+ {
+  "start": 24.3,
+  "end": 29.52,
+  "text": " Satellitendaten zeigen jedoch, dass die Maschine wahrscheinlich noch mehrere Stunden weiter geflogen ist.",
+  "words": [
+   {
+    "w": " Satellitendaten",
+    "s": 24.3,
+    "e": 25.02
+   },
+   {
+    "w": " zeigen",
+    "s": 25.02,
+    "e": 25.36
+   },
+   {
+    "w": " jedoch,",
+    "s": 25.36,
+    "e": 25.7
+   },
+   {
+    "w": " dass",
+    "s": 25.9,
+    "e": 26.12
+   },
+   {
+    "w": " die",
+    "s": 26.12,
+    "e": 26.24
+   },
+   {
+    "w": " Maschine",
+    "s": 26.24,
+    "e": 26.66
+   },
+   {
+    "w": " wahrscheinlich",
+    "s": 26.66,
+    "e": 26.98
+   },
+   {
+    "w": " noch",
+    "s": 26.98,
+    "e": 27.38
+   },
+   {
+    "w": " mehrere",
+    "s": 27.38,
+    "e": 27.82
+   },
+   {
+    "w": " Stunden",
+    "s": 27.82,
+    "e": 28.24
+   },
+   {
+    "w": " weiter",
+    "s": 28.24,
+    "e": 28.68
+   },
+   {
+    "w": " geflogen",
+    "s": 28.68,
+    "e": 29.2
+   },
+   {
+    "w": " ist.",
+    "s": 29.2,
+    "e": 29.52
+   }
+  ]
+ },
+ {
+  "start": 30.0,
+  "end": 32.6,
+  "text": " Niemand weiß genau, was an Bord passiert ist.",
+  "words": [
+   {
+    "w": " Niemand",
+    "s": 30.0,
+    "e": 30.38
+   },
+   {
+    "w": " weiß",
+    "s": 30.38,
+    "e": 30.68
+   },
+   {
+    "w": " genau,",
+    "s": 30.68,
+    "e": 31.08
+   },
+   {
+    "w": " was",
+    "s": 31.26,
+    "e": 31.44
+   },
+   {
+    "w": " an",
+    "s": 31.44,
+    "e": 31.64
+   },
+   {
+    "w": " Bord",
+    "s": 31.64,
+    "e": 31.9
+   },
+   {
+    "w": " passiert",
+    "s": 31.9,
+    "e": 32.18
+   },
+   {
+    "w": " ist.",
+    "s": 32.18,
+    "e": 32.6
+   }
+  ]
+ },
+ {
+  "start": 33.4,
+  "end": 36.42,
+  "text": " Eine der größten Suchaktionen der Geschichte beginnt.",
+  "words": [
+   {
+    "w": " Eine",
+    "s": 33.07,
+    "e": 33.5
+   },
+   {
+    "w": " der",
+    "s": 33.5,
+    "e": 33.68
+   },
+   {
+    "w": " größten",
+    "s": 33.68,
+    "e": 34.3
+   },
+   {
+    "w": " Suchaktionen",
+    "s": 34.3,
+    "e": 35.14
+   },
+   {
+    "w": " der",
+    "s": 35.14,
+    "e": 35.38
+   },
+   {
+    "w": " Geschichte",
+    "s": 35.38,
+    "e": 35.7
+   },
+   {
+    "w": " beginnt.",
+    "s": 35.7,
+    "e": 36.42
+   }
+  ]
+ },
+ {
+  "start": 37.0,
+  "end": 43.5,
+  "text": " Schiffe, Flugzeuge und Unterwasserroboter durchsuchen tausende Quadratkilometer des Indischen Ozeans.",
+  "words": [
+   {
+    "w": " Schiffe,",
+    "s": 36.89,
+    "e": 37.32
+   },
+   {
+    "w": " Flugzeuge",
+    "s": 37.38,
+    "e": 38.18
+   },
+   {
+    "w": " und",
+    "s": 38.18,
+    "e": 38.5
+   },
+   {
+    "w": " Unterwasserroboter",
+    "s": 38.5,
+    "e": 39.64
+   },
+   {
+    "w": " durchsuchen",
+    "s": 39.64,
+    "e": 40.5
+   },
+   {
+    "w": " tausende",
+    "s": 40.5,
+    "e": 41.06
+   },
+   {
+    "w": " Quadratkilometer",
+    "s": 41.06,
+    "e": 42.08
+   },
+   {
+    "w": " des",
+    "s": 42.08,
+    "e": 42.32
+   },
+   {
+    "w": " Indischen",
+    "s": 42.32,
+    "e": 42.82
+   },
+   {
+    "w": " Ozeans.",
+    "s": 42.82,
+    "e": 43.5
+   }
+  ]
+ },
+ {
+  "start": 44.22,
+  "end": 48.34,
+  "text": " Monate später werden einzelne Wrackteile an verschiedenen Küsten entdeckt.",
+  "words": [
+   {
+    "w": " Monate",
+    "s": 43.99,
+    "e": 44.42
+   },
+   {
+    "w": " später",
+    "s": 44.42,
+    "e": 44.8
+   },
+   {
+    "w": " werden",
+    "s": 44.8,
+    "e": 45.36
+   },
+   {
+    "w": " einzelne",
+    "s": 45.36,
+    "e": 46.02
+   },
+   {
+    "w": " Wrackteile",
+    "s": 46.02,
+    "e": 46.64
+   },
+   {
+    "w": " an",
+    "s": 46.64,
+    "e": 46.8
+   },
+   {
+    "w": " verschiedenen",
+    "s": 46.8,
+    "e": 47.2
+   },
+   {
+    "w": " Küsten",
+    "s": 47.2,
+    "e": 47.84
+   },
+   {
+    "w": " entdeckt.",
+    "s": 47.84,
+    "e": 48.34
+   }
+  ]
+ },
+ {
+  "start": 48.44,
+  "end": 50.88,
+  "text": " Doch das Hauptwrack bleibt verschollen.",
+  "words": [
+   {
+    "w": " Doch",
+    "s": 48.44,
+    "e": 48.96
+   },
+   {
+    "w": " das",
+    "s": 48.96,
+    "e": 49.12
+   },
+   {
+    "w": " Hauptwrack",
+    "s": 49.12,
+    "e": 49.82
+   },
+   {
+    "w": " bleibt",
+    "s": 49.82,
+    "e": 50.26
+   },
+   {
+    "w": " verschollen.",
+    "s": 50.26,
+    "e": 50.88
+   }
+  ]
+ },
+ {
+  "start": 51.1,
+  "end": 55.64,
+  "text": " War es ein technischer Defekt oder eine absichtliche Kursänderung?",
+  "words": [
+   {
+    "w": " War",
+    "s": 51.1,
+    "e": 51.68
+   },
+   {
+    "w": " es",
+    "s": 51.68,
+    "e": 51.86
+   },
+   {
+    "w": " ein",
+    "s": 51.86,
+    "e": 52.06
+   },
+   {
+    "w": " technischer",
+    "s": 52.06,
+    "e": 52.68
+   },
+   {
+    "w": " Defekt",
+    "s": 52.68,
+    "e": 53.2
+   },
+   {
+    "w": " oder",
+    "s": 53.2,
+    "e": 53.64
+   },
+   {
+    "w": " eine",
+    "s": 53.64,
+    "e": 53.94
+   },
+   {
+    "w": " absichtliche",
+    "s": 53.94,
+    "e": 54.74
+   },
+   {
+    "w": " Kursänderung?",
+    "s": 54.74,
+    "e": 55.64
+   }
+  ]
+ },
+ {
+  "start": 55.86,
+  "end": 57.9,
+  "text": " Zahlreiche Theorien entstehen.",
+  "words": [
+   {
+    "w": " Zahlreiche",
+    "s": 55.86,
+    "e": 56.72
+   },
+   {
+    "w": " Theorien",
+    "s": 56.72,
+    "e": 57.24
+   },
+   {
+    "w": " entstehen.",
+    "s": 57.24,
+    "e": 57.9
+   }
+  ]
+ },
+ {
+  "start": 57.94,
+  "end": 60.86,
+  "text": " Doch keine kann das Verschwinden vollständig erklären.",
+  "words": [
+   {
+    "w": " Doch",
+    "s": 57.94,
+    "e": 58.34
+   },
+   {
+    "w": " keine",
+    "s": 58.38,
+    "e": 58.76
+   },
+   {
+    "w": " kann",
+    "s": 58.78,
+    "e": 59.02
+   },
+   {
+    "w": " das",
+    "s": 59.04,
+    "e": 59.22
+   },
+   {
+    "w": " Verschwinden",
+    "s": 59.24,
+    "e": 59.76
+   },
+   {
+    "w": " vollständig",
+    "s": 59.8,
+    "e": 60.62
+   },
+   {
+    "w": " erklären.",
+    "s": 60.64,
+    "e": 60.86
+   }
+  ]
+ },
+ {
+  "start": 62.34,
+  "end": 66.98,
+  "text": " 239 Menschen steigen in ein Flugzeug, das niemals sein Ziel erreicht.",
+  "words": [
+   {
+    "w": " 239",
+    "s": 62.34,
+    "e": 63.04
+   },
+   {
+    "w": " Menschen",
+    "s": 63.04,
+    "e": 63.5
+   },
+   {
+    "w": " steigen",
+    "s": 63.5,
+    "e": 64.24
+   },
+   {
+    "w": " in",
+    "s": 64.24,
+    "e": 64.36
+   },
+   {
+    "w": " ein",
+    "s": 64.36,
+    "e": 64.52
+   },
+   {
+    "w": " Flugzeug,",
+    "s": 64.52,
+    "e": 65.16
+   },
+   {
+    "w": " das",
+    "s": 65.22,
+    "e": 65.48
+   },
+   {
+    "w": " niemals",
+    "s": 65.48,
+    "e": 66.16
+   },
+   {
+    "w": " sein",
+    "s": 66.16,
+    "e": 66.34
+   },
+   {
+    "w": " Ziel",
+    "s": 66.34,
+    "e": 66.68
+   },
+   {
+    "w": " erreicht.",
+    "s": 66.68,
+    "e": 66.98
+   }
+  ]
+ },
+ {
+  "start": 67.36,
+  "end": 73.76,
+  "text": " Was damals wirklich an Bord geschah, bleibt eines der größten ungelösten Rätsel der Luftfahrtgeschichte.",
+  "words": [
+   {
+    "w": " Was",
+    "s": 67.36,
+    "e": 67.88
+   },
+   {
+    "w": " damals",
+    "s": 67.88,
+    "e": 68.18
+   },
+   {
+    "w": " wirklich",
+    "s": 68.18,
+    "e": 68.56
+   },
+   {
+    "w": " an",
+    "s": 68.56,
+    "e": 68.9
+   },
+   {
+    "w": " Bord",
+    "s": 68.9,
+    "e": 69.2
+   },
+   {
+    "w": " geschah,",
+    "s": 69.2,
+    "e": 69.68
+   },
+   {
+    "w": " bleibt",
+    "s": 69.68,
+    "e": 70.06
+   },
+   {
+    "w": " eines",
+    "s": 70.06,
+    "e": 70.4
+   },
+   {
+    "w": " der",
+    "s": 70.4,
+    "e": 70.64
+   },
+   {
+    "w": " größten",
+    "s": 70.64,
+    "e": 71.28
+   },
+   {
+    "w": " ungelösten",
+    "s": 71.28,
+    "e": 72.06
+   },
+   {
+    "w": " Rätsel",
+    "s": 72.06,
+    "e": 72.56
+   },
+   {
+    "w": " der",
+    "s": 72.56,
+    "e": 72.74
+   },
+   {
+    "w": " Luftfahrtgeschichte.",
+    "s": 72.74,
+    "e": 73.76
+   }
+  ]
+ }
+]
