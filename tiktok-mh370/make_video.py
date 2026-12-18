@@ -1775,12 +1775,16 @@ def render_video(t0, t1, out_path, audio=None, workers=4):
     silent = os.path.join(BUILD, "video_silent.mp4")
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", lst, "-c", "copy", silent],
                    check=True)
+    # Endfassung: Filmkorn frisst bei CRF 17 ~35 Mbit/s -> auf ~9 Mbit/s begrenzen (≈85 MB, TikTok-tauglich)
+    venc = ["-c:v", "libx264", "-preset", "slow", "-crf", "21", "-maxrate", "9M", "-bufsize", "18M",
+            "-pix_fmt", "yuv420p", "-profile:v", "high", "-level", "4.2"]
     if audio:
         subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, "-ss", str(t0), "-t", str(t1 - t0), "-i",
-                        audio, "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "256k",
+                        audio, "-map", "0:v", "-map", "1:a", *venc, "-c:a", "aac", "-b:a", "192k", "-ar", "48000",
                         "-shortest", "-movflags", "+faststart", out_path], check=True)
     else:
-        os.replace(silent, out_path)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", silent, *venc, "-movflags", "+faststart",
+                        out_path], check=True)
     print("fertig:", out_path)
 
 
