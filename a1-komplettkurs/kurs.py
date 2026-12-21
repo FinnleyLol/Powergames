@@ -891,8 +891,14 @@ class ReviewSlide(Slide):
                 d.rounded_rectangle([x + 6, y + 4, x + cw - 6, y + rh - 4], 20, fill=RED_SOFT)
             base = "tr" if i == state else "trk"
             size = int(min(40, rh * 0.42))
-            fit_rich(g, f"«{w.tr}»  ·  {w.de}", size, cw - 60, tr_style=base, base="mut").draw(
-                f, x + 30, y + rh / 2 - size * 0.72)
+            txt = f"«{w.tr}»  ·  {w.de}"
+            r = fit_rich(g, txt, size, cw - 60, tr_style=base, base="mut")
+            if r.size < size * 0.8 and rh >= 80:  # zu lang für eine Zeile → zwei Zeilen
+                r2 = fit_rich(g, txt, int(size * 0.8), cw - 60, tr_style=base, base="mut", max_lines=2, min_size=20)
+                if r2.nlines <= 2 and r2.h <= rh - 8 and r2.size > r.size:
+                    r2.draw(f, x + 30, y + rh / 2 - r2.h / 2)
+                    continue
+            r.draw(f, x + 30, y + rh / 2 - size * 0.72)
 
 
 # ------------------------------- Tabelle ----------------------------------------------
@@ -1089,19 +1095,34 @@ class DialogSlide(Slide):
 
 
 def paginate_dialog(g, lines, avail=BOTTOM - 268):
-    pages, cur, h = [], [], 0
+    """Zeilen auf Seiten verteilen – so gleichmäßig wie möglich (keine Seite mit nur einer Zeile am Ende)."""
+    hs = []
     for ln in lines:
         trr = Rich(g, ln[1], 40, 1080, base="trk")
         der = Rich(g, ln[2], 29, 1080, base="mut")
-        bh = max(50 + trr.h + der.h + 10 + 26, 130) + 18
-        if cur and h + bh > avail:
+        hs.append(max(50 + trr.h + der.h + 10 + 26, 130) + 18)
+
+    def split(limit):
+        pages, cur, h = [], [], 0
+        for ln, bh in zip(lines, hs):
+            if cur and h + bh > limit:
+                pages.append(cur)
+                cur, h = [], 0
+            cur.append(ln)
+            h += bh
+        if cur:
             pages.append(cur)
-            cur, h = [], 0
-        cur.append(ln)
-        h += bh
-    if cur:
-        pages.append(cur)
-    return pages
+        return pages
+
+    pages = split(avail)
+    lo, hi = max(hs), avail  # kleinstes Seitenlimit mit gleich vielen Seiten suchen
+    while hi - lo > 4:
+        mid = (lo + hi) / 2
+        if len(split(mid)) <= len(pages):
+            hi = mid
+        else:
+            lo = mid
+    return split(hi)
 
 
 # ------------------------------- Übung / Quiz -----------------------------------------
@@ -1156,11 +1177,15 @@ class QuizSlide(Slide):
         tag = Rich(g, f"Übung {self.num} / {self.total}", 32, base="w")
         rbox(f, W / 2 - tag.w / 2 - 34, 186, tag.w + 68, 62, r=31, fill=TEAL, shadow=False)
         tag.draw(f, W / 2, 186 + 31 - tag.asc * 0.62, align="center")
-        ins = fit_rich(g, self.instr, 42, 1600, align="center", max_lines=2, base="mut")
-        ins.draw(f, W / 2, 285, align="center")
-        y = 285 + ins.h + 40
-        base = {"de": "tr", "fill": "mut"}.get(self.kind, "b")
-        pr = fit_rich(g, self.prompt, 84, 1640, align="center", max_lines=2, base=base, min_size=44)
+        if self.prompt.strip():
+            ins = fit_rich(g, self.instr, 42, 1600, align="center", max_lines=2, base="mut")
+            ins.draw(f, W / 2, 285, align="center")
+            y = 285 + ins.h + 40
+            base = {"de": "tr", "fill": "mut"}.get(self.kind, "b")
+            pr = fit_rich(g, self.prompt, 84, 1640, align="center", max_lines=2, base=base, min_size=44)
+        else:  # nur eine Frage (z. B. „ohne Zucker“ heißt:) → sie selbst steht groß im Kasten
+            y = 300
+            pr = fit_rich(g, self.instr, 64, 1640, align="center", max_lines=2, base="b", min_size=40)
         rbox(f, W / 2 - min(1700, pr.w + 140) / 2, y - 10, min(1700, pr.w + 140), pr.h + 60, r=34, fill=WHITE,
              alpha=26)
         pr.draw(f, W / 2, y + 20, align="center")
@@ -1185,7 +1210,7 @@ class QuizSlide(Slide):
             y += 140
         if state >= 1:
             a = fit_rich(g, self.answer, 64, 1500, align="center", max_lines=2,
-                         base="tr" if self.kind != "de" else "b", min_size=36)
+                         base="b" if self.kind in ("de", "mc") else "tr", min_size=36)  # mc: Türkisch steht in «»
             ex = None
             if self.explain:
                 etext = self.explain[0] if isinstance(self.explain, tuple) else self.explain

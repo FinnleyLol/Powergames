@@ -143,8 +143,8 @@ def build(K, num):
         de("Babam emekli.", "Mein Vater ist Rentner."),
         mc("Gitarre spielen heißt:", "", ["«gitar oynamak»", "«gitar çalmak»", "«gitar yapmak»"], 1,
            explain="Instrumente: «çalmak»"),
-        mc("Was ist ein «kitapçı»?", "", ["eine Bibliothek", "ein Buchhändler / eine Buchhandlung", "ein Lehrer"],
-           1, answer="ein Buchhändler / eine Buchhandlung",
+        mc("Was ist ein «kitapçı»?", "", ["eine Bibliothek", "ein Buchhändler", "ein Lehrer"],
+           1, answer="ein Buchhändler (auch: die Buchhandlung)",
            answer_say="Ein «kitapçı» ist ein Buchhändler oder eine Buchhandlung."),
     ])
     L.summary([
