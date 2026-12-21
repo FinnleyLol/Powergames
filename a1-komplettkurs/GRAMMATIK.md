@@ -52,7 +52,7 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - Türkisch wird seit 1928 mit **lateinischen Buchstaben** geschrieben – und man spricht fast genau so, wie man schreibt.
 - Es gibt **keine Artikel** (kein der, die, das) und **kein grammatisches Geschlecht**: *o* heißt er, sie und es.
-- *Ben Türkçe öğreniyorum.* – Ich lerne Türkisch. (wörtlich: Ich Türkisch lerne.)
+- *Ben Türkçe öğreniyorum.* → Ich lerne Türkisch. (wörtlich: Ich Türkisch lerne.)
 - Das **Verb** steht am **Ende** des Satzes.
 - Türkisch ist eine **Baukasten-Sprache**: Man hängt Endungen nacheinander an das Wort.
 
@@ -94,13 +94,13 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 - Meist wird die **letzte Silbe** betont: *kitap* (Buch) → *kitaplar* (Bücher).
 - Es gibt Ausnahmen, z. B. viele Ortsnamen wie *Ankara*. Hör genau hin und sprich nach.
 - Doppelte Konsonanten werden **länger** gesprochen – das kann die Bedeutung ändern:
-- *elli – eli* – fünfzig – seine Hand
+- *elli – eli* → fünfzig – seine Hand
 - Jeder Buchstabe wird gesprochen – auch das **h** und das **e** am Wortende: *sabah*, *anne*.
 
 ### Zungenbrecher zum Üben
 
-- *Kartal kalkar, dal sarkar; dal sarkar, kartal kalkar.* – Der Adler fliegt auf, der Ast hängt herab; der Ast hängt herab, der Adler fliegt auf.
-- *Şu köşe yaz köşesi, şu köşe kış köşesi.* – Diese Ecke ist die Sommerecke, jene Ecke die Winterecke.
+- *Kartal kalkar, dal sarkar; dal sarkar, kartal kalkar.* → Der Adler fliegt auf, der Ast hängt herab; der Ast hängt herab, der Adler fliegt auf.
+- *Şu köşe yaz köşesi, şu köşe kış köşesi.* → Diese Ecke ist die Sommerecke, jene Ecke die Winterecke.
 > Sprich die Zungenbrecher erst langsam, dann immer schneller!
 
 ### Zusammenfassung
@@ -164,33 +164,33 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 - Die harten (stimmlosen) Konsonanten sind: **f, s, t, k, ç, ş, h, p**.
 > Eselsbrücke: *FıSTıKÇı ŞaHaP* – Schahap, der Pistazienverkäufer.
 - Nach diesen Buchstaben wird das **d** einer Endung zu **t** und **c** zu **ç**:
-- *evde  –  kitapta* – im Haus  –  im Buch
+- *evde  –  kitapta* → im Haus  –  im Buch
 
 ### Harte Konsonanten: d wird zu t (Forts.)
 
-- *Almanca  –  Türkçe* – Deutsch  –  Türkisch
+- *Almanca  –  Türkçe* → Deutsch  –  Türkisch
 
 ### Weiche Konsonanten: k wird zu ğ
 
 - Endet ein Wort auf **p, ç, t, k** und kommt eine Endung mit Vokal dazu, wird der Konsonant oft weich:
 - **p → b   ·   ç → c   ·   t → d   ·   k → ğ**
-- *kitap → kitabım* – das Buch → mein Buch
+- *kitap → kitabım* → das Buch → mein Buch
 
 ### Weiche Konsonanten: k wird zu ğ (Forts.)
 
-- *çocuk → çocuğum* – das Kind → mein Kind
-- *ağaç → ağacı* – der Baum → sein Baum
+- *çocuk → çocuğum* → das Kind → mein Kind
+- *ağaç → ağacı* → der Baum → sein Baum
 > Kurze Wörter mit nur einer Silbe bleiben meist hart: *top* → *topu*, *saç* → *saçım*.
 
 ### Bindebuchstaben: y, n, s
 
 - Zwei Vokale treffen nicht gern aufeinander. Dann kommt ein **Bindebuchstabe** dazwischen:
-- *Ben öğrenciyim.* – Ich bin Schüler.
-- *arabası* – sein Auto
+- *Ben öğrenciyim.* → Ich bin Schüler.
+- *arabası* → sein Auto
 
 ### Bindebuchstaben: y, n, s (Forts.)
 
-- *arabanın* – des Autos
+- *arabanın* → des Autos
 > Du musst das jetzt nicht auswendig lernen – in jeder Lektion üben wir die Regeln an echten Beispielen.
 
 ### Zusammenfassung
@@ -208,15 +208,15 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - *Hoşça kal* sagt die Person, die **geht**.
 - *Güle güle* sagt die Person, die **bleibt**.
-- *– Hoşça kal! – Güle güle!* – – Tschüss! (ich gehe) – Tschüss! (ich bleibe)
+- *– Hoşça kal! – Güle güle!* → – Tschüss! (ich gehe) – Tschüss! (ich bleibe)
 - *Görüşürüz* passt immer: Wir sehen uns!
 
 ### du oder Sie? – sen und siz
 
 - *sen* = **du** – für Freunde, Familie und Kinder.
 - *siz* = **Sie** (höflich) und **ihr** (mehrere Personen).
-- *Nasılsın?* – Wie geht es dir?
-- *Nasılsınız?* – Wie geht es Ihnen? / Wie geht es euch?
+- *Nasılsın?* → Wie geht es dir?
+- *Nasılsınız?* → Wie geht es Ihnen? / Wie geht es euch?
 
 ### du oder Sie? – sen und siz (Forts.)
 
@@ -312,14 +312,14 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Große Zahlen bilden
 
 - Zahlen werden einfach **hintereinander** gesagt – vom Großen zum Kleinen, wie man sie schreibt.
-- *yirmi beş* – 25 – zwanzig fünf
-- *kırk yedi* – 47 – vierzig sieben
+- *yirmi beş* → 25 – zwanzig fünf
+- *kırk yedi* → 47 – vierzig sieben
 
 ### Große Zahlen bilden (Forts.)
 
-- *yüz on iki* – 112 – hundert zehn zwei
-- *bin dokuz yüz seksen dört* – 1984
-- *iki bin yirmi altı* – 2026
+- *yüz on iki* → 112 – hundert zehn zwei
+- *bin dokuz yüz seksen dört* → 1984
+- *iki bin yirmi altı* → 2026
 
 ### Große Zahlen bilden (Forts.)
 
@@ -364,19 +364,19 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - Für Ja-Nein-Fragen gibt es das Fragewort **mi** – nach der großen Vokalharmonie: *mi, mı, mu, mü*.
 - *mi* wird **getrennt** geschrieben und steht **hinter** dem Wort, nach dem man fragt.
-- *Bu çay mı?* – Ist das Tee?
+- *Bu çay mı?* → Ist das Tee?
 
 ### Ja-Nein-Fragen mit mi (Forts.)
 
-- *O öğretmen mi?* – Ist er Lehrer?
-- *Hava soğuk mu?* – Ist es kalt?
-- *Ev büyük mü?* – Ist das Haus groß?
+- *O öğretmen mi?* → Ist er Lehrer?
+- *Hava soğuk mu?* → Ist es kalt?
+- *Ev büyük mü?* → Ist das Haus groß?
 
 ### mi verschiebt die Frage
 
-- *Ali mi bugün geliyor?* – Kommt ALI heute? (oder jemand anderes?)
-- *Ali bugün mü geliyor?* – Kommt Ali HEUTE? (oder an einem anderen Tag?)
-- *Ali bugün geliyor mu?* – Kommt Ali heute? (ja oder nein?)
+- *Ali mi bugün geliyor?* → Kommt ALI heute? (oder jemand anderes?)
+- *Ali bugün mü geliyor?* → Kommt Ali HEUTE? (oder an einem anderen Tag?)
+- *Ali bugün geliyor mu?* → Kommt Ali heute? (ja oder nein?)
 
 ### mi verschiebt die Frage (Forts.)
 
@@ -410,8 +410,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 ### Frage + verneinte Frage
 
-- *Yorgun değil misin?* – Bist du nicht müde?
-- *Bu senin çantan değil mi?* – Ist das nicht deine Tasche?
+- *Yorgun değil misin?* → Bist du nicht müde?
+- *Bu senin çantan değil mi?* → Ist das nicht deine Tasche?
 - *değil mi?* am Satzende = „nicht wahr?“: *Güzel, değil mi?* = Schön, nicht wahr?
 
 ### Fragen mit Fragewort
@@ -435,44 +435,44 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 - *bu* = dies (hier, nah bei mir)
 - *şu* = das da (etwas weiter weg, oft mit Zeigen)
 - *o* = jenes (weit weg) – *o* heißt auch er, sie, es
-- *Bu ne? – Bu bir kitap.* – Was ist das? – Das ist ein Buch.
+- *Bu ne? – Bu bir kitap.* → Was ist das? – Das ist ein Buch.
 
 ### Dies und das: bu, şu, o (Forts.)
 
-- *Şu ne? – Şu bir kalem.* – Was ist das da? – Das ist ein Stift.
-- *O ne? – O bir kuş.* – Was ist das dort? – Das ist ein Vogel.
+- *Şu ne? – Şu bir kalem.* → Was ist das da? – Das ist ein Stift.
+- *O ne? – O bir kuş.* → Was ist das dort? – Das ist ein Vogel.
 
 ### Kein Artikel – nur bir
 
 - Es gibt **keinen Artikel** wie der, die, das: *kitap* = das Buch / ein Buch / Buch.
 - *bir* heißt „eins“ und auch „ein / eine“: *bir kitap* = ein Buch.
 - Mehrzahl: *bunlar* (diese), *şunlar* (die da), *onlar* (jene / sie)
-- *Bunlar ne? – Bunlar elma.* – Was ist das? – Das sind Äpfel.
+- *Bunlar ne? – Bunlar elma.* → Was ist das? – Das sind Äpfel.
 - Orte: *burada* = hier · *şurada* = da · *orada* = dort
 
 ### Adjektive benutzen
 
 - Das Adjektiv steht **vor** dem Nomen und ändert sich **nie**:
-- *büyük ev  ·  büyük evler* – das große Haus  ·  die großen Häuser
+- *büyük ev  ·  büyük evler* → das große Haus  ·  die großen Häuser
 - Mit „ein“: Adjektiv + **bir** + Nomen
-- *büyük bir ev* – ein großes Haus
+- *büyük bir ev* → ein großes Haus
 
 ### Adjektive benutzen (Forts.)
 
 - Als Aussage steht das Adjektiv am **Ende**:
-- *Ev büyük.* – Das Haus ist groß.
+- *Ev büyük.* → Das Haus ist groß.
 
 ### Steigern: daha und en
 
 - *daha* = mehr → Komparativ: *daha büyük* = größer
 - *en* = am meisten → Superlativ: *en büyük* = am größten
 - „als“ = Endung **-den / -dan**: *Ankara'dan daha büyük* = größer als Ankara
-- *İstanbul, Ankara'dan daha büyük.* – Istanbul ist größer als Ankara.
+- *İstanbul, Ankara'dan daha büyük.* → Istanbul ist größer als Ankara.
 
 ### Steigern: daha und en (Forts.)
 
-- *Bu, en güzel şehir.* – Das ist die schönste Stadt.
-- *Çay kahveden daha ucuz.* – Tee ist billiger als Kaffee.
+- *Bu, en güzel şehir.* → Das ist die schönste Stadt.
+- *Çay kahveden daha ucuz.* → Tee ist billiger als Kaffee.
 - *çok* = sehr: *çok güzel* · *biraz* = ein bisschen: *biraz soğuk*
 
 ### Zusammenfassung
@@ -524,13 +524,13 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Achtung: Konsonanten werden weich
 
 - Endet ein Wort auf **p, ç, t, k**, wird es vor einem Vokal oft weich:
-- *kitap → kitabım · ağaç → ağacım* – das Buch → mein Buch · der Baum → mein Baum
-- *çocuk → çocuğum · renk → rengim* – das Kind → mein Kind · die Farbe → meine Farbe
+- *kitap → kitabım · ağaç → ağacım* → das Buch → mein Buch · der Baum → mein Baum
+- *çocuk → çocuğum · renk → rengim* → das Kind → mein Kind · die Farbe → meine Farbe
 - Bei manchen Wörtern fällt ein Vokal weg: *oğul → oğlum*, *isim → ismim*
 
 ### Achtung: Konsonanten werden weich (Forts.)
 
-- *Benim ismim Anna. = Benim adım Anna.* – Mein Name ist Anna.
+- *Benim ismim Anna. = Benim adım Anna.* → Mein Name ist Anna.
 
 ### Der Genitiv: Alis Auto
 
@@ -538,11 +538,11 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 - **Ali'nin arabası**
 - Der Besitzer bekommt **-in / -ın / -un / -ün** (nach Vokal: **-nin**).
 - Die Sache bekommt die Endung für „sein / ihr“: **-i / -si**.
-- *annemin adı* – der Name meiner Mutter
+- *annemin adı* → der Name meiner Mutter
 
 ### Der Genitiv: Alis Auto (Forts.)
 
-- *öğretmenin çantası* – die Tasche des Lehrers
+- *öğretmenin çantası* → die Tasche des Lehrers
 
 ### Genitiv: wessen?
 
@@ -561,12 +561,12 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - *kim?* = wer? → *Bu kim?* = Wer ist das?
 - *kimin?* = wessen? → *Bu kimin?* = Wem gehört das?
-- *Bu çanta kimin? – Benim.* – Wem gehört diese Tasche? – Mir.
-- *Bu kimin kitabı? – Ayşe'nin.* – Wessen Buch ist das? – Von *Ayşe*.
+- *Bu çanta kimin? – Benim.* → Wem gehört diese Tasche? – Mir.
+- *Bu kimin kitabı? – Ayşe'nin.* → Wessen Buch ist das? – Von *Ayşe*.
 
 ### Wer? Wessen? (Forts.)
 
-- *Annenin adı ne? – Annemin adı Fatma.* – Wie heißt deine Mutter? – Meine Mutter heißt Fatma.
+- *Annenin adı ne? – Annemin adı Fatma.* → Wie heißt deine Mutter? – Meine Mutter heißt Fatma.
 
 ### Zusammenfassung
 
@@ -582,24 +582,24 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Zwei wichtige Wörter: var und yok
 
 - **var = es gibt  ·  yok = es gibt nicht**
-- *Burada bir banka var.* – Hier gibt es eine Bank.
-- *Burada banka yok.* – Hier gibt es keine Bank.
+- *Burada bir banka var.* → Hier gibt es eine Bank.
+- *Burada banka yok.* → Hier gibt es keine Bank.
 
 ### Zwei wichtige Wörter: var und yok (Forts.)
 
-- *Evde kimse yok.* – Niemand ist zu Hause.
+- *Evde kimse yok.* → Niemand ist zu Hause.
 - *var* und *yok* stehen immer am **Satzende**.
 
 ### „Haben“ auf Türkisch
 
 - Ein Verb „haben“ gibt es **nicht**. Man sagt: „Mein Auto gibt es.“
 - **arabam var = ich habe ein Auto**
-- *Arabam yok.* – Ich habe kein Auto.
-- *Bir kız kardeşim var.* – Ich habe eine Schwester.
+- *Arabam yok.* → Ich habe kein Auto.
+- *Bir kız kardeşim var.* → Ich habe eine Schwester.
 
 ### „Haben“ auf Türkisch (Forts.)
 
-- *Bugün zamanım yok.* – Heute habe ich keine Zeit.
+- *Bugün zamanım yok.* → Heute habe ich keine Zeit.
 - Du brauchst also die **Possessivendung** aus Lektion 8 + *var / yok*.
 
 ### Ich habe … – du hast …
@@ -618,21 +618,21 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Fragen mit var mı? / yok mu?
 
 - Frage: *var mı?* = gibt es? / hast du?
-- *Araban var mı? – Evet, var. / Hayır, yok.* – Hast du ein Auto? – Ja. / Nein.
-- *Burada tuvalet var mı?* – Gibt es hier eine Toilette?
+- *Araban var mı? – Evet, var. / Hayır, yok.* → Hast du ein Auto? – Ja. / Nein.
+- *Burada tuvalet var mı?* → Gibt es hier eine Toilette?
 
 ### Fragen mit var mı? / yok mu? (Forts.)
 
-- *Sorunuz var mı? – Evet, bir sorum var.* – Haben Sie eine Frage? – Ja, ich habe eine Frage.
-- *Kimse yok mu?* – Ist niemand da?
+- *Sorunuz var mı? – Evet, bir sorum var.* → Haben Sie eine Frage? – Ja, ich habe eine Frage.
+- *Kimse yok mu?* → Ist niemand da?
 - Kurze Antwort: nur *Var.* oder *Yok.*
 
 ### Wie viele? – kaç
 
 - *kaç?* = wie viele? – danach steht das Nomen in der **Einzahl**!
 - **iki kardeş – nicht: iki kardeşler**
-- *Kaç kardeşin var? – İki kardeşim var.* – Wie viele Geschwister hast du? – Ich habe zwei.
-- *Kaç tane elma var? – Beş tane.* – Wie viele Äpfel gibt es? – Fünf Stück.
+- *Kaç kardeşin var? – İki kardeşim var.* → Wie viele Geschwister hast du? – Ich habe zwei.
+- *Kaç tane elma var? – Beş tane.* → Wie viele Äpfel gibt es? – Fünf Stück.
 
 ### Wie viele? – kaç (Forts.)
 
@@ -685,8 +685,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Bei mir, bei dir …
 
 - Pronomen + Lokativ: *bende, sende, onda, bizde, sizde, onlarda*
-- *Kalem sende mi? – Evet, bende.* – Hast du den Stift? – Ja, ich habe ihn.
-- *Bu akşam bizdesiniz!* – Heute Abend seid ihr bei uns!
+- *Kalem sende mi? – Evet, bende.* → Hast du den Stift? – Ja, ich habe ihn.
+- *Bu akşam bizdesiniz!* → Heute Abend seid ihr bei uns!
 - *burada* = hier · *şurada* = da · *orada* = dort
 
 ### Wo genau? – Positionen
@@ -700,7 +700,7 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Wie viele Zimmer? – „3+1“
 
 - In Wohnungsanzeigen liest man oft *3+1* = **drei Zimmer + ein Wohnzimmer**.
-- *Evimiz üç artı bir.* – Unsere Wohnung hat drei Zimmer und ein Wohnzimmer.
+- *Evimiz üç artı bir.* → Unsere Wohnung hat drei Zimmer und ein Wohnzimmer.
 - *kiralık* = zu vermieten · *satılık* = zu verkaufen
 - *kira* = die Miete · *oturmak* = wohnen (auch: sitzen) · *taşınmak* = umziehen
 
@@ -717,7 +717,7 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Wochentage benutzen
 
 - „am Montag“ = einfach *Pazartesi* oder *Pazartesi günü*
-- *Cuma günü sinemaya gidiyoruz.* – Am Freitag gehen wir ins Kino.
+- *Cuma günü sinemaya gidiyoruz.* → Am Freitag gehen wir ins Kino.
 - „montags / jeden Montag“ = *her Pazartesi* · „am Wochenende“ = *hafta sonu*
 - Wochentage und Monate schreibt man mit einem **großen** Anfangsbuchstaben.
 
@@ -730,7 +730,7 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 ### Wie spät ist es? – Saat kaç? (Forts.)
 
-- *Saat sabah yedi. · Saat akşam sekiz.* – Es ist sieben Uhr morgens. · Es ist acht Uhr abends.
+- *Saat sabah yedi. · Saat akşam sekiz.* → Es ist sieben Uhr morgens. · Es ist acht Uhr abends.
 
 ### Viertel nach – Viertel vor
 
@@ -767,19 +767,19 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Um wie viel Uhr? – Saat kaçta?
 
 - „um … Uhr“ = Stunde + **-de / -da / -te / -ta**
-- *Saat kaçta? – Saat sekizde.* – Um wie viel Uhr? – Um acht Uhr.
-- *Film saat dokuz buçukta başlıyor.* – Der Film beginnt um halb zehn.
+- *Saat kaçta? – Saat sekizde.* → Um wie viel Uhr? – Um acht Uhr.
+- *Film saat dokuz buçukta başlıyor.* → Der Film beginnt um halb zehn.
 - Mit Vierteln: *üçü çeyrek **geçe*** = um Viertel nach drei · *dörde çeyrek **kala*** = um Viertel vor vier
 
 ### Um wie viel Uhr? – Saat kaçta? (Forts.)
 
-- *Ders onu çeyrek geçe bitiyor.* – Der Unterricht endet um Viertel nach zehn.
+- *Ders onu çeyrek geçe bitiyor.* → Der Unterricht endet um Viertel nach zehn.
 
 ### Das Datum
 
 - Datum: Tag + Monat (+ Jahr): *21 Aralık 2026* = *yirmi bir Aralık iki bin yirmi altı*
-- *Bugün ayın kaçı? – Bugün on beş Mayıs.* – Der Wievielte ist heute? – Heute ist der 15. Mai.
-- *Doğum günün ne zaman? – Üç Mart'ta.* – Wann hast du Geburtstag? – Am dritten März.
+- *Bugün ayın kaçı? – Bugün on beş Mayıs.* → Der Wievielte ist heute? – Heute ist der 15. Mai.
+- *Doğum günün ne zaman? – Üç Mart'ta.* → Wann hast du Geburtstag? – Am dritten März.
 - „im Mai“ = *Mayıs ayında* · „im Jahr 2020“ = *2020'de* (*iki bin yirmide*)
 
 ### Zusammenfassung
@@ -804,7 +804,7 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - Das Präsens zeigt, was **jetzt** passiert – und oft auch, was man **regelmäßig** tut.
 - **Stamm + iyor + Personalendung**
-- *gel + iyor + um → geliyorum* – ich komme / ich komme gerade
+- *gel + iyor + um → geliyorum* → ich komme / ich komme gerade
 - Das **i** folgt der großen Vokalharmonie: *-iyor, -ıyor, -uyor, -üyor*. Das **o** in -yor ändert sich **nie**.
 
 ### Präsens: ich komme, ich mache …
@@ -823,8 +823,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Stamm endet auf einen Vokal
 
 - Endet der Stamm auf **e** oder **a**, fällt dieser Vokal weg:
-- *başla- → başlıyorum · bekle- → bekliyorum* – ich beginne · ich warte
-- *anla- → anlıyorum · söyle- → söylüyorum* – ich verstehe · ich sage
+- *başla- → başlıyorum · bekle- → bekliyorum* → ich beginne · ich warte
+- *anla- → anlıyorum · söyle- → söylüyorum* → ich verstehe · ich sage
 - Endet der Stamm auf **i, ı, u, ü**, kommt nur **-yor** dazu: *oku- → okuyorum*
 
 ### Stamm endet auf einen Vokal (Forts.)
@@ -846,15 +846,15 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Gut zu wissen: Präsens für die Zukunft
 
 - Mit einer Zeitangabe kann -iyor auch die **nahe Zukunft** ausdrücken – wie im Deutschen:
-- *Yarın geliyorum.* – Ich komme morgen.
+- *Yarın geliyorum.* → Ich komme morgen.
 - Bei „er / sie“ in der Mehrzahl lässt man **-ler** oft weg: *Çocuklar oynuyor.*
 
 ### Verneinung: -mi- / -mı- / -mu- / -mü-
 
 - Die Verneinung kommt **direkt nach dem Stamm**: Stamm + **m + i** + yor
 - **gelmiyorum = ich komme nicht**
-- *Anlamıyorum.* – Ich verstehe nicht.
-- *Bilmiyorum.* – Ich weiß es nicht.
+- *Anlamıyorum.* → Ich verstehe nicht.
+- *Bilmiyorum.* → Ich weiß es nicht.
 
 ### Verneinung im Präsens
 
@@ -907,13 +907,13 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - *nereden?* = woher? → Endung **-den / -dan** (hart: **-ten / -tan**)
 - **evden geliyorum  ·  okuldan geliyorum**
-- *Almanya'dan geliyorum.* – Ich komme aus Deutschland.
+- *Almanya'dan geliyorum.* → Ich komme aus Deutschland.
 - von … bis: *-den … -e kadar*
 
 ### Woher? – nereden? (Forts.)
 
-- *Evden okula kadar on dakika.* – Von zu Hause bis zur Schule sind es zehn Minuten.
-- *Dokuzdan beşe kadar çalışıyorum.* – Ich arbeite von neun bis fünf.
+- *Evden okula kadar on dakika.* → Von zu Hause bis zur Schule sind es zehn Minuten.
+- *Dokuzdan beşe kadar çalışıyorum.* → Ich arbeite von neun bis fünf.
 
 ### Wohin? – Wo? – Woher?
 
@@ -943,8 +943,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - *ile* = mit. Meistens als Endung **-le / -la** (nach Vokal **-yle / -yla**):
 - **otobüsle · trenle · arabayla · taksiyle**
-- *İşe metroyla gidiyorum.* – Ich fahre mit der U-Bahn zur Arbeit.
-- *Annemle konuşuyorum.* – Ich spreche mit meiner Mutter.
+- *İşe metroyla gidiyorum.* → Ich fahre mit der U-Bahn zur Arbeit.
+- *Annemle konuşuyorum.* → Ich spreche mit meiner Mutter.
 
 ### Mit dem Bus: ile / -le / -la (Forts.)
 
@@ -970,8 +970,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Der Akkusativ: -i / -ı / -u / -ü
 
 - Ist das Objekt **bestimmt** („den Tee“, „das Buch“), bekommt es die Endung **-i**:
-- *Çay içiyorum.* – Ich trinke Tee. (irgendeinen Tee – unbestimmt)
-- *Çayı içiyorum.* – Ich trinke den Tee. (diesen Tee – bestimmt)
+- *Çay içiyorum.* → Ich trinke Tee. (irgendeinen Tee – unbestimmt)
+- *Çayı içiyorum.* → Ich trinke den Tee. (diesen Tee – bestimmt)
 - Große Vokalharmonie: **-i, -ı, -u, -ü** · nach Vokal: **-yi, -yı, -yu, -yü**
 
 ### Der Akkusativ: -i / -ı / -u / -ü (Forts.)
@@ -1005,8 +1005,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Wollen und möchten: istemek
 
 - *istemek* = wollen, möchten. Beim Bestellen: *… istiyorum* oder höflich *… alabilir miyim?*
-- *Bir çay istiyorum.* – Ich möchte einen Tee.
-- *Bir su alabilir miyim?* – Kann ich ein Wasser haben?
+- *Bir çay istiyorum.* → Ich möchte einen Tee.
+- *Bir su alabilir miyim?* → Kann ich ein Wasser haben?
 - Noch kürzer: einfach das Wort + *lütfen*: *İki ayran lütfen!*
 
 ### Wollen und möchten: istemek (Forts.)
@@ -1017,8 +1017,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - *-li / -lı / -lu / -lü* = mit: *şekerli* = mit Zucker · *sütlü* = mit Milch
 - *-siz / -sız / -suz / -süz* = ohne: *şekersiz* = ohne Zucker · *sütsüz* = ohne Milch
-- *Sütlü kahve lütfen.* – Kaffee mit Milch, bitte.
-- *Etsiz bir yemek var mı?* – Gibt es ein Gericht ohne Fleisch?
+- *Sütlü kahve lütfen.* → Kaffee mit Milch, bitte.
+- *Etsiz bir yemek var mı?* → Gibt es ein Gericht ohne Fleisch?
 
 ### Zusammenfassung
 
@@ -1034,27 +1034,27 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Preise sagen
 
 - Preis fragen: *Bu ne kadar?* · *Kaç lira?* · *Fiyatı ne?*
-- *Bu ne kadar? – Elli lira.* – Was kostet das? – Fünfzig Lira.
-- *Yirmi beş lira elli kuruş.* – 25,50 Lira
+- *Bu ne kadar? – Elli lira.* → Was kostet das? – Fünfzig Lira.
+- *Yirmi beş lira elli kuruş.* → 25,50 Lira
 - Zu teuer: *Çok pahalı!* · Etwas Billigeres? *Daha ucuz bir şey var mı?*
 
 ### Mengen + Nomen
 
 - Nach Mengen steht das Nomen in der **Einzahl** – ohne „von“: *bir kilo domates*
-- *Yarım kilo peynir, iki şişe su ve bir paket çay lütfen.* – Ein halbes Kilo Käse, zwei Flaschen Wasser und eine Packung Tee, bitte.
+- *Yarım kilo peynir, iki şişe su ve bir paket çay lütfen.* → Ein halbes Kilo Käse, zwei Flaschen Wasser und eine Packung Tee, bitte.
 - *tane* = Stück: *Kaç tane?* – *Üç tane.*
 - Begriffe auf dem Markt: *taze* = frisch · *kilosu* = das Kilo (davon)
 
 ### Mengen + Nomen (Forts.)
 
-- *Domatesin kilosu kaç lira?* – Was kostet das Kilo Tomaten?
+- *Domatesin kilosu kaç lira?* → Was kostet das Kilo Tomaten?
 
 ### Gut zu wissen: dieses hier
 
 - Beim Zeigen braucht man oft den Akkusativ: *bunu* (dieses), *şunu* (das da), *onu* (jenes)
-- *Şunu görebilir miyim?* – Kann ich das da sehen?
+- *Şunu görebilir miyim?* → Kann ich das da sehen?
 - Mit Adjektiv + Akkusativ: *kırmızıyı* = den roten · *büyüğü* = den großen
-- *Maviyi değil, siyahı istiyorum.* – Ich möchte nicht den blauen, sondern den schwarzen.
+- *Maviyi değil, siyahı istiyorum.* → Ich möchte nicht den blauen, sondern den schwarzen.
 
 ### Zusammenfassung
 
@@ -1120,8 +1120,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - Aus vielen Wetterwörtern wird mit **-li / -lı / -lu / -lü** ein Adjektiv:
 - **güneş → güneşli · bulut → bulutlu**
-- *Bugün hava güneşli.* – Heute ist es sonnig.
-- *Yarın hava yağmurlu.* – Morgen ist es regnerisch.
+- *Bugün hava güneşli.* → Heute ist es sonnig.
+- *Yarın hava yağmurlu.* → Morgen ist es regnerisch.
 
 ### Regen regnet, Wind weht
 
@@ -1133,8 +1133,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Mein Lieblings…: en sevdiğim
 
 - „mein Lieblings…“ = *en sevdiğim …* (wörtlich: das, was ich am meisten liebe)
-- *En sevdiğim renk mavi.* – Meine Lieblingsfarbe ist Blau.
-- *En sevdiğin yemek ne?* – Was ist dein Lieblingsessen?
+- *En sevdiğim renk mavi.* → Meine Lieblingsfarbe ist Blau.
+- *En sevdiğin yemek ne?* → Was ist dein Lieblingsessen?
 - Lerne *en sevdiğim* und *en sevdiğin* einfach als feste Wendung.
 
 ### Zusammenfassung
@@ -1150,24 +1150,24 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Satzbau: Zeit – Ort – Verb
 
 - Die Reihenfolge im Satz: **Wer – Wann – Wo – Was – Verb**. Das Verb steht **am Ende**.
-- *Ben her sabah mutfakta kahve içiyorum.* – Ich trinke jeden Morgen in der Küche Kaffee.
+- *Ben her sabah mutfakta kahve içiyorum.* → Ich trinke jeden Morgen in der Küche Kaffee.
 - Häufigkeitswörter stehen meist **vor** dem Verb oder am Satzanfang.
-- *Bazen sinemaya gidiyorum.* – Manchmal gehe ich ins Kino.
+- *Bazen sinemaya gidiyorum.* → Manchmal gehe ich ins Kino.
 
 ### Satzbau: Zeit – Ort – Verb (Forts.)
 
-- *Hiç sigara içmiyorum.* – Ich rauche nie.
+- *Hiç sigara içmiyorum.* → Ich rauche nie.
 
 ### Berufe mit -ci
 
 - Mit **-ci / -cı / -cu / -cü** (hart: **-çi**) wird aus einer Sache ein Beruf:
-- *eczane → eczacı · kitap → kitapçı* – Apotheke → Apotheker · Buch → Buchhändler
-- *balık → balıkçı · diş → dişçi* – Fisch → Fischer · Zahn → Zahnarzt
+- *eczane → eczacı · kitap → kitapçı* → Apotheke → Apotheker · Buch → Buchhändler
+- *balık → balıkçı · diş → dişçi* → Fisch → Fischer · Zahn → Zahnarzt
 - Fragen: *Ne iş yapıyorsun?* = Was machst du beruflich? · *Nerede çalışıyorsun?* = Wo arbeitest du?
 
 ### Berufe mit -ci (Forts.)
 
-- *Hastanede çalışıyorum, hemşireyim.* – Ich arbeite im Krankenhaus, ich bin Krankenpflegerin.
+- *Hastanede çalışıyorum, hemşireyim.* → Ich arbeite im Krankenhaus, ich bin Krankenpflegerin.
 
 ### Etwas gern tun: -meyi / -mayı seviyorum
 
@@ -1235,8 +1235,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - Verneinung: Stamm + **-me / -ma** + di: *gel**me**dim* = ich kam nicht
 - Frage: *mi* kommt **ganz ans Ende**: *Geldin **mi**?* = Bist du gekommen?
-- *Yemek yedin mi? – Hayır, henüz yemedim.* – Hast du gegessen? – Nein, noch nicht.
-- *Filmi beğendiniz mi? – Evet, çok beğendik.* – Hat Ihnen der Film gefallen? – Ja, sehr.
+- *Yemek yedin mi? – Hayır, henüz yemedim.* → Hast du gegessen? – Nein, noch nicht.
+- *Filmi beğendiniz mi? – Evet, çok beğendik.* → Hat Ihnen der Film gefallen? – Ja, sehr.
 
 ### Verneinung und Frage
 
@@ -1253,13 +1253,13 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - Auch Nomen, Adjektive und Ortsangaben bekommen **-di**: nach Vokal **-ydi**.
 - **hastaydım = ich war krank  ·  yorgundum = ich war müde**
-- *Dün evdeydim.* – Gestern war ich zu Hause.
+- *Dün evdeydim.* → Gestern war ich zu Hause.
 
 ### „Ich war …“ – -(y)di bei Nomen und Adjektiven (Forts.)
 
-- *Film nasıldı? – Çok güzeldi!* – Wie war der Film? – Sehr schön!
+- *Film nasıldı? – Çok güzeldi!* → Wie war der Film? – Sehr schön!
 - *var* → *vardı* (es gab) · *yok* → *yoktu* (es gab nicht)
-- *Eskiden arabam vardı.* – Früher hatte ich ein Auto.
+- *Eskiden arabam vardı.* → Früher hatte ich ein Auto.
 
 ### „war“: ich war …
 
@@ -1311,22 +1311,22 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 - Besonders: *gitmek → gideceğim* · *etmek → edeceğim* · *yemek → yiyeceğim*
 - Verneinung: **-meyecek / -mayacak**: *gel**meyeceğim*** = ich werde nicht kommen
 - Frage: *Gelecek **misin**?* = Wirst du kommen? · *Gelecek **mi**?* = Wird er kommen?
-- *Yarın gelecek misin? – Hayır, gelmeyeceğim.* – Kommst du morgen? – Nein, ich komme nicht.
+- *Yarın gelecek misin? – Hayır, gelmeyeceğim.* → Kommst du morgen? – Nein, ich komme nicht.
 
 ### Besondere Verben, Verneinung und Frage (Forts.)
 
-- *Hava yarın güzel olacak.* – Das Wetter wird morgen schön.
+- *Hava yarın güzel olacak.* → Das Wetter wird morgen schön.
 
 ### Wollen: Infinitiv + istiyorum
 
 - „Ich will / möchte … machen“ = **Infinitiv + istiyorum**
 - **gitmek istiyorum = ich möchte gehen**
-- *Türkçe öğrenmek istiyorum.* – Ich möchte Türkisch lernen.
-- *Ne yapmak istiyorsun?* – Was möchtest du machen?
+- *Türkçe öğrenmek istiyorum.* → Ich möchte Türkisch lernen.
+- *Ne yapmak istiyorsun?* → Was möchtest du machen?
 
 ### Wollen: Infinitiv + istiyorum (Forts.)
 
-- *Bugün dışarı çıkmak istemiyorum.* – Heute möchte ich nicht ausgehen.
+- *Bugün dışarı çıkmak istemiyorum.* → Heute möchte ich nicht ausgehen.
 - Höflicher Wunsch: *… istiyorum* → *… isterim* (ich hätte gern)
 
 ### Können: -ebil- / -abil-
@@ -1338,8 +1338,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 ### Können: -ebil- / -abil- (Forts.)
 
-- *Pencereyi açabilir miyim?* – Darf ich das Fenster öffnen?
-- *Bana yardım edebilir misiniz?* – Können Sie mir helfen?
+- *Pencereyi açabilir miyim?* → Darf ich das Fenster öffnen?
+- *Bana yardım edebilir misiniz?* → Können Sie mir helfen?
 
 ### Können und nicht können
 
@@ -1367,7 +1367,7 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - Für eine Fähigkeit **im Moment** sagt man auch *-ebiliyorum*: *Türkçe konuşabiliyorum.*
 - *İnşallah* = hoffentlich (wörtlich: so Gott will) – sehr oft bei Plänen!
-- *Yarın hava güzel olacak inşallah.* – Morgen wird das Wetter hoffentlich schön.
+- *Yarın hava güzel olacak inşallah.* → Morgen wird das Wetter hoffentlich schön.
 
 ### Zusammenfassung
 
@@ -1403,8 +1403,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - Vorschlag „lass uns …“ = Stamm + **-elim / -alım** (nach Vokal **-yelim**)
 - **Hadi gidelim! = Komm, lass uns gehen!**
-- *Bu akşam pizza yiyelim mi?* – Wollen wir heute Abend Pizza essen?
-- *Biraz bekleyelim.* – Lass uns ein bisschen warten.
+- *Bu akşam pizza yiyelim mi?* → Wollen wir heute Abend Pizza essen?
+- *Biraz bekleyelim.* → Lass uns ein bisschen warten.
 
 ### „Lass uns …“: -elim / -alım (Forts.)
 
@@ -1413,8 +1413,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 ### Brauchen: lazım und ihtiyacım var
 
 - „Ich brauche …“ = *… lazım* oder *… ihtiyacım var*
-- *Bana bir doktor lazım.* – Ich brauche einen Arzt.
-- *Yardıma ihtiyacım var.* – Ich brauche Hilfe.
+- *Bana bir doktor lazım.* → Ich brauche einen Arzt.
+- *Yardıma ihtiyacım var.* → Ich brauche Hilfe.
 - *lazım* ist einfach: *Su lazım mı?* = Braucht man Wasser? – *Lazım değil.* = Nicht nötig.
 
 ### Brauchen: lazım und ihtiyacım var (Forts.)
@@ -1433,21 +1433,21 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 ### und, aber, oder
 
-- *Çay ve kahve içiyorum.* – Ich trinke Tee und Kaffee.
-- *Türkçe zor ama çok güzel.* – Türkisch ist schwer, aber sehr schön.
-- *Çay mı içiyorsun, yoksa kahve mi?* – Trinkst du Tee oder Kaffee?
+- *Çay ve kahve içiyorum.* → Ich trinke Tee und Kaffee.
+- *Türkçe zor ama çok güzel.* → Türkisch ist schwer, aber sehr schön.
+- *Çay mı içiyorsun, yoksa kahve mi?* → Trinkst du Tee oder Kaffee?
 
 ### und, aber, oder (Forts.)
 
 - In Fragen heißt „oder“ meist *… mı, yoksa … mı?* oder kurz *… mı, … mı?*
-- *Bugün ya da yarın geliyorum.* – Ich komme heute oder morgen.
+- *Bugün ya da yarın geliyorum.* → Ich komme heute oder morgen.
 
 ### weil und deshalb
 
 - *çünkü* = weil, denn – die Wortstellung ändert sich **nicht**:
-- *Bugün gelmiyorum, çünkü hastayım.* – Ich komme heute nicht, weil ich krank bin.
+- *Bugün gelmiyorum, çünkü hastayım.* → Ich komme heute nicht, weil ich krank bin.
 - *bu yüzden* = deshalb
-- *Hastayım, bu yüzden gelmiyorum.* – Ich bin krank, deshalb komme ich nicht.
+- *Hastayım, bu yüzden gelmiyorum.* → Ich bin krank, deshalb komme ich nicht.
 
 ### weil und deshalb (Forts.)
 
@@ -1457,8 +1457,8 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 - „auch“ = *de / da* – es steht **nach** dem Wort und wird **getrennt** geschrieben.
 - **Ben de! = Ich auch!**
-- *Ben Türkçe öğreniyorum. – Ben de!* – Ich lerne Türkisch. – Ich auch!
-- *Ali de geliyor mu?* – Kommt Ali auch?
+- *Ben Türkçe öğreniyorum. – Ben de!* → Ich lerne Türkisch. – Ich auch!
+- *Ali de geliyor mu?* → Kommt Ali auch?
 
 ### Auch: de / da (Forts.)
 
@@ -1467,26 +1467,26 @@ Alle Erklärungen und Tabellen aus dem Kurs. *Kursiv* = Türkisch, **fett** in T
 
 ### Zwei Teile: hem … hem de, ya … ya da
 
-- *Hem Almanca hem de Türkçe konuşuyorum.* – Ich spreche sowohl Deutsch als auch Türkisch.
-- *Ya bugün ya da yarın gelecek.* – Er kommt entweder heute oder morgen.
-- *Önce ders çalışıyorum, sonra futbol oynuyorum.* – Zuerst lerne ich, dann spiele ich Fußball.
+- *Hem Almanca hem de Türkçe konuşuyorum.* → Ich spreche sowohl Deutsch als auch Türkisch.
+- *Ya bugün ya da yarın gelecek.* → Er kommt entweder heute oder morgen.
+- *Önce ders çalışıyorum, sonra futbol oynuyorum.* → Zuerst lerne ich, dann spiele ich Fußball.
 
 ### Zwei Teile: hem … hem de, ya … ya da (Forts.)
 
 - vor / nach: *-den önce* / *-den sonra*: *dersten sonra* = nach dem Unterricht
-- *Yemekten önce ellerini yıka!* – Wasch dir vor dem Essen die Hände!
+- *Yemekten önce ellerini yıka!* → Wasch dir vor dem Essen die Hände!
 
 ### Kleine Wörter, große Wirkung
 
-- *Sen Türk'sün, değil mi?* – Du bist Türke, oder?
-- *Sadece biraz Türkçe biliyorum.* – Ich kann nur ein bisschen Türkisch.
-- *Bir çay daha lütfen.* – Noch einen Tee, bitte.
+- *Sen Türk'sün, değil mi?* → Du bist Türke, oder?
+- *Sadece biraz Türkçe biliyorum.* → Ich kann nur ein bisschen Türkisch.
+- *Bir çay daha lütfen.* → Noch einen Tee, bitte.
 
 ### Kleine Wörter, große Wirkung (Forts.)
 
-- *Hâlâ uyuyor musun?* – Schläfst du immer noch?
-- *Artık sigara içmiyorum.* – Ich rauche nicht mehr.
-- *Yani, yarın gelmiyorsun?* – Also kommst du morgen nicht?
+- *Hâlâ uyuyor musun?* → Schläfst du immer noch?
+- *Artık sigara içmiyorum.* → Ich rauche nicht mehr.
+- *Yani, yarın gelmiyorsun?* → Also kommst du morgen nicht?
 
 ### Gut zu wissen: Wünsche
 

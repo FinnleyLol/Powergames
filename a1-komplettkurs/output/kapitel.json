@@ -1,0 +1,686 @@
+{
+ "total": 19756.920000000002,
+ "marks": [
+  [
+   0.0,
+   "Einführung in den Kurs"
+  ],
+  [
+   127.96,
+   "Lektion 1: Das Alphabet & die Aussprache"
+  ],
+  [
+   149.12707482993196,
+   "Das Alphabet"
+  ],
+  [
+   480.70185941043087,
+   "Besondere Laute, Vokale und Betonung"
+  ],
+  [
+   684.3386303854877,
+   "Übungen: Alphabet & Aussprache"
+  ],
+  [
+   876.1600000000001,
+   "Lektion 2: Vokalharmonie & Lautregeln"
+  ],
+  [
+   893.7093424036282,
+   "Kleine und große Vokalharmonie"
+  ],
+  [
+   1035.9173786848073,
+   "Konsonanten und Bindebuchstaben"
+  ],
+  [
+   1104.0200997732427,
+   "Übungen: Vokalharmonie"
+  ],
+  [
+   1286.3600000000001,
+   "Lektion 3: Begrüßung & Höflichkeit"
+  ],
+  [
+   1301.709455782313,
+   "Wortschatz: Begrüßen"
+  ],
+  [
+   1374.137097505669,
+   "Wortschatz: Wie geht's?"
+  ],
+  [
+   1457.2783129251702,
+   "Wortschatz: Verabschieden"
+  ],
+  [
+   1515.5188027210886,
+   "Wortschatz: Höflichkeit"
+  ],
+  [
+   1621.6754399092972,
+   "Wortschatz: Gute Wünsche"
+  ],
+  [
+   1713.0273628117916,
+   "Grammatik: du oder Sie?"
+  ],
+  [
+   1755.8640975056692,
+   "Dialoge: Begrüßung"
+  ],
+  [
+   1860.6698571428574,
+   "Übungen: Begrüßung & Höflichkeit"
+  ],
+  [
+   2070.7200000000003,
+   "Lektion 4: Sich vorstellen – „sein“ auf Türkisch"
+  ],
+  [
+   2088.8579365079368,
+   "Personalpronomen"
+  ],
+  [
+   2140.846734693878,
+   "Grammatik: „sein“ – die Personalendungen"
+  ],
+  [
+   2293.9754217687077,
+   "Wortschatz: Sich vorstellen"
+  ],
+  [
+   2447.4142358276645,
+   "Wortschatz: Länder & Sprachen"
+  ],
+  [
+   2663.3523560090707,
+   "Dialog: Kennenlernen"
+  ],
+  [
+   2742.9469591836737,
+   "Übungen: Sich vorstellen"
+  ],
+  [
+   2946.28,
+   "Lektion 5: Zahlen, Alter & Preise"
+  ],
+  [
+   2962.850680272109,
+   "Zahlen 0 bis 10"
+  ],
+  [
+   3030.3143718820866,
+   "Zahlen 11 bis 19 und die Zehner"
+  ],
+  [
+   3169.3161904761905,
+   "Grammatik: Zahlen zusammensetzen"
+  ],
+  [
+   3226.24126984127,
+   "Ordnungszahlen"
+  ],
+  [
+   3258.9117052154197,
+   "Alter, Preise, Telefonnummern"
+  ],
+  [
+   3455.883083900227,
+   "Übungen: Zahlen"
+  ],
+  [
+   3734.8,
+   "Lektion 6: Fragen stellen & verneinen"
+  ],
+  [
+   3749.9410430839002,
+   "Grammatik: Ja-Nein-Fragen mit mi"
+  ],
+  [
+   3827.9797052154195,
+   "Grammatik: Verneinung mit değil"
+  ],
+  [
+   3975.927462585034,
+   "Wortschatz: Fragewörter"
+  ],
+  [
+   4168.418097505669,
+   "Übungen: Fragen & Verneinung"
+  ],
+  [
+   4355.52,
+   "Lektion 7: Dinge beschreiben & Farben"
+  ],
+  [
+   4371.559977324264,
+   "Grammatik: bu, şu, o"
+  ],
+  [
+   4421.881111111112,
+   "Wortschatz: Dinge im Alltag"
+  ],
+  [
+   4524.561553287982,
+   "Wortschatz: Adjektive"
+  ],
+  [
+   4776.252387755103,
+   "Grammatik: Adjektive benutzen"
+  ],
+  [
+   4829.304179138322,
+   "Wortschatz: Farben"
+  ],
+  [
+   5011.714448979592,
+   "Übungen: Beschreiben & Farben"
+  ],
+  [
+   5197.76,
+   "Lektion 8: Familie – mein, dein, sein"
+  ],
+  [
+   5215.103015873016,
+   "Wortschatz: Familie"
+  ],
+  [
+   5384.753884353741,
+   "Wortschatz: Verwandte"
+  ],
+  [
+   5490.84260090703,
+   "Grammatik: Possessivendungen"
+  ],
+  [
+   5592.6201156462585,
+   "Grammatik: Genitiv"
+  ],
+  [
+   5740.684263038549,
+   "Dialog: Familienfotos"
+  ],
+  [
+   5829.124807256236,
+   "Übungen: Familie"
+  ],
+  [
+   6031.92,
+   "Lektion 9: „es gibt“ und „haben“ – var & yok"
+  ],
+  [
+   6051.350952380953,
+   "Grammatik: var und yok"
+  ],
+  [
+   6152.070943310658,
+   "Wortschatz: Was hast du?"
+  ],
+  [
+   6280.574836734694,
+   "Grammatik: Wie viele?"
+  ],
+  [
+   6390.073786848073,
+   "Wortschatz: Gibt es hier …?"
+  ],
+  [
+   6546.8974285714285,
+   "Dialog: Haustiere und Geschwister"
+  ],
+  [
+   6625.441782312925,
+   "Übungen: var und yok"
+  ],
+  [
+   6825.28,
+   "Lektion 10: Wohnen – wo ist was?"
+  ],
+  [
+   6841.64238095238,
+   "Wortschatz: Haus und Wohnung"
+  ],
+  [
+   6958.558866213151,
+   "Wortschatz: Möbel"
+  ],
+  [
+   7067.502770975057,
+   "Grammatik: der Lokativ -de / -da"
+  ],
+  [
+   7237.999993197279,
+   "Grammatik: auf, unter, neben …"
+  ],
+  [
+   7416.71479138322,
+   "Dialog: Die neue Wohnung"
+  ],
+  [
+   7516.927535147392,
+   "Übungen: Wohnen"
+  ],
+  [
+   7710.36,
+   "Lektion 11: Zeit – Tage, Monate, Uhrzeit"
+  ],
+  [
+   7727.98641723356,
+   "Wortschatz: Wochentage"
+  ],
+  [
+   7821.177018140589,
+   "Wortschatz: Monate und Jahreszeiten"
+  ],
+  [
+   7946.10362585034,
+   "Wortschatz: Zeitangaben"
+  ],
+  [
+   8083.29166893424,
+   "Die Uhrzeit"
+  ],
+  [
+   8333.73490249433,
+   "Dialog: Verabredung"
+  ],
+  [
+   8400.254267573695,
+   "Übungen: Zeit und Uhrzeit"
+  ],
+  [
+   8624.88,
+   "Lektion 12: Verben & Präsens: -iyor"
+  ],
+  [
+   8641.618616780044,
+   "Grammatik: der Infinitiv"
+  ],
+  [
+   8666.581428571428,
+   "Wortschatz: 60 wichtige Verben"
+  ],
+  [
+   9078.943378684806,
+   "Grammatik: das Präsens -iyor"
+  ],
+  [
+   9290.670009070294,
+   "Grammatik: Verneinung"
+  ],
+  [
+   9349.430435374148,
+   "Grammatik: Fragen im Präsens"
+  ],
+  [
+   9460.36736281179,
+   "Dialog: Am Telefon"
+  ],
+  [
+   9531.33498185941,
+   "Übungen: Präsens"
+  ],
+  [
+   9751.96,
+   "Lektion 13: Unterwegs – wohin? woher? wie?"
+  ],
+  [
+   9771.034716553288,
+   "Grammatik: der Dativ – wohin?"
+  ],
+  [
+   9793.9110430839,
+   "Grammatik: der Ablativ – woher?"
+  ],
+  [
+   9883.180526077096,
+   "Grammatik: ile – mit"
+  ],
+  [
+   9905.820299319726,
+   "Wortschatz: Verkehrsmittel"
+  ],
+  [
+   10042.127646258503,
+   "Wortschatz: In der Stadt"
+  ],
+  [
+   10152.826385487528,
+   "Wortschatz: Wegbeschreibung"
+  ],
+  [
+   10342.65669387755,
+   "Dialog: Nach dem Weg fragen"
+  ],
+  [
+   10423.086671201814,
+   "Dialog: Am Busbahnhof"
+  ],
+  [
+   10497.721455782312,
+   "Übungen: Unterwegs"
+  ],
+  [
+   10720.759999999998,
+   "Lektion 14: Essen & Trinken"
+  ],
+  [
+   10736.056077097504,
+   "Wortschatz: Lebensmittel"
+  ],
+  [
+   10932.851437641722,
+   "Wortschatz: Getränke"
+  ],
+  [
+   11012.726417233558,
+   "Wortschatz: Mahlzeiten & Geschmack"
+  ],
+  [
+   11122.372235827663,
+   "Grammatik: der Akkusativ"
+  ],
+  [
+   11235.752163265304,
+   "Wortschatz: Im Restaurant"
+  ],
+  [
+   11441.530968253966,
+   "Dialog: Im Restaurant"
+  ],
+  [
+   11521.00915419501,
+   "Übungen: Essen & Trinken"
+  ],
+  [
+   11744.8,
+   "Lektion 15: Einkaufen – Preise, Mengen, Kleidung"
+  ],
+  [
+   11761.45925170068,
+   "Wortschatz: Geld und Preise"
+  ],
+  [
+   11896.077743764172,
+   "Wortschatz: Mengen"
+  ],
+  [
+   12019.458374149659,
+   "Wortschatz: Kleidung"
+  ],
+  [
+   12128.35207482993,
+   "Wortschatz: Im Geschäft"
+  ],
+  [
+   12343.602541950113,
+   "Dialog: Auf dem Markt"
+  ],
+  [
+   12421.830478458049,
+   "Dialog: Im Kleidergeschäft"
+  ],
+  [
+   12514.180410430838,
+   "Übungen: Einkaufen"
+  ],
+  [
+   12716.84,
+   "Lektion 16: Körper & Gesundheit"
+  ],
+  [
+   12731.973083900228,
+   "Wortschatz: Der Körper"
+  ],
+  [
+   12876.326462585033,
+   "Wortschatz: Beschwerden"
+  ],
+  [
+   13000.903501133787,
+   "Grammatik: Was tut weh?"
+  ],
+  [
+   13053.261197278911,
+   "Wortschatz: Arzt und Apotheke"
+  ],
+  [
+   13166.735136054422,
+   "Grammatik: -meli – sollen, müssen"
+  ],
+  [
+   13282.542795918367,
+   "Dialog: Beim Arzt"
+  ],
+  [
+   13383.124882086167,
+   "Übungen: Gesundheit"
+  ],
+  [
+   13586.76,
+   "Lektion 17: Wetter & Natur"
+  ],
+  [
+   13600.674716553289,
+   "Wortschatz: Wetter"
+  ],
+  [
+   13790.063009070294,
+   "Wortschatz: Über das Wetter sprechen"
+  ],
+  [
+   14017.245732426303,
+   "Wortschatz: Natur"
+  ],
+  [
+   14165.615482993198,
+   "Dialog: Urlaub am Telefon"
+  ],
+  [
+   14244.618566893425,
+   "Übungen: Wetter & Natur"
+  ],
+  [
+   14430.76,
+   "Lektion 18: Alltag, Berufe & Freizeit"
+  ],
+  [
+   14448.014943310658,
+   "Wortschatz: Tagesablauf"
+  ],
+  [
+   14565.523213151928,
+   "Wortschatz: Wie oft?"
+  ],
+  [
+   14751.82614058957,
+   "Wortschatz: Berufe"
+  ],
+  [
+   14927.777154195011,
+   "Wortschatz: Hobbys"
+  ],
+  [
+   15095.353873015873,
+   "Grammatik: Ich … gern – -meyi seviyorum"
+  ],
+  [
+   15209.754083900227,
+   "Dialog: Arbeit und Freizeit"
+  ],
+  [
+   15302.253403628118,
+   "Übungen: Alltag & Freizeit"
+  ],
+  [
+   15522.36,
+   "Lektion 19: Die Vergangenheit: -di"
+  ],
+  [
+   15540.881519274377,
+   "Grammatik: die Vergangenheit -di"
+  ],
+  [
+   15637.249038548753,
+   "Wortschatz: Zeitangaben für die Vergangenheit"
+  ],
+  [
+   15787.135843537415,
+   "Grammatik: Verneinung und Frage"
+  ],
+  [
+   15843.101485260771,
+   "Grammatik: „war“ – -ydi"
+  ],
+  [
+   15906.10656462585,
+   "Hörverstehen: Mein Urlaub"
+  ],
+  [
+   16042.407603174604,
+   "Dialog: Wie war dein Wochenende?"
+  ],
+  [
+   16129.01286394558,
+   "Übungen: Vergangenheit"
+  ],
+  [
+   16361.36,
+   "Lektion 20: Zukunft, wollen & können"
+  ],
+  [
+   16379.656485260772,
+   "Grammatik: die Zukunft -ecek"
+  ],
+  [
+   16465.65144217687,
+   "Wortschatz: Zeitangaben für die Zukunft"
+  ],
+  [
+   16622.010868480727,
+   "Grammatik: wollen – -mek istiyorum"
+  ],
+  [
+   16643.691775510204,
+   "Grammatik: können – -ebilir / -emez"
+  ],
+  [
+   16815.00002494331,
+   "Dialog: Pläne für den Urlaub"
+  ],
+  [
+   16909.37852834467,
+   "Übungen: Zukunft, wollen, können"
+  ],
+  [
+   17140.440000000002,
+   "Lektion 21: Imperativ, Kurs & Notfälle"
+  ],
+  [
+   17157.25090702948,
+   "Grammatik: der Imperativ"
+  ],
+  [
+   17289.29128117914,
+   "Wortschatz: Im Türkischkurs"
+  ],
+  [
+   17499.869886621316,
+   "Wortschatz: Notfälle"
+  ],
+  [
+   17626.033426303857,
+   "Wortschatz: Schilder"
+  ],
+  [
+   17719.931793650798,
+   "Dialog: Im Türkischkurs"
+  ],
+  [
+   17837.18154421769,
+   "Übungen: Imperativ & Notfälle"
+  ],
+  [
+   18036.72,
+   "Lektion 22: Sätze verbinden & Wünsche"
+  ],
+  [
+   18054.459251700682,
+   "Wortschatz: Verbindungswörter"
+  ],
+  [
+   18166.123333333333,
+   "Grammatik: Sätze verbinden"
+  ],
+  [
+   18349.00040362812,
+   "Wortschatz: Wünsche"
+  ],
+  [
+   18491.437997732428,
+   "Hörverstehen: Thomas stellt sich vor"
+  ],
+  [
+   18694.501548752836,
+   "Übungen: Sätze verbinden"
+  ],
+  [
+   18919.84,
+   "Lektion 23: Wiederholung & Abschlusstest"
+  ],
+  [
+   18937.535941043083,
+   "Wiederholung: die Grammatik auf einen Blick"
+  ],
+  [
+   19043.97255782313,
+   "Hörverstehen: Ein Tag von Murat"
+  ],
+  [
+   19264.801473922904,
+   "Der große Abschlusstest"
+  ],
+  [
+   19715.713424036283,
+   "Wie geht es weiter?"
+  ]
+ ],
+ "parts": [
+  [
+   "teil01_lektion_00-06.mp4",
+   0,
+   6,
+   4355.52,
+   75416523
+  ],
+  [
+   "teil02_lektion_07-11.mp4",
+   7,
+   11,
+   4269.360000000001,
+   74005544
+  ],
+  [
+   "teil03_lektion_12-15.mp4",
+   12,
+   15,
+   4091.96,
+   73012575
+  ],
+  [
+   "teil04_lektion_16-20.mp4",
+   16,
+   20,
+   4423.6,
+   78786649
+  ],
+  [
+   "teil05_lektion_21-23.mp4",
+   21,
+   23,
+   2616.48,
+   45026912
+  ]
+ ]
+}

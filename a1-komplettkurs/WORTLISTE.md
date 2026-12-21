@@ -259,12 +259,12 @@ Alle Wörter, Beispielsätze und Dialoge des Kurses, nach Lektionen. Aussprache:
 
 | Jonas | **Ben de memnun oldum. Almanyalıyım, Hamburgluyum. Ya sen?** | Freut mich auch. Ich komme aus Deutschland, aus Hamburg. Und du? |
 | Emre | **Ben İzmirliyim ama İstanbul'da yaşıyorum.** | Ich komme aus Izmir, aber ich wohne in Istanbul. |
-| Jonas | **Ne iş yapıyorsun?** | Was machst du beruflich? |
 
+| Jonas | **Ne iş yapıyorsun?** | Was machst du beruflich? |
 | Emre | **Öğrenciyim. Sen?** | Ich bin Student. Und du? |
 | Jonas | **Ben mühendisim.** | Ich bin Ingenieur. |
-| Emre | **Türkçen çok iyi!** | Dein Türkisch ist sehr gut! |
 
+| Emre | **Türkçen çok iyi!** | Dein Türkisch ist sehr gut! |
 | Jonas | **Sağ ol! Ama sadece biraz Türkçe biliyorum.** | Danke! Aber ich kann nur ein bisschen Türkisch. |
 
 <a id="lektion-5"></a>
@@ -855,12 +855,12 @@ Alle Wörter, Beispielsätze und Dialoge des Kurses, nach Lektionen. Aussprache:
 |---|---|---|
 | Kerem | **Paul, Cumartesi boş musun?** | Paul, hast du am Samstag Zeit? |
 | Paul | **Cumartesi sabah çalışıyorum ama öğleden sonra boşum.** | Am Samstagmorgen arbeite ich, aber am Nachmittag habe ich Zeit. |
-| Kerem | **Harika! Sinemaya gidelim mi?** | Super! Wollen wir ins Kino gehen? |
 
+| Kerem | **Harika! Sinemaya gidelim mi?** | Super! Wollen wir ins Kino gehen? |
 | Paul | **Olur. Film saat kaçta?** | Gern. Um wie viel Uhr ist der Film? |
 | Kerem | **Saat dördü çeyrek geçe ve saat yedide.** | Um Viertel nach vier und um sieben. |
-| Paul | **Saat yedi daha iyi.** | Sieben ist besser. |
 
+| Paul | **Saat yedi daha iyi.** | Sieben ist besser. |
 | Kerem | **Tamam. Altı buçukta sinemanın önünde buluşalım.** | Okay. Treffen wir uns um halb sieben vor dem Kino. |
 | Paul | **Anlaştık! Cumartesi görüşürüz.** | Abgemacht! Bis Samstag. |
 
@@ -964,14 +964,14 @@ Alle Wörter, Beispielsätze und Dialoge des Kurses, nach Lektionen. Aussprache:
 |---|---|---|
 | Mert | **Alo Jan, merhaba! Ne yapıyorsun?** | Hallo Jan! Was machst du gerade? |
 | Jan | **Merhaba Mert! Evdeyim, Türkçe çalışıyorum.** | Hallo Mert! Ich bin zu Hause und lerne Türkisch. |
+
 | Mert | **Aferin! Zor mu?** | Bravo! Ist es schwer? |
-
 | Jan | **Biraz zor ama çok seviyorum. Sen ne yapıyorsun?** | Ein bisschen schwer, aber ich mag es sehr. Was machst du? |
+
 | Mert | **Ben kafedeyim, arkadaşlarımı bekliyorum. Sen de geliyor musun?** | Ich bin im Café und warte auf meine Freunde. Kommst du auch? |
-
 | Jan | **Şimdi gelmiyorum, ödevim var. Ama saat altıda geliyorum.** | Jetzt komme ich nicht, ich habe Hausaufgaben. Aber um sechs komme ich. |
-| Mert | **Tamam, seni bekliyoruz!** | Okay, wir warten auf dich! |
 
+| Mert | **Tamam, seni bekliyoruz!** | Okay, wir warten auf dich! |
 | Jan | **Görüşürüz!** | Bis dann! |
 
 <a id="lektion-13"></a>
@@ -1088,8 +1088,8 @@ Alle Wörter, Beispielsätze und Dialoge des Kurses, nach Lektionen. Aussprache:
 
 | Reisender | **Tek yön lütfen. Yolculuk kaç saat sürüyor?** | Einfach, bitte. Wie viele Stunden dauert die Fahrt? |
 | Verkäufer | **Yaklaşık sekiz saat. Otobüs on ikinci perondan kalkıyor.** | Ungefähr acht Stunden. Der Bus fährt vom Bahnsteig zwölf ab. |
-| Reisender | **Teşekkürler!** | Danke! |
 
+| Reisender | **Teşekkürler!** | Danke! |
 | Verkäufer | **İyi yolculuklar!** | Gute Reise! |
 
 <a id="lektion-14"></a>
@@ -1205,12 +1205,12 @@ Alle Wörter, Beispielsätze und Dialoge des Kurses, nach Lektionen. Aussprache:
 
 | Gast | **Tamam, bir mercimek çorbası ve bir porsiyon köfte istiyorum.** | Gut, ich möchte eine Linsensuppe und eine Portion Köfte. |
 | Kellner | **Köftenin yanında pilav mı, patates mi?** | Reis oder Kartoffeln zur Köfte? |
-| Gast | **Pilav lütfen. Bir de salata.** | Reis, bitte. Und noch einen Salat. |
 
+| Gast | **Pilav lütfen. Bir de salata.** | Reis, bitte. Und noch einen Salat. |
 | Kellner | **Ne içersiniz?** | Was möchten Sie trinken? |
 | Gast | **Bir ayran alabilir miyim?** | Kann ich ein Ayran haben? |
-| Kellner | **Tabii. Afiyet olsun!** | Natürlich. Guten Appetit! |
 
+| Kellner | **Tabii. Afiyet olsun!** | Natürlich. Guten Appetit! |
 | Gast | **Her şey çok lezzetliydi. Hesap lütfen.** | Alles war sehr lecker. Die Rechnung, bitte. |
 
 <a id="lektion-15"></a>
@@ -1435,16 +1435,16 @@ Alle Wörter, Beispielsätze und Dialoge des Kurses, nach Lektionen. Aussprache:
 |---|---|---|
 | Doktor | **Buyurun, oturun. Şikâyetiniz ne?** | Bitte, setzen Sie sich. Was fehlt Ihnen? |
 | Patient | **Kendimi iyi hissetmiyorum. Başım ve boğazım çok ağrıyor.** | Ich fühle mich nicht gut. Mein Kopf und mein Hals tun sehr weh. |
-| Doktor | **Ateşiniz var mı?** | Haben Sie Fieber? |
 
+| Doktor | **Ateşiniz var mı?** | Haben Sie Fieber? |
 | Patient | **Evet, biraz ateşim var. Öksürüğüm de var.** | Ja, ich habe ein bisschen Fieber. Und Husten habe ich auch. |
 | Doktor | **Ne zamandan beri?** | Seit wann? |
-| Patient | **İki günden beri.** | Seit zwei Tagen. |
 
+| Patient | **İki günden beri.** | Seit zwei Tagen. |
 | Doktor | **Ağzınızı açın lütfen… Sizde grip var.** | Öffnen Sie bitte den Mund… Sie haben die Grippe. |
 | Doktor | **Size bir reçete yazıyorum. Bu ilacı günde iki kez alın.** | Ich schreibe Ihnen ein Rezept. Nehmen Sie dieses Medikament zweimal am Tag. |
-| Doktor | **Evde dinlenmeli ve bol su içmelisiniz.** | Sie sollten sich zu Hause ausruhen und viel Wasser trinken. |
 
+| Doktor | **Evde dinlenmeli ve bol su içmelisiniz.** | Sie sollten sich zu Hause ausruhen und viel Wasser trinken. |
 | Patient | **Teşekkür ederim doktor bey.** | Danke schön, Herr Doktor. |
 | Doktor | **Geçmiş olsun!** | Gute Besserung! |
 
@@ -1917,8 +1917,8 @@ Alle Wörter, Beispielsätze und Dialoge des Kurses, nach Lektionen. Aussprache:
 |---|---|---|
 | Lehrer | **Günaydın! Lütfen oturun. Kitaplarınızı açın, sayfa yirmi iki.** | Guten Morgen! Bitte setzt euch. Öffnet eure Bücher, Seite zweiundzwanzig. |
 | Mia | **Affedersiniz hocam, kaçıncı sayfa?** | Entschuldigung, Herr Lehrer, welche Seite? |
-| Lehrer | **Yirmi iki. Şimdi metni dinleyin.** | Zweiundzwanzig. Jetzt hört euch den Text an. |
 
+| Lehrer | **Yirmi iki. Şimdi metni dinleyin.** | Zweiundzwanzig. Jetzt hört euch den Text an. |
 | Mia | **Hocam, bir sorum var. „Sözlük“ ne demek?** | Herr Lehrer, ich habe eine Frage. Was bedeutet *sözlük*? |
 | Lehrer | **Sözlük bir kitap. İçinde kelimeler ve anlamları var.** | Ein *sözlük* ist ein Buch. Darin stehen Wörter und ihre Bedeutungen. |
 
