@@ -2,5 +2,6 @@ piper-tts>=1.3
 numpy
 pillow>=10
 cairosvg
+fonttools  # a1-komplettkurs: Prüfung, ob die Schrift alle Zeichen hat
 # optional, nur für "python make_video.py --verify":
 # sherpa-onnx

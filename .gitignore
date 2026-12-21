@@ -1,3 +1,6 @@
 .cache/
 */build/
 __pycache__/
+
+# A1-Komplettkurs: Gesamtvideo ist zu groß für GitHub (die Teile in output/teile/ sind eingecheckt)
+a1-komplettkurs/output/tuerkisch_a1_komplettkurs.mp4

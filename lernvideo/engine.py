@@ -248,11 +248,13 @@ class Voice:
         expect = richtige Schreibweise, falls `text` nur für die Aussprache anders geschrieben ist."""
         best, tmps = None, []
         for take in range(self.takes):
-            tmp = f"{path}.take{take}.wav"
+            tmp = f"{path}.take{take}.{os.getpid()}.wav"
             tmps.append(tmp)
-            if take == 0 and os.path.exists(path):
+            try:
+                if take != 0:
+                    raise FileNotFoundError
                 os.replace(path, tmp)
-            else:
+            except FileNotFoundError:
                 self._synth(text, length_scale, tmp)
             ok, ratio, heard = self.verifier.check(expect, read_wav(tmp))
             if best is None or (ok, ratio) > best[:2]:
