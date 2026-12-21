@@ -184,11 +184,26 @@ class Verifier16(E.Verifier):
         return want == got, ratio, heard
 
 
+class TrVoice(E.Voice):
+    """espeak schreibt türkisches e oft als offenes „æ“ und ö als „œ“. Die Stimmen machen daraus manchmal
+    a bzw. o („öğrenci“ klingt dann wie „oranci“). Bei der Prüfung wird darum abwechselnd auch die
+    Lautschrift mit e und ø versucht – es bleibt die Aufnahme, die Whisper am besten versteht."""
+
+    FIX = {"æ": "e", "œ": "ø"}
+
+    def variants(self, text):
+        if text.startswith("[["):
+            return [text]
+        sents = ["".join(p) for p in self.voice.phonemize(text)]
+        alt = ["".join(self.FIX.get(c, c) for c in p) for p in sents]
+        return [text, "[[" + "]][[".join(alt) + "]]"] if alt != sents else [text]
+
+
 class Speech:
     def __init__(self, cache, verify=False, takes=4):
         ver = Verifier16(cache) if verify else None
-        self.tr_voices = {"tr": E.Voice(E.VOICE_TR, cache, ver, takes),
-                          "tr2": E.Voice(VOICE_TR2, cache, ver, takes)}
+        self.tr_voices = {"tr": TrVoice(E.VOICE_TR, cache, ver, takes),
+                          "tr2": TrVoice(VOICE_TR2, cache, ver, takes)}
         self.de_voice = E.Voice(E.VOICE_DE, cache)
         self.log = []  # (sprache, text) aller Äußerungen
 

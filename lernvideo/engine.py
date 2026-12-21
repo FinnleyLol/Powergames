@@ -229,8 +229,11 @@ class Voice:
 
         cfg = SynthesisConfig(length_scale=length_scale)
         if text.startswith("[[") and text.endswith("]]"):
-            ids = self.voice.phonemes_to_ids(list(text[2:-2]))
-            audio = np.asarray(self.voice.phoneme_ids_to_audio(ids, cfg), np.float32)
+            parts = []  # mehrere Sätze: „[[satz1]][[satz2]]“, jeder für sich (wie Piper selbst)
+            for sent in text[2:-2].split("]][["):
+                ids = self.voice.phonemes_to_ids(list(sent))
+                parts.append(np.asarray(self.voice.phoneme_ids_to_audio(ids, cfg), np.float32))
+            audio = np.concatenate(parts)
             audio = audio / max(1e-8, float(np.abs(audio).max()))
             with wave.open(path + ".part", "wb") as w:
                 w.setnchannels(1)
@@ -247,6 +250,7 @@ class Voice:
         die Whisper genau so versteht, wie sie geschrieben wird (sonst die ähnlichste).
         expect = richtige Schreibweise, falls `text` nur für die Aussprache anders geschrieben ist."""
         best, tmps = None, []
+        forms = self.variants(text)
         for take in range(self.takes):
             tmp = f"{path}.take{take}.{os.getpid()}.wav"
             tmps.append(tmp)
@@ -255,20 +259,24 @@ class Voice:
                     raise FileNotFoundError
                 os.replace(path, tmp)
             except FileNotFoundError:
-                self._synth(text, length_scale, tmp)
+                self._synth(forms[take % len(forms)], length_scale, tmp)
             ok, ratio, heard = self.verifier.check(expect, read_wav(tmp))
             if best is None or (ok, ratio) > best[:2]:
-                best = (ok, ratio, heard, tmp, take + 1)
+                best = (ok, ratio, heard, tmp, take + 1, forms[take % len(forms)])
             if ok:
                 break
         os.replace(best[3], path)
         for tmp in tmps:
             if os.path.exists(tmp):
                 os.remove(tmp)
-        info = {"text": expect, "spoken_as": text, "length_scale": length_scale, "heard": best[2], "exact": best[0],
+        info = {"text": expect, "spoken_as": best[5], "length_scale": length_scale, "heard": best[2], "exact": best[0],
                 "similarity": round(best[1], 3), "takes": len(tmps), "chosen": best[4]}
         with open(path + ".ok", "w", encoding="utf-8") as f:
             json.dump(info, f, ensure_ascii=False)
+
+    def variants(self, text: str) -> list[str]:
+        """Schreibweisen, die _select abwechselnd versucht (Unterklassen können Lautschrift-Varianten liefern)."""
+        return [text]
 
     def say(self, text: str, length_scale: float = 1.0, expect: str | None = None) -> np.ndarray:
         """text = was die Stimme liest; expect = richtige Schreibweise für den Whisper-Check."""
