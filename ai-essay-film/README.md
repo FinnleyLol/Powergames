@@ -1,6 +1,8 @@
 # AI: I came, I saw, I conquered
 
-A 63-second documentary essay film (16:9, 1920×1080, 30 fps, English voice-over). Every frame is drawn in code: 21 shots, each with its own setting, palette and grid, tied together by one orange cursor that opens the film, turns up inside the shots and closes it.
+An 84-second documentary essay film (16:9, 1920×1080, 30 fps, English voice-over). Every frame is drawn in code. 16 shots, tied together by one orange cursor that opens the film, turns up inside the shots and closes it.
+
+About 70 % is motion graphics, each shot with its own setting, palette and grid. About 30 % is cinematic 2.5D editorial design (`src/scenes3.js`): lit cloth, glowing frames, hand-drawn arrows, a camera with real perspective and focus falloff. Those shots carry several lines of the script each: the hate/love switch that becomes yin and yang, the timeline (I came, I saw), and the wall (knowledge, possibilities, work).
 
 `output/ai_conquered_1080p.mp4` is the film, `output/ai_conquered_voice_and_effects_no_music.m4a` is the soundtrack without the score, `output/ai_conquered.srt` are subtitles.
 
@@ -13,6 +15,7 @@ mkdir -p build && ffmpeg -i assets/voice/voice_raw.flac build/voice_raw.wav && c
 uv venv --python 3.12 .tts && uv pip install -p .tts "torch==2.7.1" "kokoro>=0.9" soundfile   # once
 .tts/bin/python voice.py build         # voice + word timings  -> build/timeline.json
 bash finish.sh voice                   # voice EQ / compression
+python3 timing.py                      # cuts, and the slower pace -> build/timing.json
 python3 audio.py                       # score + effects       -> build/mix.wav
 node render.mjs --stills 4.4,25.7,49   # preview frames        -> build/stills/
 node render.mjs                        # all frames            -> build/video.mp4
@@ -23,7 +26,9 @@ bash finish.sh                         # film + subtitles      -> output/
 |---|---|
 | `src/engine.js` | easing, type, grids, 2.5D photo shader (depth parallax, lens blur, halftone, "machine view"), lens (bloom, halation, chromatic aberration, zoom blur, glitch, grain) |
 | `src/scenes1.js`, `src/scenes2.js` | the shots |
-| `src/main.js` | the edit: order, transitions, motion blur |
+| `src/stage.js`, `src/scenes3.js` | the 2.5D stage and the editorial shots |
+| `src/main.js` | transitions, motion blur, playback |
+| `timing.py` | where the cuts are, and how the first version's shots are stretched to the calmer pace (`assets/v1/timeline.json` is their original clock) |
 | `audio.py` | synthesised score and sound effects, cued to the same word timings as the picture |
 
 ## Figures shown on screen

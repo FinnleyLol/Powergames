@@ -22,7 +22,7 @@ Die Videos liegen jeweils im Ordner `output/`. Die Wortlisten stehen in den READ
 
 ## Essay-Film
 
-[AI: I came, I saw, I conquered](ai-essay-film/): Doku-Essay auf Englisch, 16:9, 63 s, Motion Graphics, 2.5D-Archivbilder und 3D, komplett im Code erzeugt.
+[AI: I came, I saw, I conquered](ai-essay-film/): Doku-Essay auf Englisch, 16:9, 84 s, Motion Graphics, 2.5D-Archivbilder und 3D, komplett im Code erzeugt.
 
 ## Technik
 

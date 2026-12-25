@@ -38,47 +38,14 @@ export const eye = {
   },
 };
 
-// ================================================================ 9 · HATE-LOVE — two-colour riso print, misregistered
-let RT;
-export const hatelove = {
-  init() { const [m, x] = canvas(480, 270); x.fillStyle = '#fff'; x.fillRect(0, 0, 480, 270); RT = [m, x]; },
-  draw(c, t, L, o) {
-    const s0 = C('hatelove', 'hate'), st = Math.floor(t * 12) / 12, j = i => (h1(st * 31 + i) - .5); fill(c, '#f4ead6'); grid.cross(c, '#c9b48c', [0, 0], 96, 5, .5);
-    const beat = Math.max(0, 1 - mod(t - s0, .62) * 3.2), BL = '#1f3bd8', RD = '#ff2e4d', a = P(t, s0 - .03, s0 + .22, E.outX), b = P(t, s0 + .32, s0 + .6, E.outX);
-    // heart in halftone
-    c.save(); c.globalCompositeOperation = 'multiply'; const hs = 27 * (1 + beat * .07), heart = (x, y) => { const X = x / hs / 16 * 1.05, Y = -y / hs / 16 * 1.05 + .12; return (X * X + Y * Y - 1) ** 3 - X * X * Y ** 3 * 2.1; };
-    c.fillStyle = RD; for (let y = -30; y <= 30; y++) for (let x = -34; x <= 34; x++) { const ox = (x + (y & 1) * .5) * 19, oy = y * 16.5, v = heart(ox, oy); if (v > 0) continue; const r = 2.5 + 7.6 * clamp(.5 + oy / 700 + noise(x * .13, y * .13, st) * .5 + beat * .3) * P(t, 27.8, 28.25); c.beginPath(); c.arc(W / 2 + ox, H / 2 - 30 + oy, r, 0, TAU); c.fill(); }
-    c.translate(j(1) * 5, j(2) * 5);
-    const sl = P(t, s0 + .95, s0 + 1.55, E.io), dy = 118 * sl + beat * 8; // the two words press into each other
-    c.save(); c.translate(lerp(-1500, 0, a), 0); txt(c, 'HATE', W / 2 - 12, 540 + dy, F.anton(610), BL, { align: 'center', track: 4 }); c.restore();
-    c.save(); c.translate(lerp(1500, 0, b), 0); txt(c, 'LOVE', W / 2 + 14, 1052 - dy, F.anton(610), RD, { align: 'center', track: 4 }); c.restore();
-    c.restore();
-    // pulse line
-    c.save(); c.globalCompositeOperation = 'multiply'; c.strokeStyle = BL; c.lineWidth = 9; c.lineJoin = 'round'; c.beginPath(); const hd = P(t, 27.85, 29.3, E.lin) * (W + 100); for (let x = 0; x < hd; x += 6) { const k = mod(x / 520, 1), y = k > .44 && k < .47 ? -60 : k >= .47 && k < .505 ? 240 : k >= .505 && k < .54 ? -170 : k > .6 && k < .68 ? 34 : 0; x ? c.lineTo(x, 574 - y) : c.moveTo(x, 574); } c.stroke(); c.restore();
-    for (const [x, y] of [[70, 70], [W - 70, 70], [70, H - 70], [W - 70, H - 70]]) { c.strokeStyle = '#1a1a2a'; c.lineWidth = 2; c.beginPath(); c.arc(x, y, 15, 0, TAU); c.moveTo(x - 26, y); c.lineTo(x + 26, y); c.moveTo(x, y - 26); c.lineTo(x, y + 26); c.stroke(); }
-    Object.assign(o, { ...LT, grain: .17, ca: .15, vig: .1, shake: [beat * .002, 0] });
-  },
-};
-
 // ================================================================ 10 · YIN & YANG — contour lines against circuit lines
-let YY;
+export let YY;
 export const yinyang = {
   init() { // pre-draw both textures once
     const S = 1400, [a, x] = canvas(S, S), [b, y] = canvas(S, S); x.fillStyle = '#f5f4ef'; x.fillRect(0, 0, S, S); x.strokeStyle = '#111'; x.lineWidth = 2.2;
     const G = 175, f = []; for (let j = 0; j <= G; j++) for (let i = 0; i <= G; i++) f.push(fbm(i * .028, j * .028, 4) * 8 + Math.hypot(i - 87, j - 87) * .035); const at = (i, j) => f[j * (G + 1) + i], q = S / G; x.beginPath(); for (let l = -8; l < 10; l += .42) for (let j = 0; j < G; j++) for (let i = 0; i < G; i++) { const v = [at(i, j), at(i + 1, j), at(i + 1, j + 1), at(i, j + 1)], pts = [], e = [[0, 0, 1, 0], [1, 0, 1, 1], [1, 1, 0, 1], [0, 1, 0, 0]]; for (let k = 0; k < 4; k++) { const A0 = v[k], B0 = v[(k + 1) % 4]; if ((A0 < l) !== (B0 < l)) { const u = (l - A0) / (B0 - A0); pts.push([(i + lerp(e[k][0], e[k][2], u)) * q, (j + lerp(e[k][1], e[k][3], u)) * q]); } } if (pts.length >= 2) { x.moveTo(...pts[0]); x.lineTo(...pts[1]); } } x.stroke();
     y.fillStyle = '#0b0b0d'; y.fillRect(0, 0, S, S); y.strokeStyle = y.fillStyle = '#f5f4ef'; y.lineWidth = 2.2; const r = rng(4), g = 28, used = new Set(); const D = [[1, 0], [1, 1], [0, 1], [-1, 1], [-1, 0], [-1, -1], [0, -1], [1, -1]]; for (let n = 0; n < 900; n++) { let i = r() * 50 | 0, j = r() * 50 | 0, d = r() * 4 | 0; d *= 2; if (used.has(i + ',' + j)) continue; const p = [[i, j]]; used.add(i + ',' + j); for (let k = 0; k < 16; k++) { if (r() < .22) d = mod(d + (r() < .5 ? 1 : -1), 8); const ni = i + D[d][0], nj = j + D[d][1]; if (used.has(ni + ',' + nj) || ni < 0 || nj < 0 || ni > 50 || nj > 50) break; i = ni; j = nj; used.add(i + ',' + j); p.push([i, j]); } if (p.length < 2) continue; y.beginPath(); p.forEach((k, m) => m ? y.lineTo(k[0] * g, k[1] * g) : y.moveTo(k[0] * g, k[1] * g)); y.stroke(); for (const k of [p[0], p[p.length - 1]]) { y.beginPath(); y.arc(k[0] * g, k[1] * g, 5.5, 0, TAU); r() < .5 ? y.fill() : (y.stroke()); } }
     YY = { a, b, S };
-  },
-  draw(c, t, L, o) {
-    fill(c, '#e9e8e2'); c.fillStyle = '#131316'; c.fillRect(0, 0, W / 2, H); const y0 = C('yin', 'yin'), y1 = C('yin', 'yang'), R = 372, inn = P(t, 29.55, 30.5, E.outX), end = P(t, 31.0, 31.86, E.in), Z = lerp(3.4, 1, inn) * (1 + end * 48), rot = lerp(2.6, 0, P(t, 29.5, 31.2, E.out)) + (t - 30) * .55 - end * .9; const ex = 0, ey = R / 2, zt = P(end, 0, .22, E.io); // zoom target: black dot in the white half
-    grid.polar(c, '#77756e', W / 2, H / 2, R + 34, 34, 22, 90, .32, -t * .08); c.save(); c.translate(W / 2, H / 2); c.scale(Z, Z); c.rotate(rot * (1 - end) + end * rot); c.translate(0, ey * zt);
-    const half = (tx, s) => { c.save(); c.beginPath(); if (s > 0) { c.arc(0, 0, R, -PI / 2, PI / 2); c.arc(0, R / 2, R / 2, PI / 2, -PI / 2, true); c.arc(0, -R / 2, R / 2, PI / 2, -PI / 2, false); } else { c.arc(0, 0, R, PI / 2, -PI / 2); c.arc(0, -R / 2, R / 2, -PI / 2, PI / 2, false); c.arc(0, R / 2, R / 2, -PI / 2, PI / 2, true); } c.clip(); c.rotate(-rot * .6); c.drawImage(tx, -YY.S / 2 * .72, -YY.S / 2 * .72, YY.S * .72, YY.S * .72); c.restore(); };
-    c.save(); c.shadowColor = 'rgba(0,0,0,.45)'; c.shadowBlur = 70; c.shadowOffsetY = 34; c.fillStyle = '#111'; c.beginPath(); c.arc(0, 0, R, 0, TAU); c.fill(); c.restore(); half(YY.b, 1); half(YY.a, -1);
-    const e1 = P(t, y0, y0 + .4, E.back), e2 = P(t, y1, y1 + .4, E.back); c.fillStyle = '#0b0b0d'; c.beginPath(); c.arc(0, -R / 2, 66 * Math.max(0, e1), 0, TAU); c.fill(); c.fillStyle = '#f5f4ef'; c.beginPath(); c.arc(0, R / 2, 66 * Math.max(0, e2), 0, TAU); c.fill();
-    if (e2 > .1) { c.save(); c.translate(0, R / 2); c.rotate(-rot); c.strokeStyle = '#111'; c.lineWidth = 2; for (let i = 1; i < 9; i++) { c.beginPath(); for (let a = 0; a <= 60; a++) { const q = a / 60 * TAU, r = i * 6.6 * (1 + .1 * noise(Math.cos(q) * 1.4 + i * .2, Math.sin(q) * 1.4)) * e2; a ? c.lineTo(Math.cos(q) * r, Math.sin(q) * r * 1.12) : c.moveTo(Math.cos(q) * r, Math.sin(q) * r * 1.12); } c.stroke(); } c.restore(); }
-    if (e1 > .1) { c.save(); c.translate(0, -R / 2); c.rotate(-rot); cursor(c, 0, 0, 50 * e1, OR); c.restore(); } c.restore();
-    kin(c, 'yin', 130, H / 2 + 60, F.ital(230), '#f5f4ef', t, y0, { size: 210, out: 31.15, d: .4 }); kin(c, 'yang', W - 90, H / 2 + 60, F.ital(230), '#0b0b0d', t, y1, { size: 210, align: 'right', out: 31.15, d: .4 });
-    Object.assign(o, { ...LT, vig: .4, vigC: [.1, .1, .1], ca: .25, grain: .11, zb: end * .22, bloom: .15 });
   },
 };
 
@@ -178,8 +145,8 @@ export const came = {
     [['r', 0, 0], ['r', 4, 1], ['b', 3, 1], ['p', 5, 1], ['p', 6, 1], ['p', 7, 2], ['p', 0, 1], ['p', 2, 2], ['b', 5, 0]].forEach(([k, x, z]) => add(k, x, z, false)); [['q', 2, 2], ['r', 7, 4], ['p', 4, 6], ['p', 6, 6], ['b', 1, 4]].forEach(([k, x, z]) => add(k, x, z, true)); const king = add('k', 3, 3, false);
     s.add(new THREE.HemisphereLight('#6fa3e8', '#03060c', .75)); const sp = new THREE.SpotLight('#dfeaff', 420, 40, .5, .6, 1.8); sp.position.set(6, 12, 6); sp.target.position.set(-.5, 0, -.5); sp.castShadow = true; sp.shadow.mapSize.set(1536, 1536); sp.shadow.radius = 4; s.add(sp, sp.target); const rm = new THREE.PointLight('#ff5a1f', 60, 16, 1.8); rm.position.set(-6, 3, -5); s.add(rm); CH = { s, cam, king, sp };
   },
-  draw(c, t, L, o) {
-    fill(c, '#050b14', '#0a1626'); const { s, cam, king } = CH, ca = C('came', 'came'), f = P(t, ca + .02, ca + .62, u => u < .7 ? (u / .7) ** 2.3 : 1 - Math.sin((u - .7) / .3 * PI) * .09); king.position.set(-.5 + f * .35, .4 * Math.sin(f * PI / 2), -.5); king.rotation.z = -f * 1.42; king.rotation.x = f * .25; const u = P(t, 42.8, 45.3, E.out), an = lerp(.25, .85, u); cam.position.set(Math.sin(an) * lerp(5.2, 7.6, u), lerp(1.7, 3.7, u), Math.cos(an) * lerp(5.2, 7.6, u)); cam.lookAt(-.4 + 1.5 * u * .4, .85, -.4); cam.setViewOffset(W, H, -250, -20, W, H); import3(); draw3(c, s, cam);
+  draw(c, t, L, o, bare) {
+    fill(c, '#050b14', '#0a1626'); const { s, cam, king } = CH, ca = C('came', 'came'), f = P(t, ca + .02, ca + .62, u => u < .7 ? (u / .7) ** 2.3 : 1 - Math.sin((u - .7) / .3 * PI) * .09); king.position.set(-.5 + f * .35, .4 * Math.sin(f * PI / 2), -.5); king.rotation.z = -f * 1.42; king.rotation.x = f * .25; const u = P(t, 42.8, 45.3, E.out), an = lerp(.25, .85, u); cam.position.set(Math.sin(an) * lerp(5.2, 7.6, u), lerp(1.7, 3.7, u), Math.cos(an) * lerp(5.2, 7.6, u)); cam.lookAt(-.4 + 1.5 * u * .4, .85, -.4); cam.setViewOffset(W, H, bare ? 120 : -250, bare ? 40 : -20, W, H); import3(); draw3(c, s, cam); if (bare) return;
     // evaluation graph drawn like a move tree across the frame
     { const g = c.createLinearGradient(0, 0, 900, 0); g.addColorStop(0, 'rgba(3,7,14,.92)'); g.addColorStop(.6, 'rgba(3,7,14,.6)'); g.addColorStop(1, 'rgba(3,7,14,0)'); c.fillStyle = g; c.fillRect(0, 0, 900, H); } grid.cross(c, '#6fa3e8', [0, 0], 120, 5, .16); verb(c, 'VENI', t, 42.95, '#f0f6ff'); txt(c, 'I came', 104, 330, F.ital(74), OR, { a: P(t, ca, ca + .25) });
     const a = P(t, 43.25, 43.6); txt(c, '1997', 96, 560, F.wide(120, 900), '#f0f6ff', { track: -4, a }); txt(c, 'A machine beats the', 100, 622, F.arch(34, 600), '#a9c4e8', { a }); txt(c, 'world chess champion', 100, 664, F.arch(34, 600), '#a9c4e8', { a });
@@ -193,11 +160,12 @@ const import3 = () => { const r = renderer(); if (!r.shadowMap.enabled) { r.shad
 // ================================================================ 15 · I SAW — 2012, a street from 1900 through machine eyes
 const BX = [[680, 705, 92, 178, 'person', .98], [125, 645, 66, 130, 'person', .96], [100, 695, 78, 186, 'person', .97], [800, 725, 50, 140, 'person', .95], [595, 488, 72, 112, 'carriage', .93], [770, 540, 215, 215, 'cart', .91], [1073, 275, 58, 66, 'person', .88], [550, 640, 60, 110, 'person', .94], [632, 645, 62, 100, 'person', .92], [1113, 525, 46, 56, 'sign', .86], [918, 430, 46, 72, 'street lamp', .9], [412, 558, 50, 42, 'basket', .81], [440, 755, 90, 125, 'person', .95], [235, 580, 62, 115, 'person', .89], [900, 630, 60, 120, 'person', .93], [1100, 700, 62, 130, 'person', .9], [468, 520, 34, 74, 'horse', .84], [505, 570, 60, 100, 'person', .87]];
 export const saw = {
-  draw(c, t, L, o) {
+  draw(c, t, L, o, bare) {
     const sw = C('saw', 'saw'), u = P(t, 45.1, 47.5, E.sine), cx = lerp(.47, .53, u), cy = lerp(.76, .665, u), zm = lerp(1.5, 1.14, u), scan = lerp(1.1, -.12, P(t, sw - .05, sw + .75, E.io)); A.mulberry.draw(c, { cx, cy, zoom: zm, amp: .075, focus: .72, dof: .4, cam: [lerp(.7, -.7, u), -.15], gm: .82, cA: '#02100f', cB: '#1e6a66', cC: '#e6fff4', con: 1.12, expo: .92, scan, scanSoft: .006, mA: '#010d0c', mB: '#4dffc3', mv0: .45, t, fog: .25, fogC: '#04201f' });
     c.fillStyle = 'rgba(77,255,195,.035)'; for (let y = mod(t * 40, 6); y < H; y += 6) c.fillRect(0, y, W, 2);
     const asp = (W / H) / (1920 / 1417), sx = f => W / 2 + (f / 1200 - cx) * W * zm, sy = f => H / 2 + (f / 886 - cy) * H * zm * asp;
-    BX.forEach(([x, y, w, h, n, p], i) => { const X = sx(x), Y = sy(y), ww = w / 1200 * W * zm, hh = h / 886 * H * zm * asp, on = sw - .05 + (1.1 - (X + ww / 2) / W) * .58 + .06, a = P(t, on, on + .16, E.out); if (a <= 0 || Y < 330) return; const k = lerp(1.5, 1, a), CX = X + ww / 2, CY = Y + hh / 2, col = n === 'person' ? '#ffe14d' : '#ff7ad9'; c.save(); c.globalAlpha = a; c.strokeStyle = col; c.lineWidth = 3; c.strokeRect(CX - ww * k / 2, CY - hh * k / 2, ww * k, hh * k); c.fillStyle = rgba(col, .1); c.fillRect(CX - ww / 2, CY - hh / 2, ww, hh); const s = n + ' ' + (p * a).toFixed(2), tww = tw(c, s, F.mono(19, 700)) + 14; c.fillStyle = col; c.fillRect(CX - ww / 2 - 1.5, CY - hh / 2 - 27, tww, 27); txt(c, s, CX - ww / 2 + 6, CY - hh / 2 - 7, F.mono(19, 700), '#04120f'); c.restore(); });
+    BX.forEach(([x, y, w, h, n, p], i) => { const X = sx(x), Y = sy(y), ww = w / 1200 * W * zm, hh = h / 886 * H * zm * asp, on = sw - .05 + (1.1 - (X + ww / 2) / W) * .58 + .06, a = P(t, on, on + .16, E.out); if (a <= 0 || (Y < 330 && !bare)) return; const k = lerp(1.5, 1, a), CX = X + ww / 2, CY = Y + hh / 2, col = n === 'person' ? '#ffe14d' : '#ff7ad9'; c.save(); c.globalAlpha = a; c.strokeStyle = col; c.lineWidth = 3; c.strokeRect(CX - ww * k / 2, CY - hh * k / 2, ww * k, hh * k); c.fillStyle = rgba(col, .1); c.fillRect(CX - ww / 2, CY - hh / 2, ww, hh); const s = n + ' ' + (p * a).toFixed(2), tww = tw(c, s, F.mono(19, 700)) + 14; c.fillStyle = col; c.fillRect(CX - ww / 2 - 1.5, CY - hh / 2 - 27, tww, 27); txt(c, s, CX - ww / 2 + 6, CY - hh / 2 - 7, F.mono(19, 700), '#04120f'); c.restore(); });
+    if (bare) return;
     const g = c.createLinearGradient(0, 0, 0, 560); g.addColorStop(0, 'rgba(1,14,13,.94)'); g.addColorStop(1, 'rgba(1,14,13,0)'); c.fillStyle = g; c.fillRect(0, 0, W, 560);
     verb(c, 'VIDI', t, 45.25, '#e6fff4'); txt(c, 'I saw', 104, 330, F.ital(74), '#ffe14d', { a: P(t, sw, sw + .25) });
     // error-rate chart
@@ -244,10 +212,11 @@ export const minds = {
 
 // ================================================================ 18 · KNOWLEDGE — the reading room, tokenised
 export const knowledge = {
-  draw(c, t, L, o) {
+  draw(c, t, L, o, bare) {
     const k = C('knowledge', 'knowledge'), u = P(t, 52.8, 55.0, E.out), sc = lerp(1.15, -.1, P(t, k - .1, k + 1.0, E.io)); A.reading.draw(c, { cx: .5, cy: lerp(.52, .47, u), zoom: lerp(1.75, 1.16, u), amp: .13, focus: .5, dof: .35, cam: [lerp(.8, -.4, u), lerp(-.7, .4, u)], sat: 1.1, con: 1.12, expo: .74, gm: .3, cA: '#0a0602', cB: '#8a5a1e', cC: '#ffe9b8', scan: sc, dir: 1, scanSoft: .012, mA: '#140300', mB: '#ff6a24', t });
     // letters lift off towards the camera
     c.save(); c.globalCompositeOperation = 'lighter'; const ch = 'abcdefghijklmnopqrstuvwxyzαβγδλπΣאבג知識書あいウصضطжщ0123456789&§¶'; setF(c, F.serif(40)); for (let i = 0; i < 260; i++) { const z = mod(h1(i) - (t - 52.9) * .42, 1), k2 = 1 / (z + .13), a = h1(i + 300) * TAU, r = 60 + h1(i + 600) * 210; const x = W / 2 + Math.cos(a) * r * k2, y = H * .5 + Math.sin(a) * r * k2 * .62; if (x < -60 || x > W + 60 || y < -60 || y > H + 60) continue; c.globalAlpha = clamp((1 - z) * 1.3) * clamp(z * 9) * .8 * P(t, 53.0, 53.6); c.fillStyle = i % 4 ? '#ffd9a0' : '#ff7a35'; c.font = `400 ${Math.min(120, 15 * k2)}px ISerif`; c.fillText(ch[i % ch.length], x, y); } c.restore();
+    if (bare) return;
     const g = c.createLinearGradient(0, 540, 0, H); g.addColorStop(0, 'rgba(10,4,0,0)'); g.addColorStop(1, 'rgba(10,4,0,.92)'); c.fillStyle = g; c.fillRect(0, 540, W, 540);
     kin(c, 'KNOWLEDGE', 84, 860, F.wide(196, 900), '#fff0d2', t, k - .03, { size: 196, track: -10, st: .02, d: .4 });
     const a = P(t, k + .1, k + .35); let x = 92; [['Web crawl', 60, '#ff6a24'], ['Curated web', 22, '#ffa35c'], ['Books', 16, '#ffd9a0'], ['Wiki', 3, '#ffffff']].forEach(([n, v, col], i) => { const w = v / 101 * 1736 * P(t, k + .1 + i * .06, k + .65 + i * .06, E.outX); c.fillStyle = col; c.fillRect(x, 916, Math.max(0, w - 5), 44); if (w > 20) { txt(c, v > 5 ? `${n} ${v}%` : v + '%', x + (v > 5 ? 12 : 4), 948, F.mono(v > 5 ? 24 : 20, 700), '#1a0800', { a }); } x += w; }); source(c, 'What GPT-3 read: training mix by weight · Brown et al., 2020', '#fff0d2', a, 96, 1010);
@@ -259,9 +228,10 @@ export const knowledge = {
 let TB;
 export const possib = {
   init() { const r = rng(77); TB = []; const go = (x, y, a, len, d, t0) => { const x2 = x + Math.cos(a) * len, y2 = y + Math.sin(a) * len * .92; TB.push([x, y, x2, y2, d, t0, r()]); if (d >= 8) return; const n = d < 2 ? 3 : r() < .3 ? 3 : 2, sp = lerp(1.0, .62, d / 8); for (let i = 0; i < n; i++) go(x2, y2, a + ((i / (n - 1)) - .5) * sp * 1.15 + (r() - .5) * .22, len * (.76 + r() * .12), d + 1, t0 + .13 + r() * .05); }; for (let i = 0; i < 5; i++) go(0, 0, (i - 2) * .52, 210, 0, 0); },
-  draw(c, t, L, o) {
+  draw(c, t, L, o, bare) {
     const p0 = C('possib', 'possibilities'), g0 = p0 - .28; fill(c, '#123fe0', '#0a28b4'); grid.mm(c, '#9fb8ff', [-(t - 54) * 40, (t - 54) * 12], 30, .55); const z = lerp(2.1, 1.22, P(t, 54.7, 57.0, E.out)); c.save(); c.translate(lerp(360, 130, P(t, 54.7, 56.8, E.out)), 470); c.scale(z, z); c.rotate(-.04 + (t - 55) * .03); c.lineCap = 'round';
     for (const [x, y, x2, y2, d, t0, h] of TB) { const q = P(t, g0 + t0, g0 + t0 + .24, E.out); if (q <= 0) continue; const ch = h > .12 + d * .02 ? 0 : 1; c.strokeStyle = ch ? OR : '#ffffff'; c.globalAlpha = ch ? 1 : clamp(1.05 - d * .085); c.lineWidth = Math.max(1.2, 9 - d * 1.05); c.beginPath(); c.moveTo(x, y); c.lineTo(lerp(x, x2, q), lerp(y, y2, q)); c.stroke(); if (q >= 1 && (d < 5 || h < .3)) { c.fillStyle = ch ? OR : '#fff'; c.beginPath(); c.arc(x2, y2, Math.max(2, 9 - d), 0, TAU); c.fill(); } } c.globalAlpha = 1; c.fillStyle = OR; c.beginPath(); c.arc(0, 0, 24, 0, TAU); c.fill(); c.restore();
+    if (bare) return;
     const n = Math.pow(10, P(t, g0, 56.8, E.io2) * 170), ex = Math.floor(Math.log10(n)); txt(c, 'positions on a Go board', 1440, 300, F.arch(34, 650), '#dfe8ff', { a: P(t, 55.0, 55.25) }); const wn = txt(c, '10', 1430, 230, F.wide(120, 900), '#fff', { track: -4, a: P(t, 55.0, 55.2) }); txt(c, String(ex), 1434 + wn, 172, F.wide(62, 900), OR, { a: P(t, 55.0, 55.2) });
     c.save(); const gr = c.createLinearGradient(0, 700, 0, H); gr.addColorStop(0, 'rgba(8,30,150,0)'); gr.addColorStop(1, 'rgba(8,30,150,.9)'); c.fillStyle = gr; c.fillRect(0, 700, W, 380); c.restore(); kin(c, 'POSSIBILITIES', 84, 1010, F.wide(176, 900), '#ffffff', t, p0 - .03, { size: 176, track: -10, st: .02, d: .4 });
     Object.assign(o, { bloom: .35, th: .8, vig: .35, vigC: [0, .02, .25], ca: .4, grain: .1, halT: [0, .1, .4] });
@@ -270,28 +240,17 @@ export const possib = {
 
 // ================================================================ 20 · WORK — Hine's mechanic becomes an outline
 export const work = {
-  draw(c, t, L, o) {
+  draw(c, t, L, o, bare) {
     const w0 = C('ourwork', 'work'), u = P(t, 56.9, 59.9, E.sine), sc = lerp(-.15, 1.15, P(t, w0 + .15, w0 + 1.15, E.io)); fill(c, '#111210');
     const ph = sc2 => A.hine.draw(c, { cx: lerp(.5, .52, u), cy: lerp(.47, .4, u), zoom: lerp(1.1, 1.24, u), amp: .11, focus: .4, cam: [lerp(-.8, .8, u), .2], dof: .35, gm: 1, cA: '#0c0f0c', cB: '#68705c', cC: '#f2efdc', con: 1.18, expo: 1.05, scan: -9, contour: sc2, mA: '#0c0f0c', mB: '#ff5a1f', t });
     ph(0); // right-to-left takeover: human left, machine right
     if (sc > 0) { c.save(); c.beginPath(); c.rect(W * (1 - sc), 0, W * sc, H); c.clip(); ph(1); c.restore(); c.fillStyle = '#ffd0b0'; c.fillRect(W * (1 - sc) - 3, 0, 6, H); rad(c, W * (1 - sc), H / 2, 520, [[0, rgba(OR, .4)], [1, rgba(OR, 0)]], 1, 'lighter'); }
     grid.dots(c, '#f2efdc', [0, 0], 72, 1.4, .25);
+    if (bare) return;
     // dimension lines, like a technical drawing of a job
     const a = P(t, 57.25, 57.6); c.save(); c.globalAlpha = a; c.strokeStyle = '#f2efdc'; c.lineWidth = 2; c.setLineDash([10, 8]); c.strokeRect(560, 330, 1060, 720); c.setLineDash([]); c.beginPath(); c.moveTo(560, 300); c.lineTo(lerp(560, 1620, a), 300); c.moveTo(560, 288); c.lineTo(560, 312); c.moveTo(1620, 288); c.lineTo(1620, 312); c.stroke(); c.restore();
     const g = c.createLinearGradient(0, 640, 0, H); g.addColorStop(0, 'rgba(8,10,8,0)'); g.addColorStop(1, 'rgba(8,10,8,.9)'); c.fillStyle = g; c.fillRect(0, 640, W, 440);
     kin(c, 'OUR', 90, 830, F.wide(120, 900), '#f2efdc', t, C('ourwork', 'our'), { size: 120, track: -5, st: .03, d: .4 }); kin(c, 'WORK', 80, 1012, F.wide(236, 900), OR, t, w0, { size: 230, track: -12, st: .04, d: .45, scramble: 1 }); source(c, 'Lewis Hine, Power house mechanic, 1920', '#f2efdc', a, W - 610, 1030);
     Object.assign(o, { bloom: .42, th: .6, vig: .6, ca: .5, grain: .13 });
-  },
-};
-
-// ================================================================ 21 · OUTRO — everything collapses back into the cursor
-export const outro = {
-  draw(c, t, L, o) {
-    fill(c, '#04060c'); const parts = [['minds', 52.7], ['knowledge', 54.6], ['possib', 56.8], ['work', 59.4]], S = { minds, knowledge, possib, work }; const a = P(t, 59.5, 60.3, E.io), b = P(t, 60.45, 61.15, E.in); if (!outro.pic) { outro.pic = parts.map(([k, tt]) => { const [m, x] = canvas(960, 540); x.save(); x.scale(.5, .5); S[k].draw(x, tt, 0, {}); x.restore(); return m; }); }
-    if (b < 1) { // four slabs press together until they are the cursor
-      const N = 4, w0 = W / N, sh = lerp(1, .8, a) * lerp(1, .0555 / .8 * 1.03, b), sw = lerp(lerp(w0 * 1.0, 330, a), 10, b), gp = lerp(0, 26, a) * (1 - b), foc = 1 - P(t, 59.5, 60.05, E.io);
-      outro.pic.forEach((p, i) => { const x = W / 2 + (i - 1.5) * (sw + gp), hh = H * sh, k = P(t, 60.0 + i * .1, 60.5 + i * .1, E.io), y0 = H / 2 - hh / 2 + (i % 2 ? 1 : -1) * 60 * Math.sin(PI * a) ; const sx0 = [250, 330, 230, 380][i], full = foc > 0 && i === 3; c.save(); c.globalAlpha = i === 3 ? 1 : P(a, .25, .7); if (full) { const fx = lerp(x - sw / 2, 0, foc), fw = lerp(sw, W, foc); c.drawImage(p, lerp(sx0, 0, foc), 0, lerp(sw / hh * 540, 960, foc), 540, fx, lerp(y0, 0, foc), fw, lerp(hh, H, foc)); } else c.drawImage(p, sx0, 0, Math.min(400, sw / hh * 540), 540, x - sw / 2, y0, sw, hh); c.fillStyle = OR; c.globalAlpha = 1; if (k > 0) c.fillRect(x - sw / 2, y0 + hh * (1 - k), sw, hh * k); c.restore(); }); }
-    const g = P(t, 61.0, 61.2); if (g > 0) { const f = 1 - P(t, 61.15, 61.9, E.out), on = t < 61.6 ? 1 : (mod(t - 61.6, .5) < .28 ? 1 : 0), end = t > 62.75 ? 0 : 1; grid.cross(c, '#9fb4dd', [0, 0], 160, 6, .12 * (1 - f) * end); rad(c, W / 2, H / 2, 480 + f * 900, [[0, rgba(OR, .55 + f * .4)], [1, rgba(OR, 0)]], g * on * end, 'lighter'); cursor(c, W / 2, H / 2, 74, '#ffb38a', on * end * g); cursor(c, W / 2, H / 2, 62, '#fff3ea', on * end * g * .9); }
-    Object.assign(o, { bloom: .5, th: .5, vig: .5, ca: .5, zb: b > 0 && b < 1 ? b * .12 : 0, flash: 0 });
   },
 };
