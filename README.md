@@ -20,9 +20,11 @@ Lernvideos für Deutschsprachige, die Türkisch lernen, mit türkischer Aussprac
 
 Die Videos liegen jeweils im Ordner `output/`. Die Wortlisten stehen in den READMEs der Ordner.
 
-## Essay-Film
+## Essay-Filme
 
 [AI: I came, I saw, I conquered](ai-essay-film/): Doku-Essay auf Englisch, 16:9, 84 s, Motion Graphics, 2.5D-Archivbilder und 3D, komplett im Code erzeugt.
+
+[AI: Someone has to pay the bills](ai-bills-film/): Doku-Essay auf Englisch über die Kosten von KI, 16:9, 4:43 min, 60 % Motion Graphics, 40 % 2.5D-Editorial-Look.
 
 ## Technik
 

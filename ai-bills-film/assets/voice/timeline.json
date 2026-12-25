@@ -1,0 +1,2887 @@
+{
+ "duration": 283.44,
+ "phrases": [
+  {
+   "id": "t1",
+   "text": "Artificial intelligence is one of the fastest-growing industries in the world.",
+   "t0": 2.6,
+   "t1": 7.567,
+   "words": [
+    [
+     "Artificial",
+     2.6,
+     3.264
+    ],
+    [
+     "intelligence",
+     3.264,
+     4.502
+    ],
+    [
+     "is",
+     4.502,
+     4.689
+    ],
+    [
+     "one",
+     4.69,
+     4.852
+    ],
+    [
+     "of",
+     4.852,
+     4.939
+    ],
+    [
+     "the",
+     4.94,
+     5.102
+    ],
+    [
+     "fastest-growing",
+     5.102,
+     6.227
+    ],
+    [
+     "industries",
+     6.227,
+     6.939
+    ],
+    [
+     "in",
+     6.94,
+     7.027
+    ],
+    [
+     "the",
+     7.027,
+     7.152
+    ],
+    [
+     "world",
+     7.152,
+     7.99
+    ]
+   ]
+  },
+  {
+   "id": "t2",
+   "text": "Billions of dollars are being invested into new technologies, powerful computers, and increasingly intelligent AI systems.",
+   "t0": 8.017,
+   "t1": 17.398,
+   "words": [
+    [
+     "Billions",
+     8.052,
+     8.577
+    ],
+    [
+     "of",
+     8.577,
+     8.739
+    ],
+    [
+     "dollars",
+     8.739,
+     9.327
+    ],
+    [
+     "are",
+     9.327,
+     9.452
+    ],
+    [
+     "being",
+     9.452,
+     9.752
+    ],
+    [
+     "invested",
+     9.752,
+     10.314
+    ],
+    [
+     "into",
+     10.314,
+     10.602
+    ],
+    [
+     "new",
+     10.602,
+     10.839
+    ],
+    [
+     "technologies",
+     10.839,
+     12.127
+    ],
+    [
+     "powerful",
+     12.289,
+     12.902
+    ],
+    [
+     "computers",
+     12.902,
+     14.002
+    ],
+    [
+     "and",
+     14.139,
+     14.277
+    ],
+    [
+     "increasingly",
+     14.277,
+     15.289
+    ],
+    [
+     "intelligent",
+     15.289,
+     16.102
+    ],
+    [
+     "AI",
+     16.102,
+     16.614
+    ],
+    [
+     "systems",
+     16.614,
+     17.677
+    ]
+   ]
+  },
+  {
+   "id": "b1",
+   "text": "But behind this technological revolution lies a massive financial problem.",
+   "t0": 18.198,
+   "t1": 23.488,
+   "words": [
+    [
+     "But",
+     18.198,
+     18.288
+    ],
+    [
+     "behind",
+     18.288,
+     18.838
+    ],
+    [
+     "this",
+     18.838,
+     19.1
+    ],
+    [
+     "technological",
+     19.1,
+     19.963
+    ],
+    [
+     "revolution",
+     19.963,
+     21.113
+    ],
+    [
+     "lies",
+     21.113,
+     21.538
+    ],
+    [
+     "a",
+     21.538,
+     21.675
+    ],
+    [
+     "massive",
+     21.675,
+     22.3
+    ],
+    [
+     "financial",
+     22.3,
+     22.875
+    ],
+    [
+     "problem",
+     22.875,
+     23.888
+    ]
+   ]
+  },
+  {
+   "id": "b2",
+   "text": "Artificial intelligence is extremely expensive.",
+   "t0": 24.188,
+   "t1": 27.463,
+   "words": [
+    [
+     "Artificial",
+     24.188,
+     24.807
+    ],
+    [
+     "intelligence",
+     24.807,
+     25.782
+    ],
+    [
+     "is",
+     25.782,
+     25.957
+    ],
+    [
+     "extremely",
+     25.957,
+     26.682
+    ],
+    [
+     "expensive",
+     26.682,
+     27.882
+    ]
+   ]
+  },
+  {
+   "id": "d1",
+   "text": "Developing an advanced AI model requires thousands of powerful processors,",
+   "t0": 28.963,
+   "t1": 34.67,
+   "words": [
+    [
+     "Developing",
+     28.967,
+     29.579
+    ],
+    [
+     "an",
+     29.579,
+     29.692
+    ],
+    [
+     "advanced",
+     29.692,
+     30.292
+    ],
+    [
+     "AI",
+     30.292,
+     30.792
+    ],
+    [
+     "model",
+     30.792,
+     31.604
+    ],
+    [
+     "requires",
+     31.604,
+     32.242
+    ],
+    [
+     "thousands",
+     32.242,
+     32.917
+    ],
+    [
+     "of",
+     32.917,
+     33.079
+    ],
+    [
+     "powerful",
+     33.079,
+     33.667
+    ],
+    [
+     "processors",
+     33.667,
+     34.917
+    ]
+   ]
+  },
+  {
+   "id": "d2",
+   "text": "enormous data centers,",
+   "t0": 34.92,
+   "t1": 36.494,
+   "words": [
+    [
+     "enormous",
+     34.94,
+     35.453
+    ],
+    [
+     "data",
+     35.453,
+     35.803
+    ],
+    [
+     "centers",
+     35.803,
+     36.715
+    ]
+   ]
+  },
+  {
+   "id": "d3",
+   "text": "highly skilled researchers,",
+   "t0": 36.794,
+   "t1": 38.447,
+   "words": [
+    [
+     "highly",
+     36.805,
+     37.168
+    ],
+    [
+     "skilled",
+     37.168,
+     37.555
+    ],
+    [
+     "researchers",
+     37.555,
+     38.68
+    ]
+   ]
+  },
+  {
+   "id": "d4",
+   "text": "and massive amounts of electricity.",
+   "t0": 38.697,
+   "t1": 40.913,
+   "words": [
+    [
+     "and",
+     38.712,
+     38.862
+    ],
+    [
+     "massive",
+     38.862,
+     39.412
+    ],
+    [
+     "amounts",
+     39.412,
+     39.937
+    ],
+    [
+     "of",
+     39.937,
+     40.062
+    ],
+    [
+     "electricity",
+     40.062,
+     41.262
+    ]
+   ]
+  },
+  {
+   "id": "c1",
+   "text": "Training a single advanced model can cost hundreds of millions of dollars,",
+   "t0": 41.713,
+   "t1": 46.62,
+   "words": [
+    [
+     "Training",
+     41.713,
+     42.24
+    ],
+    [
+     "a",
+     42.24,
+     42.39
+    ],
+    [
+     "single",
+     42.39,
+     42.827
+    ],
+    [
+     "advanced",
+     42.827,
+     43.39
+    ],
+    [
+     "model",
+     43.39,
+     43.852
+    ],
+    [
+     "can",
+     43.852,
+     44.065
+    ],
+    [
+     "cost",
+     44.065,
+     44.502
+    ],
+    [
+     "hundreds",
+     44.502,
+     45.052
+    ],
+    [
+     "of",
+     45.052,
+     45.227
+    ],
+    [
+     "millions",
+     45.227,
+     45.715
+    ],
+    [
+     "of",
+     45.715,
+     45.865
+    ],
+    [
+     "dollars",
+     45.865,
+     46.902
+    ]
+   ]
+  },
+  {
+   "id": "c2",
+   "text": "and those expenses are only the beginning.",
+   "t0": 46.97,
+   "t1": 49.547,
+   "words": [
+    [
+     "and",
+     46.984,
+     47.084
+    ],
+    [
+     "those",
+     47.084,
+     47.359
+    ],
+    [
+     "expenses",
+     47.359,
+     48.26
+    ],
+    [
+     "are",
+     48.259,
+     48.484
+    ],
+    [
+     "only",
+     48.484,
+     48.885
+    ],
+    [
+     "the",
+     48.884,
+     48.984
+    ],
+    [
+     "beginning",
+     48.984,
+     49.959
+    ]
+   ]
+  },
+  {
+   "id": "u1",
+   "text": "Unlike traditional software, artificial intelligence costs money every time someone uses it.",
+   "t0": 50.747,
+   "t1": 57.393,
+   "words": [
+    [
+     "Unlike",
+     50.747,
+     51.174
+    ],
+    [
+     "traditional",
+     51.174,
+     51.862
+    ],
+    [
+     "software",
+     51.862,
+     52.912
+    ],
+    [
+     "artificial",
+     53.074,
+     53.787
+    ],
+    [
+     "intelligence",
+     53.787,
+     54.624
+    ],
+    [
+     "costs",
+     54.624,
+     55.137
+    ],
+    [
+     "money",
+     55.137,
+     55.537
+    ],
+    [
+     "every",
+     55.537,
+     55.899
+    ],
+    [
+     "time",
+     55.899,
+     56.324
+    ],
+    [
+     "someone",
+     56.324,
+     56.749
+    ],
+    [
+     "uses",
+     56.749,
+     57.224
+    ],
+    [
+     "it",
+     57.224,
+     57.787
+    ]
+   ]
+  },
+  {
+   "id": "u2",
+   "text": "Every generated image,",
+   "t0": 57.943,
+   "t1": 59.63,
+   "words": [
+    [
+     "Every",
+     57.943,
+     58.343
+    ],
+    [
+     "generated",
+     58.343,
+     58.98
+    ],
+    [
+     "image",
+     58.98,
+     59.843
+    ]
+   ]
+  },
+  {
+   "id": "u3",
+   "text": "every answered question,",
+   "t0": 59.93,
+   "t1": 61.533,
+   "words": [
+    [
+     "every",
+     59.935,
+     60.41
+    ],
+    [
+     "answered",
+     60.41,
+     60.885
+    ],
+    [
+     "question",
+     60.885,
+     61.835
+    ]
+   ]
+  },
+  {
+   "id": "u4",
+   "text": "and every line of generated code",
+   "t0": 61.833,
+   "t1": 63.822,
+   "words": [
+    [
+     "and",
+     61.845,
+     61.957
+    ],
+    [
+     "every",
+     61.957,
+     62.295
+    ],
+    [
+     "line",
+     62.295,
+     62.632
+    ],
+    [
+     "of",
+     62.632,
+     62.757
+    ],
+    [
+     "generated",
+     62.757,
+     63.382
+    ],
+    [
+     "code",
+     63.382,
+     64.22
+    ]
+   ]
+  },
+  {
+   "id": "u5",
+   "text": "requires computing power.",
+   "t0": 63.972,
+   "t1": 65.669,
+   "words": [
+    [
+     "requires",
+     63.989,
+     64.589
+    ],
+    [
+     "computing",
+     64.589,
+     65.151
+    ],
+    [
+     "power",
+     65.151,
+     65.989
+    ]
+   ]
+  },
+  {
+   "id": "m1",
+   "text": "With millions of people using AI every day, these expenses can quickly become enormous.",
+   "t0": 66.569,
+   "t1": 73.024,
+   "words": [
+    [
+     "With",
+     66.569,
+     66.764
+    ],
+    [
+     "millions",
+     66.764,
+     67.276
+    ],
+    [
+     "of",
+     67.276,
+     67.389
+    ],
+    [
+     "people",
+     67.389,
+     67.776
+    ],
+    [
+     "using",
+     67.776,
+     68.189
+    ],
+    [
+     "AI",
+     68.189,
+     68.826
+    ],
+    [
+     "every",
+     68.826,
+     69.164
+    ],
+    [
+     "day",
+     69.164,
+     69.914
+    ],
+    [
+     "these",
+     70.076,
+     70.339
+    ],
+    [
+     "expenses",
+     70.339,
+     71.064
+    ],
+    [
+     "can",
+     71.064,
+     71.276
+    ],
+    [
+     "quickly",
+     71.276,
+     71.739
+    ],
+    [
+     "become",
+     71.739,
+     72.151
+    ],
+    [
+     "enormous",
+     72.151,
+     73.289
+    ]
+   ]
+  },
+  {
+   "id": "e1",
+   "text": "Data centers need electricity around the clock.",
+   "t0": 74.024,
+   "t1": 77.191,
+   "words": [
+    [
+     "Data",
+     74.061,
+     74.411
+    ],
+    [
+     "centers",
+     74.411,
+     75.161
+    ],
+    [
+     "need",
+     75.161,
+     75.461
+    ],
+    [
+     "electricity",
+     75.461,
+     76.299
+    ],
+    [
+     "around",
+     76.299,
+     76.674
+    ],
+    [
+     "the",
+     76.674,
+     76.761
+    ],
+    [
+     "clock",
+     76.761,
+     77.611
+    ]
+   ]
+  },
+  {
+   "id": "e2",
+   "text": "Powerful processors require cooling, maintenance, and eventual replacement.",
+   "t0": 77.691,
+   "t1": 83.023,
+   "words": [
+    [
+     "Powerful",
+     77.691,
+     78.176
+    ],
+    [
+     "processors",
+     78.176,
+     78.976
+    ],
+    [
+     "require",
+     78.976,
+     79.551
+    ],
+    [
+     "cooling",
+     79.551,
+     80.401
+    ],
+    [
+     "maintenance",
+     80.551,
+     81.501
+    ],
+    [
+     "and",
+     81.639,
+     81.776
+    ],
+    [
+     "eventual",
+     81.776,
+     82.326
+    ],
+    [
+     "replacement",
+     82.326,
+     83.426
+    ]
+   ]
+  },
+  {
+   "id": "e3",
+   "text": "Companies must also pay employee salaries,",
+   "t0": 83.723,
+   "t1": 86.714,
+   "words": [
+    [
+     "Companies",
+     83.723,
+     84.225
+    ],
+    [
+     "must",
+     84.225,
+     84.512
+    ],
+    [
+     "also",
+     84.512,
+     84.962
+    ],
+    [
+     "pay",
+     84.962,
+     85.3
+    ],
+    [
+     "employee",
+     85.3,
+     85.9
+    ],
+    [
+     "salaries",
+     85.9,
+     86.975
+    ]
+   ]
+  },
+  {
+   "id": "e4",
+   "text": "purchase hardware,",
+   "t0": 87.014,
+   "t1": 88.176,
+   "words": [
+    [
+     "purchase",
+     87.014,
+     87.422
+    ],
+    [
+     "hardware",
+     87.422,
+     88.397
+    ]
+   ]
+  },
+  {
+   "id": "e5",
+   "text": "and continuously invest in research and development.",
+   "t0": 88.476,
+   "t1": 91.94,
+   "words": [
+    [
+     "and",
+     88.493,
+     88.593
+    ],
+    [
+     "continuously",
+     88.593,
+     89.531
+    ],
+    [
+     "invest",
+     89.531,
+     90.156
+    ],
+    [
+     "in",
+     90.156,
+     90.331
+    ],
+    [
+     "research",
+     90.331,
+     91.168
+    ],
+    [
+     "and",
+     91.168,
+     91.318
+    ],
+    [
+     "development",
+     91.318,
+     92.318
+    ]
+   ]
+  },
+  {
+   "id": "w1",
+   "text": "But where does all the money come from?",
+   "t0": 93.04,
+   "t1": 94.854,
+   "words": [
+    [
+     "But",
+     93.04,
+     93.148
+    ],
+    [
+     "where",
+     93.148,
+     93.298
+    ],
+    [
+     "does",
+     93.298,
+     93.536
+    ],
+    [
+     "all",
+     93.536,
+     93.798
+    ],
+    [
+     "the",
+     93.798,
+     93.936
+    ],
+    [
+     "money",
+     93.936,
+     94.311
+    ],
+    [
+     "come",
+     94.311,
+     94.586
+    ],
+    [
+     "from",
+     94.586,
+     95.223
+    ]
+   ]
+  },
+  {
+   "id": "w2",
+   "text": "AI companies generate revenue through subscriptions,",
+   "t0": 95.854,
+   "t1": 99.509,
+   "words": [
+    [
+     "AI",
+     95.866,
+     96.266
+    ],
+    [
+     "companies",
+     96.266,
+     97.228
+    ],
+    [
+     "generate",
+     97.228,
+     97.778
+    ],
+    [
+     "revenue",
+     97.778,
+     98.278
+    ],
+    [
+     "through",
+     98.278,
+     98.491
+    ],
+    [
+     "subscriptions",
+     98.491,
+     99.766
+    ]
+   ]
+  },
+  {
+   "id": "w3",
+   "text": "business contracts,",
+   "t0": 99.759,
+   "t1": 101.084,
+   "words": [
+    [
+     "business",
+     99.809,
+     100.209
+    ],
+    [
+     "contracts",
+     100.209,
+     101.259
+    ]
+   ]
+  },
+  {
+   "id": "w4",
+   "text": "API services,",
+   "t0": 101.334,
+   "t1": 102.809,
+   "words": [
+    [
+     "API",
+     101.344,
+     102.007
+    ],
+    [
+     "services",
+     102.007,
+     103.069
+    ]
+   ]
+  },
+  {
+   "id": "w5",
+   "text": "and licensing agreements.",
+   "t0": 103.059,
+   "t1": 104.679,
+   "words": [
+    [
+     "and",
+     103.071,
+     103.196
+    ],
+    [
+     "licensing",
+     103.196,
+     103.871
+    ],
+    [
+     "agreements",
+     103.871,
+     104.896
+    ]
+   ]
+  },
+  {
+   "id": "w6",
+   "text": "However, generating revenue does not necessarily mean generating profit.",
+   "t0": 105.379,
+   "t1": 110.774,
+   "words": [
+    [
+     "However",
+     105.395,
+     105.995
+    ],
+    [
+     "generating",
+     106.082,
+     106.707
+    ],
+    [
+     "revenue",
+     106.707,
+     107.457
+    ],
+    [
+     "does",
+     107.457,
+     107.67
+    ],
+    [
+     "not",
+     107.67,
+     107.92
+    ],
+    [
+     "necessarily",
+     107.92,
+     108.945
+    ],
+    [
+     "mean",
+     108.945,
+     109.582
+    ],
+    [
+     "generating",
+     109.582,
+     110.22
+    ],
+    [
+     "profit",
+     110.22,
+     111.17
+    ]
+   ]
+  },
+  {
+   "id": "w7",
+   "text": "A company can earn billions of dollars every year, and still lose money, because its operating expenses are even higher.",
+   "t0": 111.374,
+   "t1": 119.73,
+   "words": [
+    [
+     "A",
+     111.378,
+     111.453
+    ],
+    [
+     "company",
+     111.453,
+     111.953
+    ],
+    [
+     "can",
+     111.953,
+     112.166
+    ],
+    [
+     "earn",
+     112.166,
+     112.553
+    ],
+    [
+     "billions",
+     112.553,
+     113.178
+    ],
+    [
+     "of",
+     113.178,
+     113.341
+    ],
+    [
+     "dollars",
+     113.341,
+     113.941
+    ],
+    [
+     "every",
+     113.941,
+     114.316
+    ],
+    [
+     "year",
+     114.316,
+     114.903
+    ],
+    [
+     "and",
+     114.978,
+     115.116
+    ],
+    [
+     "still",
+     115.116,
+     115.491
+    ],
+    [
+     "lose",
+     115.491,
+     115.916
+    ],
+    [
+     "money",
+     115.916,
+     116.653
+    ],
+    [
+     "because",
+     116.803,
+     117.178
+    ],
+    [
+     "its",
+     117.178,
+     117.403
+    ],
+    [
+     "operating",
+     117.403,
+     118.028
+    ],
+    [
+     "expenses",
+     118.028,
+     118.753
+    ],
+    [
+     "are",
+     118.753,
+     118.903
+    ],
+    [
+     "even",
+     118.903,
+     119.216
+    ],
+    [
+     "higher",
+     119.216,
+     120.128
+    ]
+   ]
+  },
+  {
+   "id": "f1",
+   "text": "Another major problem is that many people expect artificial intelligence to be free, or extremely affordable.",
+   "t0": 120.93,
+   "t1": 128.42,
+   "words": [
+    [
+     "Another",
+     120.936,
+     121.336
+    ],
+    [
+     "major",
+     121.336,
+     121.698
+    ],
+    [
+     "problem",
+     121.698,
+     122.236
+    ],
+    [
+     "is",
+     122.236,
+     122.386
+    ],
+    [
+     "that",
+     122.386,
+     122.711
+    ],
+    [
+     "many",
+     122.711,
+     123.073
+    ],
+    [
+     "people",
+     123.073,
+     123.461
+    ],
+    [
+     "expect",
+     123.461,
+     123.973
+    ],
+    [
+     "artificial",
+     123.973,
+     124.686
+    ],
+    [
+     "intelligence",
+     124.686,
+     125.436
+    ],
+    [
+     "to",
+     125.436,
+     125.536
+    ],
+    [
+     "be",
+     125.536,
+     125.761
+    ],
+    [
+     "free",
+     125.761,
+     126.536
+    ],
+    [
+     "or",
+     126.723,
+     126.911
+    ],
+    [
+     "extremely",
+     126.911,
+     127.711
+    ],
+    [
+     "affordable",
+     127.711,
+     128.786
+    ]
+   ]
+  },
+  {
+   "id": "f2",
+   "text": "Companies offer free services to attract users, but every interaction still costs them money.",
+   "t0": 128.97,
+   "t1": 135.357,
+   "words": [
+    [
+     "Companies",
+     128.97,
+     129.577
+    ],
+    [
+     "offer",
+     129.577,
+     129.964
+    ],
+    [
+     "free",
+     129.964,
+     130.339
+    ],
+    [
+     "services",
+     130.339,
+     130.977
+    ],
+    [
+     "to",
+     130.977,
+     131.127
+    ],
+    [
+     "attract",
+     131.127,
+     131.639
+    ],
+    [
+     "users",
+     131.639,
+     132.602
+    ],
+    [
+     "but",
+     132.727,
+     132.927
+    ],
+    [
+     "every",
+     132.927,
+     133.302
+    ],
+    [
+     "interaction",
+     133.302,
+     134.002
+    ],
+    [
+     "still",
+     134.002,
+     134.289
+    ],
+    [
+     "costs",
+     134.289,
+     134.752
+    ],
+    [
+     "them",
+     134.752,
+     134.952
+    ],
+    [
+     "money",
+     134.952,
+     135.727
+    ]
+   ]
+  },
+  {
+   "id": "s1",
+   "text": "Even paid subscriptions are not always profitable.",
+   "t0": 136.357,
+   "t1": 139.814,
+   "words": [
+    [
+     "Even",
+     136.357,
+     136.666
+    ],
+    [
+     "paid",
+     136.666,
+     137.054
+    ],
+    [
+     "subscriptions",
+     137.054,
+     138.154
+    ],
+    [
+     "are",
+     138.154,
+     138.329
+    ],
+    [
+     "not",
+     138.329,
+     138.616
+    ],
+    [
+     "always",
+     138.616,
+     139.066
+    ],
+    [
+     "profitable",
+     139.066,
+     140.154
+    ]
+   ]
+  },
+  {
+   "id": "s2",
+   "text": "Heavy users can consume more computing resources than their monthly subscription covers.",
+   "t0": 140.314,
+   "t1": 146.419,
+   "words": [
+    [
+     "Heavy",
+     140.314,
+     140.64
+    ],
+    [
+     "users",
+     140.64,
+     141.203
+    ],
+    [
+     "can",
+     141.203,
+     141.403
+    ],
+    [
+     "consume",
+     141.403,
+     141.99
+    ],
+    [
+     "more",
+     141.99,
+     142.253
+    ],
+    [
+     "computing",
+     142.253,
+     142.853
+    ],
+    [
+     "resources",
+     142.853,
+     144.128
+    ],
+    [
+     "than",
+     144.128,
+     144.328
+    ],
+    [
+     "their",
+     144.328,
+     144.553
+    ],
+    [
+     "monthly",
+     144.553,
+     145.115
+    ],
+    [
+     "subscription",
+     145.115,
+     145.803
+    ],
+    [
+     "covers",
+     145.803,
+     146.703
+    ]
+   ]
+  },
+  {
+   "id": "p1",
+   "text": "As AI becomes more advanced, features such as video generation,",
+   "t0": 147.519,
+   "t1": 152.425,
+   "words": [
+    [
+     "As",
+     147.519,
+     147.763
+    ],
+    [
+     "AI",
+     147.763,
+     148.351
+    ],
+    [
+     "becomes",
+     148.351,
+     148.776
+    ],
+    [
+     "more",
+     148.776,
+     148.976
+    ],
+    [
+     "advanced",
+     148.976,
+     149.926
+    ],
+    [
+     "features",
+     150.101,
+     150.651
+    ],
+    [
+     "such",
+     150.651,
+     150.901
+    ],
+    [
+     "as",
+     150.901,
+     151.101
+    ],
+    [
+     "video",
+     151.101,
+     151.588
+    ],
+    [
+     "generation",
+     151.588,
+     152.826
+    ]
+   ]
+  },
+  {
+   "id": "p2",
+   "text": "complex reasoning,",
+   "t0": 152.625,
+   "t1": 153.96,
+   "words": [
+    [
+     "complex",
+     152.625,
+     153.218
+    ],
+    [
+     "reasoning",
+     153.218,
+     154.193
+    ]
+   ]
+  },
+  {
+   "id": "p3",
+   "text": "and autonomous agents,",
+   "t0": 154.21,
+   "t1": 155.719,
+   "words": [
+    [
+     "and",
+     154.229,
+     154.341
+    ],
+    [
+     "autonomous",
+     154.341,
+     155.041
+    ],
+    [
+     "agents",
+     155.041,
+     155.929
+    ]
+   ]
+  },
+  {
+   "id": "p4",
+   "text": "can require significantly more computing power, creating additional financial pressure.",
+   "t0": 156.019,
+   "t1": 161.776,
+   "words": [
+    [
+     "can",
+     156.019,
+     156.148
+    ],
+    [
+     "require",
+     156.148,
+     156.798
+    ],
+    [
+     "significantly",
+     156.798,
+     157.76
+    ],
+    [
+     "more",
+     157.76,
+     157.998
+    ],
+    [
+     "computing",
+     157.998,
+     158.585
+    ],
+    [
+     "power",
+     158.585,
+     159.348
+    ],
+    [
+     "creating",
+     159.51,
+     160.06
+    ],
+    [
+     "additional",
+     160.06,
+     160.71
+    ],
+    [
+     "financial",
+     160.71,
+     161.273
+    ],
+    [
+     "pressure",
+     161.273,
+     162.148
+    ]
+   ]
+  },
+  {
+   "id": "i1",
+   "text": "For now, many AI companies rely on enormous investments from venture capitalists, technology corporations, and other investors.",
+   "t0": 162.876,
+   "t1": 172.49,
+   "words": [
+    [
+     "For",
+     162.876,
+     162.985
+    ],
+    [
+     "now",
+     162.985,
+     163.51
+    ],
+    [
+     "many",
+     163.623,
+     164.01
+    ],
+    [
+     "AI",
+     164.01,
+     164.498
+    ],
+    [
+     "companies",
+     164.498,
+     165.123
+    ],
+    [
+     "rely",
+     165.123,
+     165.685
+    ],
+    [
+     "on",
+     165.685,
+     165.948
+    ],
+    [
+     "enormous",
+     165.948,
+     166.56
+    ],
+    [
+     "investments",
+     166.56,
+     167.31
+    ],
+    [
+     "from",
+     167.31,
+     167.548
+    ],
+    [
+     "venture",
+     167.548,
+     167.948
+    ],
+    [
+     "capitalists",
+     167.948,
+     169.085
+    ],
+    [
+     "technology",
+     169.223,
+     169.935
+    ],
+    [
+     "corporations",
+     169.935,
+     171.035
+    ],
+    [
+     "and",
+     171.123,
+     171.31
+    ],
+    [
+     "other",
+     171.31,
+     171.635
+    ],
+    [
+     "investors",
+     171.635,
+     172.76
+    ]
+   ]
+  },
+  {
+   "id": "i2",
+   "text": "These investors are betting that artificial intelligence will eventually become one of the most profitable industries in history.",
+   "t0": 173.09,
+   "t1": 181.603,
+   "words": [
+    [
+     "These",
+     173.101,
+     173.451
+    ],
+    [
+     "investors",
+     173.451,
+     174.126
+    ],
+    [
+     "are",
+     174.126,
+     174.301
+    ],
+    [
+     "betting",
+     174.301,
+     174.751
+    ],
+    [
+     "that",
+     174.751,
+     175.076
+    ],
+    [
+     "artificial",
+     175.076,
+     175.801
+    ],
+    [
+     "intelligence",
+     175.801,
+     176.651
+    ],
+    [
+     "will",
+     176.651,
+     176.963
+    ],
+    [
+     "eventually",
+     176.963,
+     177.626
+    ],
+    [
+     "become",
+     177.626,
+     178.651
+    ],
+    [
+     "one",
+     178.651,
+     178.838
+    ],
+    [
+     "of",
+     178.838,
+     178.913
+    ],
+    [
+     "the",
+     178.913,
+     179.001
+    ],
+    [
+     "most",
+     179.001,
+     179.351
+    ],
+    [
+     "profitable",
+     179.351,
+     180.113
+    ],
+    [
+     "industries",
+     180.113,
+     180.851
+    ],
+    [
+     "in",
+     180.851,
+     181.001
+    ],
+    [
+     "history",
+     181.001,
+     182.026
+    ]
+   ]
+  },
+  {
+   "id": "i3",
+   "text": "But that future is not guaranteed.",
+   "t0": 182.403,
+   "t1": 184.424,
+   "words": [
+    [
+     "But",
+     182.403,
+     182.495
+    ],
+    [
+     "that",
+     182.495,
+     182.783
+    ],
+    [
+     "future",
+     182.783,
+     183.245
+    ],
+    [
+     "is",
+     183.245,
+     183.395
+    ],
+    [
+     "not",
+     183.395,
+     183.67
+    ],
+    [
+     "guaranteed",
+     183.67,
+     184.82
+    ]
+   ]
+  },
+  {
+   "id": "r1",
+   "text": "Companies cannot rely on outside investment forever.",
+   "t0": 185.824,
+   "t1": 189.381,
+   "words": [
+    [
+     "Companies",
+     185.824,
+     186.328
+    ],
+    [
+     "cannot",
+     186.328,
+     186.703
+    ],
+    [
+     "rely",
+     186.703,
+     187.278
+    ],
+    [
+     "on",
+     187.278,
+     187.528
+    ],
+    [
+     "outside",
+     187.528,
+     188.153
+    ],
+    [
+     "investment",
+     188.153,
+     188.815
+    ],
+    [
+     "forever",
+     188.815,
+     189.728
+    ]
+   ]
+  },
+  {
+   "id": "r2",
+   "text": "Eventually, they need to generate enough money to cover their expenses, and deliver returns to their investors.",
+   "t0": 189.881,
+   "t1": 197.328,
+   "words": [
+    [
+     "Eventually",
+     189.889,
+     190.789
+    ],
+    [
+     "they",
+     190.902,
+     191.089
+    ],
+    [
+     "need",
+     191.089,
+     191.364
+    ],
+    [
+     "to",
+     191.364,
+     191.514
+    ],
+    [
+     "generate",
+     191.514,
+     192.039
+    ],
+    [
+     "enough",
+     192.039,
+     192.427
+    ],
+    [
+     "money",
+     192.427,
+     192.764
+    ],
+    [
+     "to",
+     192.764,
+     192.902
+    ],
+    [
+     "cover",
+     192.902,
+     193.264
+    ],
+    [
+     "their",
+     193.264,
+     193.464
+    ],
+    [
+     "expenses",
+     193.464,
+     194.614
+    ],
+    [
+     "and",
+     194.752,
+     194.889
+    ],
+    [
+     "deliver",
+     194.889,
+     195.364
+    ],
+    [
+     "returns",
+     195.364,
+     196.064
+    ],
+    [
+     "to",
+     196.064,
+     196.189
+    ],
+    [
+     "their",
+     196.189,
+     196.389
+    ],
+    [
+     "investors",
+     196.389,
+     197.589
+    ]
+   ]
+  },
+  {
+   "id": "n1",
+   "text": "This has raised concerns about a potential AI bubble.",
+   "t0": 198.328,
+   "t1": 201.917,
+   "words": [
+    [
+     "This",
+     198.336,
+     198.536
+    ],
+    [
+     "has",
+     198.536,
+     198.748
+    ],
+    [
+     "raised",
+     198.748,
+     199.186
+    ],
+    [
+     "concerns",
+     199.186,
+     200.011
+    ],
+    [
+     "about",
+     200.011,
+     200.248
+    ],
+    [
+     "a",
+     200.248,
+     200.311
+    ],
+    [
+     "potential",
+     200.311,
+     200.961
+    ],
+    [
+     "AI",
+     200.961,
+     201.498
+    ],
+    [
+     "bubble",
+     201.498,
+     202.261
+    ]
+   ]
+  },
+  {
+   "id": "n2",
+   "text": "If companies are valued based on expectations of future profits, rather than sustainable financial performance,",
+   "t0": 202.617,
+   "t1": 210.419,
+   "words": [
+    [
+     "If",
+     202.617,
+     202.785
+    ],
+    [
+     "companies",
+     202.785,
+     203.372
+    ],
+    [
+     "are",
+     203.372,
+     203.535
+    ],
+    [
+     "valued",
+     203.535,
+     204.135
+    ],
+    [
+     "based",
+     204.135,
+     204.497
+    ],
+    [
+     "on",
+     204.497,
+     204.747
+    ],
+    [
+     "expectations",
+     204.747,
+     205.797
+    ],
+    [
+     "of",
+     205.797,
+     205.947
+    ],
+    [
+     "future",
+     205.947,
+     206.372
+    ],
+    [
+     "profits",
+     206.372,
+     207.397
+    ],
+    [
+     "rather",
+     207.572,
+     208.022
+    ],
+    [
+     "than",
+     208.022,
+     208.21
+    ],
+    [
+     "sustainable",
+     208.21,
+     208.985
+    ],
+    [
+     "financial",
+     208.985,
+     209.547
+    ],
+    [
+     "performance",
+     209.547,
+     210.697
+    ]
+   ]
+  },
+  {
+   "id": "n3",
+   "text": "what happens if those expectations are never met?",
+   "t0": 210.819,
+   "t1": 213.942,
+   "words": [
+    [
+     "what",
+     210.821,
+     210.996
+    ],
+    [
+     "happens",
+     210.996,
+     211.584
+    ],
+    [
+     "if",
+     211.584,
+     211.746
+    ],
+    [
+     "those",
+     211.746,
+     212.059
+    ],
+    [
+     "expectations",
+     212.059,
+     213.109
+    ],
+    [
+     "are",
+     213.109,
+     213.284
+    ],
+    [
+     "never",
+     213.284,
+     213.646
+    ],
+    [
+     "met",
+     213.646,
+     214.321
+    ]
+   ]
+  },
+  {
+   "id": "x1",
+   "text": "Some companies may be forced to increase subscription prices,",
+   "t0": 215.942,
+   "t1": 219.521,
+   "words": [
+    [
+     "Some",
+     215.962,
+     216.187
+    ],
+    [
+     "companies",
+     216.187,
+     216.862
+    ],
+    [
+     "may",
+     216.862,
+     217.012
+    ],
+    [
+     "be",
+     217.012,
+     217.2
+    ],
+    [
+     "forced",
+     217.2,
+     217.637
+    ],
+    [
+     "to",
+     217.637,
+     217.787
+    ],
+    [
+     "increase",
+     217.787,
+     218.287
+    ],
+    [
+     "subscription",
+     218.287,
+     218.962
+    ],
+    [
+     "prices",
+     218.962,
+     219.962
+    ]
+   ]
+  },
+  {
+   "id": "x2",
+   "text": "introduce advertisements,",
+   "t0": 219.871,
+   "t1": 221.637,
+   "words": [
+    [
+     "introduce",
+     219.871,
+     220.56
+    ],
+    [
+     "advertisements",
+     220.56,
+     221.86
+    ]
+   ]
+  },
+  {
+   "id": "x3",
+   "text": "restrict free access,",
+   "t0": 221.987,
+   "t1": 223.468,
+   "words": [
+    [
+     "restrict",
+     222.023,
+     222.498
+    ],
+    [
+     "free",
+     222.498,
+     222.735
+    ],
+    [
+     "access",
+     222.735,
+     223.673
+    ]
+   ]
+  },
+  {
+   "id": "x4",
+   "text": "reduce spending,",
+   "t0": 223.818,
+   "t1": 225.015,
+   "words": [
+    [
+     "reduce",
+     223.871,
+     224.284
+    ],
+    [
+     "spending",
+     224.284,
+     225.271
+    ]
+   ]
+  },
+  {
+   "id": "x5",
+   "text": "or even shut down entirely.",
+   "t0": 225.365,
+   "t1": 227.209,
+   "words": [
+    [
+     "or",
+     225.378,
+     225.503
+    ],
+    [
+     "even",
+     225.503,
+     225.84
+    ],
+    [
+     "shut",
+     225.84,
+     226.128
+    ],
+    [
+     "down",
+     226.128,
+     226.403
+    ],
+    [
+     "entirely",
+     226.403,
+     227.578
+    ]
+   ]
+  },
+  {
+   "id": "h1",
+   "text": "However, technological improvements could also make artificial intelligence significantly cheaper to operate.",
+   "t0": 228.609,
+   "t1": 236.133,
+   "words": [
+    [
+     "However",
+     228.624,
+     229.224
+    ],
+    [
+     "technological",
+     229.312,
+     230.149
+    ],
+    [
+     "improvements",
+     230.149,
+     230.899
+    ],
+    [
+     "could",
+     230.899,
+     231.112
+    ],
+    [
+     "also",
+     231.112,
+     231.549
+    ],
+    [
+     "make",
+     231.549,
+     231.849
+    ],
+    [
+     "artificial",
+     231.849,
+     232.624
+    ],
+    [
+     "intelligence",
+     232.624,
+     233.912
+    ],
+    [
+     "significantly",
+     233.912,
+     234.887
+    ],
+    [
+     "cheaper",
+     234.887,
+     235.349
+    ],
+    [
+     "to",
+     235.349,
+     235.524
+    ],
+    [
+     "operate",
+     235.524,
+     236.549
+    ]
+   ]
+  },
+  {
+   "id": "h2",
+   "text": "More efficient models,",
+   "t0": 236.733,
+   "t1": 238.189,
+   "words": [
+    [
+     "More",
+     236.775,
+     237.0
+    ],
+    [
+     "efficient",
+     237.0,
+     237.5
+    ],
+    [
+     "models",
+     237.5,
+     238.4
+    ]
+   ]
+  },
+  {
+   "id": "h3",
+   "text": "better processors,",
+   "t0": 238.489,
+   "t1": 239.896,
+   "words": [
+    [
+     "better",
+     238.55,
+     238.875
+    ],
+    [
+     "processors",
+     238.875,
+     240.1
+    ]
+   ]
+  },
+  {
+   "id": "h4",
+   "text": "and optimized data centers",
+   "t0": 240.196,
+   "t1": 242.116,
+   "words": [
+    [
+     "and",
+     240.212,
+     240.325
+    ],
+    [
+     "optimized",
+     240.325,
+     241.05
+    ],
+    [
+     "data",
+     241.05,
+     241.4
+    ],
+    [
+     "centers",
+     241.4,
+     242.362
+    ]
+   ]
+  },
+  {
+   "id": "h5",
+   "text": "could reduce costs and improve profit margins.",
+   "t0": 242.266,
+   "t1": 245.184,
+   "words": [
+    [
+     "could",
+     242.266,
+     242.395
+    ],
+    [
+     "reduce",
+     242.395,
+     242.833
+    ],
+    [
+     "costs",
+     242.833,
+     243.395
+    ],
+    [
+     "and",
+     243.395,
+     243.508
+    ],
+    [
+     "improve",
+     243.508,
+     244.045
+    ],
+    [
+     "profit",
+     244.045,
+     244.495
+    ],
+    [
+     "margins",
+     244.495,
+     245.445
+    ]
+   ]
+  },
+  {
+   "id": "g1",
+   "text": "The future of artificial intelligence therefore depends on more than technological progress.",
+   "t0": 246.284,
+   "t1": 253.237,
+   "words": [
+    [
+     "The",
+     246.292,
+     246.417
+    ],
+    [
+     "future",
+     246.417,
+     246.892
+    ],
+    [
+     "of",
+     246.892,
+     247.092
+    ],
+    [
+     "artificial",
+     247.092,
+     247.817
+    ],
+    [
+     "intelligence",
+     247.817,
+     249.004
+    ],
+    [
+     "therefore",
+     249.004,
+     250.154
+    ],
+    [
+     "depends",
+     250.154,
+     250.767
+    ],
+    [
+     "on",
+     250.767,
+     251.017
+    ],
+    [
+     "more",
+     251.017,
+     251.367
+    ],
+    [
+     "than",
+     251.367,
+     251.554
+    ],
+    [
+     "technological",
+     251.554,
+     252.429
+    ],
+    [
+     "progress",
+     252.429,
+     253.517
+    ]
+   ]
+  },
+  {
+   "id": "g2",
+   "text": "It also depends on whether the industry can build a financially sustainable business model.",
+   "t0": 253.837,
+   "t1": 259.705,
+   "words": [
+    [
+     "It",
+     253.837,
+     253.923
+    ],
+    [
+     "also",
+     253.923,
+     254.348
+    ],
+    [
+     "depends",
+     254.348,
+     254.948
+    ],
+    [
+     "on",
+     254.948,
+     255.248
+    ],
+    [
+     "whether",
+     255.248,
+     255.511
+    ],
+    [
+     "the",
+     255.511,
+     255.661
+    ],
+    [
+     "industry",
+     255.661,
+     256.361
+    ],
+    [
+     "can",
+     256.361,
+     256.586
+    ],
+    [
+     "build",
+     256.586,
+     257.098
+    ],
+    [
+     "a",
+     257.098,
+     257.211
+    ],
+    [
+     "financially",
+     257.211,
+     258.011
+    ],
+    [
+     "sustainable",
+     258.011,
+     258.786
+    ],
+    [
+     "business",
+     258.786,
+     259.248
+    ],
+    [
+     "model",
+     259.248,
+     260.073
+    ]
+   ]
+  },
+  {
+   "id": "z1",
+   "text": "Artificial intelligence might be one of the greatest technological breakthroughs in human history.",
+   "t0": 260.805,
+   "t1": 267.069,
+   "words": [
+    [
+     "Artificial",
+     260.805,
+     261.467
+    ],
+    [
+     "intelligence",
+     261.467,
+     262.617
+    ],
+    [
+     "might",
+     262.617,
+     262.917
+    ],
+    [
+     "be",
+     262.917,
+     263.117
+    ],
+    [
+     "one",
+     263.117,
+     263.28
+    ],
+    [
+     "of",
+     263.28,
+     263.392
+    ],
+    [
+     "the",
+     263.392,
+     263.542
+    ],
+    [
+     "greatest",
+     263.542,
+     264.192
+    ],
+    [
+     "technological",
+     264.192,
+     265.055
+    ],
+    [
+     "breakthroughs",
+     265.055,
+     265.917
+    ],
+    [
+     "in",
+     265.917,
+     266.079
+    ],
+    [
+     "human",
+     266.08,
+     266.467
+    ],
+    [
+     "history",
+     266.467,
+     267.467
+    ]
+   ]
+  },
+  {
+   "id": "z2",
+   "text": "But even the most advanced technology in the world cannot escape one simple reality.",
+   "t0": 267.969,
+   "t1": 273.76,
+   "words": [
+    [
+     "But",
+     267.969,
+     268.069
+    ],
+    [
+     "even",
+     268.069,
+     268.369
+    ],
+    [
+     "the",
+     268.369,
+     268.481
+    ],
+    [
+     "most",
+     268.481,
+     268.844
+    ],
+    [
+     "advanced",
+     268.844,
+     269.381
+    ],
+    [
+     "technology",
+     269.381,
+     270.069
+    ],
+    [
+     "in",
+     270.069,
+     270.144
+    ],
+    [
+     "the",
+     270.144,
+     270.269
+    ],
+    [
+     "world",
+     270.269,
+     271.144
+    ],
+    [
+     "cannot",
+     271.144,
+     271.531
+    ],
+    [
+     "escape",
+     271.531,
+     272.219
+    ],
+    [
+     "one",
+     272.219,
+     272.644
+    ],
+    [
+     "simple",
+     272.644,
+     273.081
+    ],
+    [
+     "reality",
+     273.081,
+     274.156
+    ]
+   ]
+  },
+  {
+   "id": "z3",
+   "text": "Someone has to pay the bills.",
+   "t0": 275.06,
+   "t1": 276.943,
+   "words": [
+    [
+     "Someone",
+     275.114,
+     275.539
+    ],
+    [
+     "has",
+     275.539,
+     275.789
+    ],
+    [
+     "to",
+     275.789,
+     275.914
+    ],
+    [
+     "pay",
+     275.914,
+     276.189
+    ],
+    [
+     "the",
+     276.189,
+     276.314
+    ],
+    [
+     "bills",
+     276.314,
+     277.189
+    ]
+   ]
+  }
+ ]
+}
