@@ -5,6 +5,10 @@
 - **Always give the owner a download.** Send every finished video in the chat as a downloadable file (`SendUserFile` with `display: "attach"`), not only as a preview and not only as a path in the repo. Send the subtitles and the soundtrack without music as downloads too, if they exist.
 - If the best-quality version is too large for GitHub (100 MB per file), send it in the chat as a download and commit a smaller version.
 
+## Look (owner's wish)
+
+- **No film grain** in any video. `Lens.render` in `src/engine.js` switches it off for every shot. Keep it that way when you copy the engine.
+
 ## Essay films (`ai-essay-film/`, `ai-bills-film/`): the owner's feedback
 
 - Calm pace: one shot holds a whole thought. Do not make every word its own scene.

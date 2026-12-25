@@ -140,7 +140,7 @@ const FS = {
     float l=dot(c,vec3(.3,.59,.11)); c=mix(vec3(l),c,sat); c=(c-.5)*con+.5+lift; c+=shT*(1.-l)*(1.-l)+hiT*l*l;
     c+=leak*vec3(1.,.42,.12)*pow(max(0.,1.-distance(v,vec2(1.05+.1*sin(t*.7),.2+.2*sin(t*.5)))/.9),2.);
     c=mix(c,vigC,vig*smoothstep(.36,.98,length(q*vec2(1.08,1.)))); c=mix(c,flC,flash);
-    vec2 gp=floor(v*vec2(1920,1080)/1.35); float n=H(gp+fract(t*7.13)*91.)+H(gp*1.7+fract(t*3.3)*57.)-1.; float n2=H(floor(gp/2.)+fract(t*5.7)*33.)-.5; l=clamp(l,0.,1.); c+=(n*.7+n2*.6)*grain*(.35+1.3*l*(1.-l));
+    vec2 gp=floor(v*vec2(1920,1080)/1.35); float n=H(gp+fract(t*7.13)*91.)+H(gp*1.7+fract(t*3.3)*57.)-1.; float n2=H(floor(gp/2.)+fract(t*5.7)*33.)-.5; l=clamp(l,0.,1.); c+=(n*.7+n2*.6)*grain*(.35+1.3*l*(1.-l)); c+=(H(v*vec2(1920,1080)+.5)-.5)/255.; /* invisible dither against banding in dark gradients */
     o=vec4(c,1.);} `,
 };
 export class Lens {
@@ -158,7 +158,7 @@ export class Lens {
     const g = this.g, L = this.lv; g.activeTexture(g.TEXTURE0); g.bindTexture(g.TEXTURE_2D, this.src); g.pixelStorei(g.UNPACK_FLIP_Y_WEBGL, true); g.texImage2D(g.TEXTURE_2D, 0, g.RGBA, g.RGBA, g.UNSIGNED_BYTE, cv);
     this.run('bright', L[0][0], this.src, null, { th: o.th }); for (let i = 1; i < 6; i++) this.run('down', L[i][0], L[i - 1][0].t, null, { px: [1 / L[i - 1][0].w, 1 / L[i - 1][0].h] });
     let last = L[5][0]; for (let i = 4; i >= 0; i--) { this.run('up', L[i][1], last.t, L[i][0].t, { px: [1 / last.w, 1 / last.h], k: .85 }); last = L[i][1]; }
-    this.run('comp', null, this.src, last.t, { ...o, t });
+    this.run('comp', null, this.src, last.t, { ...o, grain: 0, t }); // no film grain (owner's rule), whatever a shot asks for
   }
 }
 export const LENS = { th: .55, bloom: .45, ca: .5, grain: .075, vig: .35, vigC: [0, 0, 0], flash: 0, flC: [1, 1, 1], zb: 0, zc: [.5, .5], glitch: 0, tear: 0, sat: 1.04, con: 1.06, lift: 0, barrel: .25, leak: 0, shake: [0, 0], shT: [0, 0, 0], hiT: [0, 0, 0], halT: [.5, .1, 0] };
