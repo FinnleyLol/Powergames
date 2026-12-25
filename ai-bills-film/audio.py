@@ -147,7 +147,7 @@ put(fx, riser(pop - c('n3'), 300, 9000), c('n3'), .3); t = T(.3); put(fx, np.sin
 b = Z['breaker'][0]; put(fx, hum(c('x5', 'shut') - b + .1, 50), b, .13); cu = [c('x1', 'increase'), c('x2', 'introduce'), c('x3', 'restrict'), c('x4', 'reduce'), c('x5', 'shut')]
 for i, x in enumerate(cu): put(fx, thunk(88 - 9 * i), x + .06, .9 + .05 * i, 0, .45); put(fx, clack(), x + .05, .7, 0, .3); W(x - .35, .14, .1, d=.8, a=150, b=1200)
 t = T(1.8); put(fx, np.sin(2 * np.pi * np.cumsum(100 * np.exp(-t / .5)) / SR) * np.exp(-t / .6), cu[4] + .08, .5, 0, .5); put(fx, boom(3.0, 28, .8), cu[4] + .08, .9, 0, .6)
-ch = c('h1', 'cheaper'); t = T(2.8); put(fx, filt(nz(2.8), 'bandpass', [500, 2600]) * np.sin(np.pi * t / 2.8) * (.6 + .4 * np.sin(2 * np.pi * np.cumsum(5 + 9 * t / 2.8) / SR)), ch - 1.1, .14); put(fx, coin(91), ch + 1.65, .22, .4, .5); put(fx, glass(84), ch + 1.65, .16, .4, .6)
+ch = c('h1', 'cheaper'); d = ch + .8 - c('h1'); t = T(d); put(fx, filt(nz(d), 'bandpass', [500, 2600]) * np.sin(np.pi * t / d) * (.6 + .4 * np.sin(2 * np.pi * np.cumsum(3 + 11 * t / d) / SR)), c('h1') + .9, .13); put(fx, coin(91), ch + 1.65, .22, .4, .5); put(fx, glass(84), ch + 1.65, .16, .4, .6)
 for i, x in enumerate((c('h2'), c('h3'), c('h4', 'optimized'))): put(fx, thunk(120), x, .4, -.4 + .4 * i, .3); put(fx, blip([523, 659, 784][i], .1), x + .1, .16, -.4 + .4 * i, .5)
 W(c('h5', 'reduce') - .3, .26, 0, d=1.0); put(fx, coin(86), c('h5', 'improve') + .4, .16, .3, .5)
 te, bu, fs, md = c('g1', 'technological'), c('g2', 'build'), c('g2', 'financially'), c('g2', 'model'); g0 = c('g1') + .2
