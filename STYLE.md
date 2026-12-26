@@ -1,6 +1,6 @@
 # The look: what Simplicissimus and fern do
 
-Studied on 1,404 public still frames from about 450 videos of both channels (three per video, chosen by YouTube, which prefers faces). 448 frames without a detected face were looked at one by one. Style only: never rebuild one of their shots.
+Studied on 1,842 public still frames from about 600 videos of both channels (three per video, chosen by YouTube, which prefers faces). 622 frames without a detected face (about 320 in detail) were sorted out. Style only: never rebuild one of their shots.
 
 Cannot be read from stills: cutting rhythm, camera moves, transitions, sound.
 
@@ -23,7 +23,20 @@ Cannot be read from stills: cutting rhythm, camera moves, transitions, sound.
 9. **Infographics are built from the thing they count** or stay extremely plain: two bars, one map, one line, one number.
 10. **Type**: few words. Bold grotesque for numbers, typewriter for names and dates, yellow marker on headlines. Tiny source in a dark box at the bottom left.
 
+## Icon diagrams (very important to the owner)
+
+Give them a third or more of a film. Invent own ones; the owner's pictures are examples.
+
+- **Small, solid icons in a big empty frame**, evenly spaced on one line or one axis. Same size, same weight, one palette per scene.
+- **Lines carry the meaning**: dashed lines grow from icon to icon as the sentence names them. Red line = danger, attack, loss.
+- **Grounds**: near-black with a faint grid and glowing icons; white or paper with black icons; one bold flat colour (mustard, blue, green, red) with black or white icons and a hard offset shadow.
+- **Types seen**: process row (icon > icon > icon), value chain with a box in the middle, hub and spokes, family tree / org chart, network with a glowing centre, icons spread over a pale country on a dark relief map, comparison "A | limit | B", split screen "A vs B", timeline, conveyor belt with gears, ring of icons, many small copies around one big one, crossed-out icon.
+- **Tactile version**: the diagram is printed on a sheet of paper that lies on a dark wooden table, filmed at an angle.
+- **State changes are the story**: an icon turns red, gets crossed out, is replaced, multiplies or disappears.
+
 ## Building blocks here
+
+- `ai-work-film/assets/icons.json`: solid icons from Health Icons (CC0); `src/icons.js` adds own drawings
 
 - `ai-work-film/tools/figure.py`: posed, dressed figures from MakeHuman data (CC0) -> `assets/people/`
 - `ai-work-film/src/style.js`: test frames `sA` … `sI`, `xray()` contour material, `put()` for figures, `bars()`
