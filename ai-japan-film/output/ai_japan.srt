@@ -1,0 +1,183 @@
+1
+00:00:02,600 --> 00:00:04,993
+Tokyo. Half past two in the morning.
+
+2
+00:00:05,445 --> 00:00:08,716
+The convenience store is open. It always is.
+
+3
+00:00:09,784 --> 00:00:13,195
+Japan has about fifty-six thousand of these stores.
+
+4
+00:00:13,560 --> 00:00:16,856
+What it does not have, is enough people to run them.
+
+5
+00:00:17,606 --> 00:00:22,360
+By twenty forty, the country could be short of eleven million workers.
+
+6
+00:00:23,510 --> 00:00:26,914
+Behind the fridge, someone has to refill the shelves.
+
+7
+00:00:26,945 --> 00:00:29,939
+Up to a thousand bottles and cans a day.
+
+8
+00:00:29,969 --> 00:00:31,059
+In the cold.
+
+9
+00:00:31,841 --> 00:00:33,510
+So in twenty twenty-two,
+
+10
+00:00:33,540 --> 00:00:37,135
+the chain FamilyMart began to put robots in there.
+
+11
+00:00:37,165 --> 00:00:39,085
+In three hundred stores.
+
+12
+00:00:39,841 --> 00:00:42,835
+The robot looks at the shelf with its cameras.
+
+13
+00:00:42,865 --> 00:00:44,561
+It finds the gap.
+
+14
+00:00:44,591 --> 00:00:47,807
+It picks the right bottle, and pushes it into place.
+
+15
+00:00:48,368 --> 00:00:50,515
+Again, and again, all night long.
+
+16
+00:00:51,572 --> 00:00:54,936
+About ninety-six times out of a hundred, that works.
+
+17
+00:00:55,485 --> 00:00:57,673
+But sometimes, a bottle slips.
+
+18
+00:00:58,862 --> 00:01:00,893
+Then, someone puts on a headset.
+
+19
+00:01:01,576 --> 00:01:02,958
+Not in Tokyo.
+
+20
+00:01:02,988 --> 00:01:05,828
+In Manila, three thousand kilometers away.
+
+21
+00:01:06,685 --> 00:01:10,591
+A worker in the Philippines sees through the eyes of the robot.
+
+22
+00:01:10,621 --> 00:01:12,355
+They move their hand.
+
+23
+00:01:12,385 --> 00:01:15,192
+And in Tokyo, the arm picks up the bottle.
+
+24
+00:01:15,957 --> 00:01:19,737
+One person watches about fifty robots at the same time.
+
+25
+00:01:20,188 --> 00:01:22,350
+For a reported two hundred and fifty
+
+26
+00:01:22,381 --> 00:01:25,618
+to three hundred and fifteen dollars a month.
+
+27
+00:01:26,875 --> 00:01:29,894
+In the morning, the next AI is already waiting.
+
+28
+00:01:29,924 --> 00:01:31,580
+It lives in a tablet.
+
+29
+00:01:32,230 --> 00:01:34,743
+At Seven-Eleven, it suggests how much
+
+30
+00:01:34,774 --> 00:01:37,519
+of each product the store should order.
+
+31
+00:01:37,549 --> 00:01:41,023
+From past sales, the weather, and the day of the week.
+
+32
+00:01:41,703 --> 00:01:43,885
+Rain tomorrow? Fewer cold drinks.
+
+33
+00:01:43,915 --> 00:01:45,290
+More hot noodles.
+
+34
+00:01:45,939 --> 00:01:49,702
+The company says, that saves about thirty minutes a day.
+
+35
+00:01:50,152 --> 00:01:53,498
+But the final decision is still made by a person.
+
+36
+00:01:54,647 --> 00:01:57,876
+And in the evening, an AI fights against the bin.
+
+37
+00:01:58,225 --> 00:02:03,236
+At Lawson, it tells the staff when to put a discount on a rice ball.
+
+38
+00:02:03,266 --> 00:02:05,221
+Before nobody wants it anymore.
+
+39
+00:02:06,503 --> 00:02:08,159
+So who works in this store?
+
+40
+00:02:08,189 --> 00:02:11,634
+A robot in the fridge. A program in the tablet.
+
+41
+00:02:11,664 --> 00:02:13,161
+A pilot in Manila.
+
+42
+00:02:13,711 --> 00:02:15,826
+And at the counter, a human being.
+
+43
+00:02:16,989 --> 00:02:20,408
+In Japan, AI does not only take work away.
+
+44
+00:02:20,438 --> 00:02:23,311
+It fills the places, where nobody is left.
+
+45
+00:02:24,061 --> 00:02:26,871
+But some of the work did not disappear at all.
+
+46
+00:02:26,901 --> 00:02:29,433
+It just moved to where nobody sees it.
