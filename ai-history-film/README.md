@@ -80,3 +80,5 @@ node smoke.mjs                          # draws every scene, reports errors
 node render.mjs --seg v1 --resume 1
 bash finish.sh
 ```
+
+**Files in `output/`:** the best version (`ai_history_1080p.mp4`, 242 MB) is above GitHub's 100 MB limit, so it was sent in the chat; the repo holds `ai_history_720p.mp4`, the subtitles and the soundtrack without music.
