@@ -39,7 +39,7 @@ python3 timing.py               # cuts, from the word timings  -> build/cuts.jso
 python3 audio.py                # score + effects              -> build/mix.wav
 node dev.mjs p field@5 ring@65  # preview single scenes at a time -> build/p/
 node render.mjs                 # all frames
-bash finish.sh                  # film + subtitles             -> output/
+bash finish.sh hq && bash finish.sh   # film, subtitles, track without music (the film in output/ is the hq file)
 ```
 
 `tools/figure.py <data> assets/people` builds the figures: body, clothes, pose, arms that reach a point. It needs the MakeHuman data (npm package `makehuman-data`, PyPI package `makehuman` for the body targets).
