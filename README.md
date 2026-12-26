@@ -26,7 +26,7 @@ Die Videos liegen jeweils im Ordner `output/`. Die Wortlisten stehen in den READ
 
 [AI: Someone has to pay the bills](ai-bills-film/): Doku-Essay auf Englisch über die Kosten von KI, 16:9, 4:43 min, 60 % Motion Graphics, 40 % 2.5D-Editorial-Look.
 
-[AI and work](ai-work-film/): Doku-Essay auf Englisch über KI und Arbeitsplätze, 16:9, 2:52 min, 2D-Motion-Design und 3D, fast ohne Text im Bild.
+[AI and work](ai-work-film/): Doku-Essay auf Englisch über KI und Arbeitsplätze, 16:9, 2:52 min, Icon-Diagramme, 3D-Infografiken und Kinolicht, fast ohne Text im Bild.
 
 ## Technik
 

@@ -56,7 +56,7 @@ def faceless(V):
     global NB
     q = BQ[BM == MN.index('body')]
     if NB is None: NB = (np.concatenate([q[:, [0, 1]], q[:, [1, 2]], q[:, [2, 3]], q[:, [3, 0]]]))
-    hd = joints(V)[BN.index('head')]; top = V[np.unique(q)][:, 1].max(); h = top - hd[1]; r = V - hd; w = np.clip((r[:, 1] - h * .02) / (h * .12), 0, 1) * np.clip((r[:, 2] + h * .02) / (h * .16), 0, 1); X = V.copy(); a, b = NB[:, 0], NB[:, 1]; n = np.bincount(np.r_[a, b], minlength=len(V))[:, None]; ok = n[:, 0] > 0
+    hd = joints(V)[BN.index('head____head')]; top = V[np.unique(q)][:, 1].max(); h = top - hd[1]; r = V - hd; w = np.clip((r[:, 1] - h * .02) / (h * .12), 0, 1) * np.clip((r[:, 2] + h * .02) / (h * .16), 0, 1); X = V.copy(); a, b = NB[:, 0], NB[:, 1]; n = np.bincount(np.r_[a, b], minlength=len(V))[:, None]; ok = n[:, 0] > 0
     for _ in range(420): S = np.zeros_like(X); np.add.at(S, a, X[b]); np.add.at(S, b, X[a]); X[ok] += (S[ok] / n[ok] - X[ok]) * w[ok, None] * .9
     c = X[(w > .9) & ok].mean(0); X += (r * 0 + (V[(w > .9) & ok].mean(0) - c)) * w[:, None] * .8; return X
 def reach(P, ps, goals):
@@ -68,18 +68,34 @@ def reach(P, ps, goals):
                 if sn < 1e-5: continue
                 pr = G[BD['bones'][i]['parent']]; an = np.degrees(np.arctan2(sn, u @ v)) * .7; ps[f'{b}.{side}'] = mul(rot(pr.T @ (ax / sn), an), ps.get(f'{b}.{side}', np.array([0, 0, 0, 1.])))
     return ps
+def untwist(P, ps, keep=.15):
+    # turning a limb around its own axis makes simple skinning collapse: keep the swing, drop most of the twist
+    out = dict(ps)
+    for n in list(ps):
+        if not n.startswith(('upperarm', 'lowerarm', 'upperleg', 'lowerleg')): continue
+        h, t = BN.index(n + '____head'), BN.index(n); ax = P[t] - P[h]; l = np.linalg.norm(ax)
+        if l < 1e-6: continue
+        ax /= l; q = np.array(ps[n], float); q /= np.linalg.norm(q); d = q[:3] @ ax; tw = np.array([*(ax * d), q[3]]); tw /= max(np.linalg.norm(tw), 1e-9); an = 2 * np.degrees(np.arctan2(tw[:3] @ ax, tw[3])); an = (an + 180) % 360 - 180; sw = mul(q, tw * [-1, -1, -1, 1]); out[n] = mul(sw, rot(ax, an * keep))
+        if VERB and abs(an) > 25: print('  twist', n, round(an))
+    return out
+VERB = False
 FLOOR = 0
-def figure(name, tg, pose, wear=(), hair=None, extra=None, goals=None, blank=True, coarse=0):
+def figure(name, tg, pose, wear=(), hair=None, extra=None, goals=None, blank=False, coarse=0):
     if len(sys.argv) > 3 and name not in sys.argv[3:]: return
     global FLOOR
     V = body(tg); P = joints(V); ps = dict(POSES[pose]) if isinstance(pose, str) else dict(pose)
     for b, q in (extra or {}).items(): ps[b] = mul(q, ps.get(b, np.array([0, 0, 0, 1.])))
+    ps = untwist(P, ps)
     if goals: G, T = skin(P, ps); FLOOR = deform(V, SI, SW, P, G, T)[np.unique(BQ[BM == MN.index('body')])][:, 1].min(); ps = reach(P, ps, goals)
     V0 = V; V = faceless(V) if blank else V
     G, T = skin(P, ps); X = deform(V, SI, SW, P, G, T); hide = np.zeros(len(V), bool); parts = []
     for k, n in [('clothes', w) for w in wear] + ([('hair', hair)] if hair else []):
         x, Q, U, UT, si, sw, dv = proxy(k, n, V0); 
-        if len(dv) == len(V): hide |= dv.astype(bool)
+        if len(dv) == len(V): # some clothes hide skin that stays visible: bare legs below a skirt, arms in short sleeves
+            h = dv.astype(bool)
+            if n == 'female_elegantsuit01': h &= V0[:, 1] > -3.0
+            if n == 'female_casualsuit01': h &= np.abs(V0[:, 0]) < 1.9
+            hide |= h
         parts.append(tri(deform(x, si, sw, P, G, T), Q, U, UT, n))
     bq = BQ[BM == MN.index('body')]; bq = bq[~hide[bq].all(1)]; parts.insert(0, tri(X, bq, name='body')); ey = np.isin(BM, [MN.index('helper-r-eye'), MN.index('helper-l-eye')]); parts.append(tri(X, BQ[ey], name='eyes'))
     allp = np.concatenate([p['p'] for p in parts]); y0 = allp[:, 1].min(); s = .1; meta = []; blob = b''

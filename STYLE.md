@@ -39,5 +39,6 @@ Give them a third or more of a film. Invent own ones; the owner's pictures are e
 - `ai-work-film/assets/icons.json`: solid icons from Health Icons (CC0); `src/icons.js` adds own drawings
 
 - `ai-work-film/tools/figure.py`: posed, dressed figures from MakeHuman data (CC0) -> `assets/people/`
-- `ai-work-film/src/style.js`: test frames `sA` … `sI`, `xray()` contour material, `put()` for figures, `bars()`
-- Preview: `node dev.mjs <folder> sA@1 sB@1` (page `style.html`)
+- `ai-work-film/src/sets.js`: the 3D scenes, `xray()` contour material, `put()` and `figM()` for figures with several poses
+- `ai-work-film/src/flat.js`: the icon diagrams
+- Preview: `node dev.mjs <folder> field@5 ring@65`
