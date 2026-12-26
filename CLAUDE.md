@@ -21,4 +21,5 @@
 - No stand-in metaphors (threads, ropes, balls, cloth, pawn figures) in place of the subject. A metaphor is fine only as a short accent next to the real thing.
 - Before building, write a shot list that pairs every sentence with what is literally seen.
 - Mix flat 2D and 3D in every film.
+- **No drawn cartoon people** (rejected by the owner). The look to aim for is the YouTube channel Simplicissimus (https://youtube.com/@simplicissimus): style only, never copy a shot.
 - Only public-domain or self-made media. List every source in the film's README.
