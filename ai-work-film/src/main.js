@@ -1,11 +1,10 @@
 // The edit: shot order, transitions, motion blur, lens. window.renderFrame(i) draws frame i.
 import { W, H, canvas, clamp, lerp, E, P, Lens, LENS, h1 } from './engine.js';
 import { A, load } from './assets.js';
-import * as S1 from './scenes1.js';
-import * as S2 from './scenes2.js';
-import * as S3 from './scenes3.js';
-import * as S4 from './scenes2d.js';
-const S = { ...S1, ...S2, ...S3, ...S4 };
+import * as X from './sets.js';
+import * as FT from './flat.js';
+import { loadIcons } from './icons.js';
+const S = { ...X, ...FT };
 export const FPS = 30;
 let EDIT = []; // [scene, start, transition, length, kind] from build/cuts.json
 const out = document.getElementById('out'), lens = new Lens(out); const [fA, cA] = canvas(), [fB, cB] = canvas(), [fT, cT] = canvas(), [acc, cX] = canvas(); let TL;
@@ -24,15 +23,17 @@ const TR = {
   glitch(c, a, b, u, t) { c.drawImage(a, 0, 0); for (let i = 0; i < 18; i++) if (h1(i + Math.floor(t * 30) * 3) < u * 1.25) c.drawImage(b, 0, i * 60, W, 60, 0, i * 60, W, 60); },
   burn(c, a, b, u) { c.drawImage(b, 0, 0); c.globalAlpha = 1 - E.sine(u); c.drawImage(a, 0, 0); c.globalAlpha = 1; },
 };
+const bars = c => { c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1; c.fillStyle = '#000'; c.fillRect(0, 0, W, 62); c.fillRect(0, H - 62, W, 62); };
 function compose(c, t) {
   let k = 0; while (k + 1 < EDIT.length && EDIT[k + 1][1] <= t) k++; const [, t0, tr, d] = EDIT[k];
-  if (tr && tr !== 'cut' && t < t0 + d) { const oa = paint(fA, cA, k - 1, t), ob = paint(fB, cB, k, t), u = (t - t0) / d; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H); TR[tr](c, fA, fB, u, t); const o = { ...ob }; for (const q in ob) o[q] = Array.isArray(ob[q]) ? ob[q].map((v, i) => lerp(oa[q][i], v, u)) : lerp(oa[q], ob[q], u); const b = 1 - Math.abs(u * 2 - 1); if (tr.startsWith('whip')) o.ca += b * 2.2; if (tr === 'glitch') { o.glitch = .9 * b; o.ca += 2 * b; } if (tr === 'zoom') o.zb = Math.max(o.zb, .3 * b); if (tr === 'iris') o.ca += b; if (tr === 'burn') { o.flash = Math.max(o.flash, Math.min(1, b * 1.25)); o.flC = [1, .93, .8]; } return o; }
-  const o = paint(fA, cA, k, t); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H); c.drawImage(fA, 0, 0); return o;
+  if (tr && tr !== 'cut' && t < t0 + d) { const oa = paint(fA, cA, k - 1, t), ob = paint(fB, cB, k, t), u = (t - t0) / d; c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H); TR[tr](c, fA, fB, u, t); const o = { ...ob }; for (const q in ob) o[q] = Array.isArray(ob[q]) ? ob[q].map((v, i) => lerp(oa[q][i], v, u)) : lerp(oa[q], ob[q], u); const b = 1 - Math.abs(u * 2 - 1); if (tr.startsWith('whip')) o.ca += b * 2.2; if (tr === 'glitch') { o.glitch = .9 * b; o.ca += 2 * b; } if (tr === 'zoom') o.zb = Math.max(o.zb, .3 * b); if (tr === 'iris') o.ca += b; if (tr === 'burn') { o.flash = Math.max(o.flash, Math.min(1, b * 1.25)); o.flC = [1, .93, .8]; } bars(c); return o; }
+  const o = paint(fA, cA, k, t); c.setTransform(1, 0, 0, 1, 0, 0); c.clearRect(0, 0, W, H); c.drawImage(fA, 0, 0); bars(c); return o;
 }
-window.init = async () => { TL = await load(); EDIT = A.cuts; for (const k in S) if (S[k]?.init) S[k].init(); return { frames: Math.round(TL.duration * FPS), edit: EDIT }; };
+window.init = async only => { TL = await load(); await loadIcons(new URL('../', import.meta.url)); EDIT = A.cuts; for (const k in S) if (S[k]?.init && (!only || only.includes(k))) await S[k].init(); return { frames: Math.round(TL.duration * FPS), edit: EDIT }; };
 window.renderFrame = i => {
   const t = i / FPS; let k = 0; while (k + 1 < EDIT.length && EDIT[k + 1][1] <= t) k++; const e = EDIT[k], inT = e[2] && e[2] !== 'cut' && t < e[1] + e[3]; const n = inT ? (/whip/.test(e[2]) ? 6 : 1) : (S[e[0]].mb ? S[e[0]].mb(t) : 1); let o;
   if (n <= 1) { o = compose(cT, t); lens.render(fT, o, t); } else { cX.globalAlpha = 1; for (let s = 0; s < n; s++) { const q = compose(cT, t + (s / n) * .62 / FPS); if (s === 0) o = q; cX.globalAlpha = 1 / (s + 1); cX.drawImage(fT, 0, 0); } lens.render(acc, o, t); }
 };
+window.still = (n, t) => { const o = { ...LENS, grain: 0 }; cT.setTransform(1, 0, 0, 1, 0, 0); cT.clearRect(0, 0, W, H); cT.save(); S[n].draw(cT, t, 0, o); cT.restore(); bars(cT); lens.render(fT, o, t); }; // development
 window.grab = q => out.toDataURL('image/jpeg', q);
 window.ready = true;
