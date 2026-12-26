@@ -64,6 +64,7 @@ No photos, no stock footage, no samples, no logos. Pictures, music and effects a
 | What | Origin | Licence |
 |---|---|---|
 | Figures (`assets/people`) | [MakeHuman](https://github.com/makehumancommunity/mpfb2) body, clothes, hair and poses, posed and exported by `tools/figure.py` | CC0 in the project's current releases (the older npm copy still carries its former AGPL note) |
+| Coat and tight trousers of one figure (`p5`) | "Coat" and "Tightjeans" by punkduck (MakeHuman community), posed and recoloured | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/): needs a credit wherever the film is published, for example "Coat and trousers of one 3D figure: punkduck, CC BY 3.0" |
 | Icons (`assets/icons.json`) | [Health Icons](https://healthicons.org); 30 more drawn for this film in `src/icons.js` | CC0 |
 | `assets/geo/countries-110m.json` | [world-atlas](https://github.com/topojson/world-atlas), from Natural Earth | ISC / public domain |
 | Archivo, Instrument Serif, JetBrains Mono | Google Fonts | SIL OFL 1.1 |

@@ -24,4 +24,5 @@
 - Mix flat 2D and 3D in every film.
 - **No drawn cartoon people** (rejected by the owner). The look to aim for is the YouTube channel Simplicissimus (https://youtube.com/@simplicissimus): style only, never copy a shot.
 - `STYLE.md` describes that look in detail. Read "The look today" before designing a film (measured on 1,482 frames and compared with our own films): close-ups with a blurred room, no pure black, neutral light, red or orange accents instead of turquoise, hero in colour and extras as clay. It includes infographic motion design: charts, maps, pictograms.
+- **Nothing that is not free of copyright** (owner's wish, said twice). For the 3D people use only pieces that ship with MakeHuman itself (CC0; checked against its own file list): body, `male_elegantsuit01`, `male_casualsuit01-06`, `male_worksuit01`, `female_casualsuit01/02`, `female_elegantsuit01`, `shoes01-06`, `short01-04`, `bob01/02`, `long01`, `ponytail01`, `afro01`. Not `Coat`, `Tightjeans`, `glasses`, `curly`, dresses (CC BY or unclear). Poses are our own (`ai-history-film/tools/figure.py`).
 - Only public-domain or self-made media. List every source in the film's README.

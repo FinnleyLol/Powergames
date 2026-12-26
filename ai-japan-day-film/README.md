@@ -54,7 +54,7 @@ Made up for the picture: the look of all machines, the shop, train, factory and 
 
 No stock footage, no photos, no logos. Pictures, music and sounds are made in code.
 
-- Figures: [MakeHuman](https://github.com/makehumancommunity/makehuman) base models and clothes, CC0
+- Figures: [MakeHuman](https://github.com/makehumancommunity/makehuman) base models and clothes, CC0. **Exception:** the coat and the tight trousers of one figure (`customer`) are "Coat" and "Tightjeans" by punkduck (MakeHuman community), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), posed and recoloured. This licence asks for a credit wherever the film is published, for example: *Coat and trousers of one 3D figure: punkduck, CC BY 3.0*
 - Icons: [Health Icons](https://healthicons.org), CC0, and own drawings in `src/icons.js`
 - Voice: [Kokoro](https://huggingface.co/hexgrad/Kokoro-82M), Apache 2.0 (synthetic voice)
 - Fonts: Archivo, JetBrains Mono, Instrument Serif, SIL Open Font License
