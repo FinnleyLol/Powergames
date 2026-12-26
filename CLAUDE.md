@@ -23,5 +23,5 @@
 - Before building, write a shot list that pairs every sentence with what is literally seen.
 - Mix flat 2D and 3D in every film.
 - **No drawn cartoon people** (rejected by the owner). The look to aim for is the YouTube channel Simplicissimus (https://youtube.com/@simplicissimus): style only, never copy a shot.
-- `STYLE.md` describes that look in detail (measured on 1,404 frames). Read it before designing a film. It includes infographic motion design: charts, maps, pictograms.
+- `STYLE.md` describes that look in detail. Read "The look today" before designing a film (measured on 1,482 frames and compared with our own films): close-ups with a blurred room, no pure black, neutral light, red or orange accents instead of turquoise, hero in colour and extras as clay. It includes infographic motion design: charts, maps, pictograms.
 - Only public-domain or self-made media. List every source in the film's README.
