@@ -1,0 +1,167 @@
+1
+00:00:02,609 --> 00:00:04,955
+Imagine one whole day in Japan.
+
+2
+00:00:04,985 --> 00:00:07,856
+And no human helps you. Not once.
+
+3
+00:00:09,105 --> 00:00:10,602
+It starts on the toilet.
+
+4
+00:00:11,262 --> 00:00:12,970
+This one has a scanner.
+
+5
+00:00:13,000 --> 00:00:14,932
+A beam of light reads the shape,
+
+6
+00:00:14,962 --> 00:00:17,599
+the color, and the amount, while it falls.
+
+7
+00:00:18,309 --> 00:00:20,390
+No doctor. No sample.
+
+8
+00:00:20,420 --> 00:00:22,756
+The result is already on your phone.
+
+9
+00:00:23,820 --> 00:00:27,158
+Then, you lie down in a washing machine for humans.
+
+10
+00:00:27,908 --> 00:00:30,806
+It soaps you, rinses you, and dries you.
+
+11
+00:00:30,836 --> 00:00:32,481
+In fifteen minutes.
+
+12
+00:00:32,512 --> 00:00:35,088
+Sensors watch your heartbeat the whole time.
+
+13
+00:00:36,146 --> 00:00:38,516
+Outside, the street takes your bicycle.
+
+14
+00:00:39,078 --> 00:00:43,548
+Eleven meters under the ground, a robot finds a free place for it.
+
+15
+00:00:43,578 --> 00:00:47,134
+And brings it back, in about thirteen seconds.
+
+16
+00:00:48,183 --> 00:00:50,311
+Your train has no driver.
+
+17
+00:00:50,341 --> 00:00:52,362
+And that is not even new.
+
+18
+00:00:52,392 --> 00:00:56,924
+This line in Tokyo has been running alone, since nineteen ninety-five.
+
+19
+00:00:57,975 --> 00:01:00,839
+For lunch, a cat brings your food.
+
+20
+00:01:00,869 --> 00:01:04,667
+One restaurant group put three thousand of these robots to work.
+
+21
+00:01:05,417 --> 00:01:08,867
+At the sushi belt, cameras count your plates.
+
+22
+00:01:08,897 --> 00:01:13,005
+And an AI notices, if someone takes the food, and puts it back.
+
+23
+00:01:14,155 --> 00:01:16,378
+And who builds all these robots?
+
+24
+00:01:17,019 --> 00:01:17,941
+Robots.
+
+25
+00:01:18,891 --> 00:01:22,792
+At the foot of Mount Fuji, machines build new machines.
+
+26
+00:01:22,822 --> 00:01:25,603
+For up to thirty days, without a human.
+
+27
+00:01:25,634 --> 00:01:27,145
+Nobody needs the light.
+
+28
+00:01:28,394 --> 00:01:30,338
+Even science works alone now.
+
+29
+00:01:30,903 --> 00:01:34,885
+In Tokyo, an AI has the idea, writes the code,
+
+30
+00:01:34,915 --> 00:01:37,458
+runs the experiment, and writes the paper.
+
+31
+00:01:38,037 --> 00:01:42,142
+One of its papers passed the review, at a scientific workshop.
+
+32
+00:01:43,191 --> 00:01:47,289
+And at night, in the nursing home, the mattress keeps watch.
+
+33
+00:01:47,319 --> 00:01:50,605
+It knows who sleeps, who wakes up, and who gets out of bed.
+
+34
+00:01:52,013 --> 00:01:53,719
+So where did all the people go?
+
+35
+00:01:54,518 --> 00:01:55,724
+Some are missing.
+
+36
+00:01:55,754 --> 00:01:58,273
+Japan is getting older, and smaller.
+
+37
+00:01:59,022 --> 00:02:01,075
+Others are being replaced.
+
+38
+00:02:01,105 --> 00:02:04,063
+The bank Mizuho wants AI to take over the work
+
+39
+00:02:04,093 --> 00:02:07,948
+of five thousand office clerks, within ten years.
+
+40
+00:02:09,198 --> 00:02:12,287
+Everything is clean. Everything is on time.
+
+41
+00:02:12,317 --> 00:02:13,587
+Everything works.
+
+42
+00:02:14,638 --> 00:02:17,550
+But all day long, nobody said good morning.
