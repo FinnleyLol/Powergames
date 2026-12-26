@@ -29,18 +29,3 @@ export const field = {
   },
 };
 const NEW = new THREE.Color('#f0452e'), pe_c = new THREE.Color();
-
-// ================================================================ WORLD — exposure, column by column
-let WO; const RICH = new Set('840 124 826 250 276 380 724 620 528 056 040 756 372 208 578 752 246 352 300 203 703 705 233 428 440 442 470 196 392 410 158 702 036 554 376 191'.split(' ')), LOW = new Set('004 108 120 140 148 178 180 232 231 270 324 624 430 450 454 466 508 562 646 694 706 728 729 768 800 760 887 408 332 204 854 834 894 716 288 566 404 686 104 116 418 524 050'.split(' '));
-export const world = {
-  init() {
-    const s = studio(new THREE.Scene(), .75), cam = cam3(27, 1, 200); backdrop(s, '#e9eef3', '#d5dde6'); s.fog = new THREE.Fog('#dde4ec', 50, 120); sun(s, '#fff4e2', 2.6, [-16, 26, 12], 30, 2048); const fl = new THREE.Mesh(new THREE.PlaneGeometry(300, 200), mat('#dfe6ed', { roughness: .35, clearcoat: .3 })); fl.rotation.x = -PI / 2; fl.receiveShadow = true; s.add(fl);
-    const [m, x] = canvas(1440, 720), ids = {}; let n = 1; for (const f of A.geo.features) { const id = String(f.id).padStart(3, '0'), g = RICH.has(id) ? 3 : LOW.has(id) ? 1 : 2; if (id === '010') continue; x.fillStyle = `rgb(${g * 60},${n % 250},0)`; n++; x.beginPath(); eachRing(f, r => { const lo = r.map(q => q[0]); if (Math.max(...lo) - Math.min(...lo) > 300) return; r.forEach(([a, b], i) => i ? x.lineTo((a + 180) * 4, (90 - b) * 4) : x.moveTo((a + 180) * 4, (90 - b) * 4)); x.closePath(); }); x.fill('evenodd'); } const d = x.getImageData(0, 0, 1440, 720).data, K = []; let row = 0; for (let la = 76; la > -56; la -= 2.05, row++) for (let lo = -168; lo < 180; lo += 2.36) { const L = lo + (row & 1) * 1.18, i = (Math.round((90 - la) * 4) * 1440 + (Math.round((L + 180) * 4) % 1440)) * 4; if (d[i + 3] < 128) continue; const g = Math.round(d[i] / 60); K.push({ x: L * .115, z: -(la - 12) * .135, g, h: h1(K.length * 3 + 1), o: h1(K.length + 77) }); }
-    const geo = new THREE.CylinderGeometry(.118, .118, 1, 6); geo.translate(0, .5, 0); const im = new THREE.InstancedMesh(geo, mat('#ffffff', { roughness: .38, clearcoat: .35 }), K.length); im.castShadow = im.receiveShadow = true; im.frustumCulled = false; s.add(im); WO = { s, cam, im, K };
-  },
-  draw(c, t, L, o) {
-    const { s, cam, im, K } = WO, e1 = C('e1', 'forty') - .3, e2 = C('e2', 'rich') - .15, r2 = P(t, e2, e2 + 1.6, E.io2); K.forEach((k, i) => { const share = [0, .26, .4, .6][k.g], on = k.h < share, ph = e1 - 1.3 + (k.x + 20) / 40 * 1.9 + k.o * .35, u = on ? P(t, ph, ph + .9, E.back) : 0, rise = k.g === 3 ? 1 + 1.15 * r2 : 1 - .72 * r2, idle = .1 + .03 * Math.sin(k.x * 1.3 + k.z + t * 1.4), h = idle + u * (.62 + .85 * k.o) * rise; ico(im, i, k.x, 0, k.z, [1, h, 1]); im.setColorAt(i, col3('#f6f8fa', '#f0452e', clamp(u) * (k.g === 3 ? 1 : 1 - .72 * r2))); }); im.instanceMatrix.needsUpdate = im.instanceColor.needsUpdate = true;
-    const f = fly(cam, [[45, -5, 15, 25, -2.5, 0, -1.2], [e1 + .6, -1.5, 19, 30, 0, 0, -1.6, E.sine], [e2 + .1, 1.2, 18.4, 29.5, .6, 0, -1.8, E.sine], [58.8, -.6, 13.4, 24.5, .2, .4, -4.2, E.io2]], t, .06); cine(c, s, cam, { focus: f, ap: 1.7, mx: 20, ex: 1.0 }); const u1 = P(t, e1 + .2, e1 + .9); num(c, 76, 158, Math.round(lerp(0, 40, P(t, e1 - .6, e1 + 1.2, E.out)) + 20 * r2) + ' %', r2 > .5 ? 'of jobs in rich countries' : 'of jobs worldwide are exposed to AI', '#1d2a38', u1, { size: 116 }); src(c, 'IMF, 2024 · columns placed at random within each country group', '#1d2a38', u1); Object.assign(o, CL, { th: .97, bloom: .1, vig: .14, vigC: [.3, .36, .44] });
-  },
-};
-

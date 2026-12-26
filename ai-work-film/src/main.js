@@ -4,7 +4,8 @@ import { A, load } from './assets.js';
 import * as S1 from './scenes1.js';
 import * as S2 from './scenes2.js';
 import * as S3 from './scenes3.js';
-const S = { ...S1, ...S2, ...S3 };
+import * as S4 from './scenes2d.js';
+const S = { ...S1, ...S2, ...S3, ...S4 };
 export const FPS = 30;
 let EDIT = []; // [scene, start, transition, length, kind] from build/cuts.json
 const out = document.getElementById('out'), lens = new Lens(out); const [fA, cA] = canvas(), [fB, cB] = canvas(), [fT, cT] = canvas(), [acc, cX] = canvas(); let TL;
