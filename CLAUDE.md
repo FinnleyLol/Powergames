@@ -17,4 +17,8 @@
 - Calm pace: one shot holds a whole thought. Do not make every word its own scene.
 - About 60 % varied motion graphics and 3D, about 40 % cinematic 2D/2.5D editorial design (lit cloth, glowing frames, hand-drawn arrows, camera with depth). Reference pictures show the style only, never copy them.
 - Change setting, palette and idea often.
+- **Concrete, not abstract (after `ai-work-film/`).** Show what the sentence is about, at the moment it is spoken: real places, people at work, machines, screens, products, documents, maps. If the text says "call center agents", show a call center; "translates" shows a text being translated; "young workers" shows young people applying for a job. Test for every shot: with the sound off, can a viewer tell what the sentence says?
+- No stand-in metaphors (threads, ropes, balls, cloth, pawn figures) in place of the subject. A metaphor is fine only as a short accent next to the real thing.
+- Before building, write a shot list that pairs every sentence with what is literally seen.
+- Mix flat 2D and 3D in every film.
 - Only public-domain or self-made media. List every source in the film's README.
