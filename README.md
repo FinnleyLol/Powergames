@@ -30,6 +30,8 @@ Die Videos liegen jeweils im Ordner `output/`. Die Wortlisten stehen in den READ
 
 [The night shift](ai-japan-film/): Doku-Essay auf Englisch über KI im Alltag eines japanischen Convenience-Stores, 16:9, 2:36 min, Icon-Diagramme, 3D-Infografiken und Kinolicht.
 
+[Nobody said good morning](ai-japan-day-film/): Doku-Essay auf Englisch über einen Tag in Japan, an dem nur Maschinen helfen, 16:9, 2:24 min.
+
 ## Technik
 
 - `lernvideo/engine.py`: gemeinsame Engine mit Stimmen (Piper TTS), optionalem Aussprache-Check (Whisper), Grafik, Szenen und Rendern (ffmpeg)
