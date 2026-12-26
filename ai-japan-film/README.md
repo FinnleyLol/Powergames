@@ -50,6 +50,11 @@ I = icon diagram, D = 3D infographic or tactile, C = cinematic 3D
 
 Schematic or invented for the picture: the position of the icons on the map, which stores turn red, the order numbers on the tablet, the rain example, the shop itself (no real brand is shown), the number of people in the hall and which uniforms are filled.
 
+## Video description
+
+> Sources: Japan Franchise Association, Recruit Works Institute (2023), Telexistence / NVIDIA, The Robot Report, Rest of World (2025), Seven & i Holdings, Lawson.
+> The store is fictional. Map positions, order numbers and the rain scene are examples.
+
 ## Media and licences
 
 No stock footage, no photos, no logos. Pictures, music and sounds are made in code.

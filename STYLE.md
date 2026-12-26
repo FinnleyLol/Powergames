@@ -21,7 +21,7 @@ Cannot be read from stills: cutting rhythm, camera moves, transitions, sound.
 7. **Tactile 2D**: black paper with texture, torn clippings, graph paper, pins and red string, marker strokes, halftone.
 8. **Flat 2D**: one full colour (deep red, green, yellow) with solid black or white pictograms.
 9. **Infographics are built from the thing they count** or stay extremely plain: two bars, one map, one line, one number.
-10. **Type**: few words. Bold grotesque for numbers, typewriter for names and dates, yellow marker on headlines. Tiny source in a dark box at the bottom left.
+10. **Type**: few words. Bold grotesque for numbers, typewriter for names and dates, yellow marker on headlines. No source lines in the picture (owner's rule): they go into the video description.
 
 ## Icon diagrams (very important to the owner)
 

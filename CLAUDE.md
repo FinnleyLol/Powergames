@@ -9,7 +9,8 @@
 
 - **No film grain** in any video. `Lens.render` in `src/engine.js` switches it off for every shot. Keep it that way when you copy the engine.
 
-- **Very little text on screen.** The visuals tell the story: professional 2D/3D infographic motion design. Only the few numbers and labels a chart needs, plus a small source line. No headlines or words popping up along with the narration.
+- **Very little text on screen.** The visuals tell the story: professional 2D/3D infographic motion design. Only the few numbers and labels a chart needs. No headlines or words popping up along with the narration.
+- **No source lines in the picture.** No small source, "example" or "schematic" texts on screen. Sources, and what is only an example, go into a ready-to-paste video description (post it in the chat) and into the README.
 - After delivering a film, post the narration script as text in the chat too.
 
 ## Essay films (`ai-essay-film/`, `ai-bills-film/`): the owner's feedback
