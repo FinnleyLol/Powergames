@@ -1,0 +1,407 @@
+1
+00:00:02,629 --> 00:00:09,899
+Long before ChatGPT, Claude or even the internet existed, scientists and mathematicians were
+
+2
+00:00:09,929 --> 00:00:16,096
+already exploring the possibility of creating machines capable of thinking for themselves.
+
+3
+00:00:16,946 --> 00:00:22,739
+The foundations of artificial intelligence can be traced back to the 17th century,
+
+4
+00:00:22,769 --> 00:00:30,915
+when mathematicians and philosophers began exploring whether human reasoning could be reduced to mathematical rules.
+
+5
+00:00:31,670 --> 00:00:39,490
+In 1642, Blaise Pascal developed a mechanical calculator capable of performing arithmetic,
+
+6
+00:00:39,520 --> 00:00:44,314
+demonstrating that machines could automate certain intellectual tasks.
+
+7
+00:00:45,093 --> 00:00:50,701
+Then, in the 19th century, Charles Babbage designed the Analytical Engine,
+
+8
+00:00:50,731 --> 00:00:53,897
+an early concept for a programmable computer.
+
+9
+00:00:54,247 --> 00:00:57,460
+Ada Lovelace recognized that such a machine could
+
+10
+00:00:57,490 --> 00:01:01,379
+potentially do much more than simply calculate numbers.
+
+11
+00:01:01,630 --> 00:01:05,662
+Her work helped establish the foundations of computer programming.
+
+12
+00:01:06,311 --> 00:01:10,112
+However, the true scientific foundations of artificial
+
+13
+00:01:10,143 --> 00:01:14,157
+intelligence began to emerge during the 20th century.
+
+14
+00:01:14,807 --> 00:01:21,135
+In 1943, Warren McCulloch and Walter Pitts developed a mathematical model
+
+15
+00:01:21,165 --> 00:01:27,746
+of an artificial neuron, inspired by the way neurons function inside the human brain.
+
+16
+00:01:27,996 --> 00:01:32,756
+This became one of the earliest foundations of modern neural networks.
+
+17
+00:01:33,516 --> 00:01:37,411
+Then came Alan Turing, a British mathematician who
+
+18
+00:01:37,441 --> 00:01:40,199
+would change the history of computing forever.
+
+19
+00:01:40,756 --> 00:01:46,787
+In 1950, Turing published a paper titled Computing Machinery and Intelligence,
+
+20
+00:01:46,817 --> 00:01:51,325
+in which he asked a revolutionary question: Can machines think?
+
+21
+00:01:52,275 --> 00:01:58,564
+He proposed an experiment, later known as the Turing Test, to determine whether a machine could
+
+22
+00:01:58,594 --> 00:02:05,228
+communicate so convincingly that a human could not reliably distinguish it from another person.
+
+23
+00:02:05,879 --> 00:02:08,540
+At the time, computers were enormous,
+
+24
+00:02:08,570 --> 00:02:12,867
+expensive machines with extremely limited capabilities.
+
+25
+00:02:13,016 --> 00:02:16,257
+Yet Turing was already imagining a future where
+
+26
+00:02:16,287 --> 00:02:19,265
+machines could imitate human intelligence.
+
+27
+00:02:20,115 --> 00:02:23,153
+The official birth of artificial intelligence
+
+28
+00:02:23,183 --> 00:02:28,018
+as a scientific field came in the summer of 1956.
+
+29
+00:02:28,367 --> 00:02:32,975
+At Dartmouth College in the United States, a group of scientists gathered
+
+30
+00:02:33,006 --> 00:02:37,337
+to explore the possibility of creating intelligent machines.
+
+31
+00:02:37,593 --> 00:02:41,051
+Among them were John McCarthy, Marvin Minsky,
+
+32
+00:02:41,081 --> 00:02:43,575
+Claude Shannon and Nathaniel Rochester.
+
+33
+00:02:44,068 --> 00:02:47,236
+John McCarthy had introduced the term artificial
+
+34
+00:02:47,266 --> 00:02:50,537
+intelligence in the proposal for this conference.
+
+35
+00:02:51,292 --> 00:02:56,562
+Around the same time, Allen Newell, Herbert Simon and Cliff Shaw developed
+
+36
+00:02:56,592 --> 00:03:01,921
+the Logic Theorist, a program capable of proving mathematical theorems.
+
+37
+00:03:02,072 --> 00:03:04,907
+It is widely considered one of the first
+
+38
+00:03:04,937 --> 00:03:07,838
+artificial intelligence programs in history.
+
+39
+00:03:08,426 --> 00:03:11,659
+Scientists were extremely optimistic.
+
+40
+00:03:11,689 --> 00:03:14,072
+Some believed that machines would achieve
+
+41
+00:03:14,102 --> 00:03:17,466
+human-level intelligence within just a few decades.
+
+42
+00:03:18,216 --> 00:03:23,168
+In 1957, Frank Rosenblatt developed the Perceptron,
+
+43
+00:03:23,198 --> 00:03:29,135
+an early artificial neural network capable of learning to recognize simple patterns.
+
+44
+00:03:29,913 --> 00:03:36,709
+Then, in 1966, computer scientist Joseph Weizenbaum created ELIZA,
+
+45
+00:03:36,739 --> 00:03:38,633
+one of the earliest chatbots.
+
+46
+00:03:38,883 --> 00:03:44,705
+ELIZA simulated conversations with humans by recognizing keywords
+
+47
+00:03:44,735 --> 00:03:49,002
+and generating responses based on predefined rules.
+
+48
+00:03:49,352 --> 00:03:55,603
+Despite its simplicity, some users felt that ELIZA genuinely understood them,
+
+49
+00:03:55,633 --> 00:03:59,608
+even though it had no real understanding of their conversations.
+
+50
+00:04:00,358 --> 00:04:07,159
+In the late 1960s and early 1970s, researchers also developed Shakey,
+
+51
+00:04:07,189 --> 00:04:13,768
+one of the first mobile robots capable of reasoning about its surroundings and planning its actions.
+
+52
+00:04:14,617 --> 00:04:19,572
+But artificial intelligence was about to face its first major crisis.
+
+53
+00:04:20,223 --> 00:04:23,543
+Researchers had made enormous promises,
+
+54
+00:04:23,572 --> 00:04:27,130
+but computers were simply not powerful enough to deliver them.
+
+55
+00:04:27,387 --> 00:04:32,695
+AI systems struggled with problems that humans found relatively easy,
+
+56
+00:04:32,725 --> 00:04:39,858
+such as recognizing objects, understanding language and navigating unfamiliar environments.
+
+57
+00:04:40,509 --> 00:04:44,005
+During the 1970s, governments and investors
+
+58
+00:04:44,035 --> 00:04:48,303
+began reducing funding for artificial intelligence research.
+
+59
+00:04:48,853 --> 00:04:51,677
+This period became known as the AI Winter.
+
+60
+00:04:52,934 --> 00:04:57,054
+In the 1980s, artificial intelligence experienced
+
+61
+00:04:57,084 --> 00:05:00,423
+a revival with the rise of expert systems.
+
+62
+00:05:00,677 --> 00:05:04,972
+These programs used large collections of rules to imitate
+
+63
+00:05:05,002 --> 00:05:08,319
+the decision-making abilities of human specialists.
+
+64
+00:05:08,769 --> 00:05:13,773
+Businesses began investing millions of dollars into AI technology,
+
+65
+00:05:13,802 --> 00:05:17,259
+hoping to automate complex professional tasks.
+
+66
+00:05:17,915 --> 00:05:21,949
+However, expert systems were expensive to maintain,
+
+67
+00:05:21,978 --> 00:05:25,126
+difficult to update and limited in their abilities.
+
+68
+00:05:25,476 --> 00:05:30,387
+By the late 1980s, enthusiasm began to collapse again,
+
+69
+00:05:30,416 --> 00:05:32,710
+leading to a second AI Winter.
+
+70
+00:05:33,661 --> 00:05:37,195
+For many people, artificial intelligence seemed like a
+
+71
+00:05:37,225 --> 00:05:40,878
+technological dream that would never become reality.
+
+72
+00:05:41,528 --> 00:05:43,657
+But researchers continued working.
+
+73
+00:05:44,608 --> 00:05:49,986
+In 1997, IBM's Deep Blue made history by defeating reigning
+
+74
+00:05:50,016 --> 00:05:54,424
+world chess champion Garry Kasparov in a six-game match.
+
+75
+00:05:54,774 --> 00:05:56,602
+A computer had defeated one
+
+76
+00:05:56,632 --> 00:05:59,020
+of the greatest chess players in the world.
+
+77
+00:05:59,478 --> 00:06:03,185
+Although Deep Blue was designed specifically for chess,
+
+78
+00:06:03,214 --> 00:06:09,633
+its victory demonstrated that machines could outperform humans in certain intellectual tasks.
+
+79
+00:06:10,389 --> 00:06:15,384
+During the 2000s, computers became significantly more powerful,
+
+80
+00:06:15,413 --> 00:06:22,188
+the internet provided enormous amounts of data, and machine learning techniques continued to improve.
+
+81
+00:06:22,639 --> 00:06:26,593
+Instead of programming computers with every possible rule,
+
+82
+00:06:26,622 --> 00:06:31,876
+researchers increasingly focused on teaching machines to learn from examples.
+
+83
+00:06:32,663 --> 00:06:36,721
+Then, in 2012, a major breakthrough changed everything.
+
+84
+00:06:37,177 --> 00:06:41,847
+A neural network called AlexNet achieved remarkable results
+
+85
+00:06:41,877 --> 00:06:45,137
+in an international image recognition competition.
+
+86
+00:06:45,387 --> 00:06:49,259
+It demonstrated the enormous potential of deep learning,
+
+87
+00:06:49,288 --> 00:06:56,041
+a technique that uses multiple layers of artificial neurons to recognize complex patterns.
+
+88
+00:06:56,591 --> 00:07:00,047
+Technology companies began investing heavily
+
+89
+00:07:00,076 --> 00:07:02,133
+in artificial intelligence.
+
+90
+00:07:02,795 --> 00:07:05,674
+In 2015, OpenAI was founded.
+
+91
+00:07:06,041 --> 00:07:13,524
+One year later, Google DeepMind's AlphaGo defeated Lee Sedol, one of the world's greatest Go players,
+
+92
+00:07:13,553 --> 00:07:17,735
+achieving something many experts had believed was still years away.
+
+93
+00:07:18,500 --> 00:07:25,721
+Then, in 2017, researchers at Google published a paper titled Attention Is All You Need,
+
+94
+00:07:25,750 --> 00:07:30,283
+introducing a new neural network architecture called the Transformer.
+
+95
+00:07:30,637 --> 00:07:34,333
+This invention would become the foundation of many
+
+96
+00:07:34,362 --> 00:07:37,259
+of the most powerful language models in the world.
+
+97
+00:07:38,009 --> 00:07:42,450
+In 2018, OpenAI introduced GPT-1,
+
+98
+00:07:42,480 --> 00:07:48,085
+followed by GPT-2 in 2019 and GPT-3 in 2020.
+
+99
+00:07:48,742 --> 00:07:54,937
+In 2021, Anthropic was founded by former OpenAI employees,
+
+100
+00:07:54,966 --> 00:08:00,127
+focusing on the development of advanced and reliable artificial intelligence.
+
+101
+00:08:00,877 --> 00:08:07,603
+And finally, on November 30, 2022, OpenAI launched ChatGPT,
+
+102
+00:08:07,632 --> 00:08:11,449
+bringing generative artificial intelligence into the mainstream.
