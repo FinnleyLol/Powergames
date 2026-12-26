@@ -32,6 +32,8 @@ Die Videos liegen jeweils im Ordner `output/`. Die Wortlisten stehen in den READ
 
 [Nobody said good morning](ai-japan-day-film/): Doku-Essay auf Englisch über einen Tag in Japan, an dem nur Maschinen helfen, 16:9, 2:24 min.
 
+[One light, then the next](ai-office-film/): Doku-Essay auf Englisch über die Gefahren von KI für Bürojobs weltweit, 16:9, 2:41 min.
+
 ## Technik
 
 - `lernvideo/engine.py`: gemeinsame Engine mit Stimmen (Piper TTS), optionalem Aussprache-Check (Whisper), Grafik, Szenen und Rendern (ffmpeg)
