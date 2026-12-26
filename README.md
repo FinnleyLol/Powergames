@@ -28,6 +28,8 @@ Die Videos liegen jeweils im Ordner `output/`. Die Wortlisten stehen in den READ
 
 [AI and work](ai-work-film/): Doku-Essay auf Englisch über KI und Arbeitsplätze, 16:9, 2:52 min, Icon-Diagramme, 3D-Infografiken und Kinolicht, fast ohne Text im Bild.
 
+[The night shift](ai-japan-film/): Doku-Essay auf Englisch über KI im Alltag eines japanischen Convenience-Stores, 16:9, 2:36 min, Icon-Diagramme, 3D-Infografiken und Kinolicht.
+
 ## Technik
 
 - `lernvideo/engine.py`: gemeinsame Engine mit Stimmen (Piper TTS), optionalem Aussprache-Check (Whisper), Grafik, Szenen und Rendern (ffmpeg)
