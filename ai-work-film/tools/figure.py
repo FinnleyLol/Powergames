@@ -85,7 +85,7 @@ def figure(name, tg, pose, wear=(), hair=None, extra=None, goals=None, blank=Fal
     global FLOOR
     V = body(tg); P = joints(V); ps = dict(POSES[pose]) if isinstance(pose, str) else dict(pose)
     for b, q in (extra or {}).items(): ps[b] = mul(q, ps.get(b, np.array([0, 0, 0, 1.])))
-    ps = untwist(P, ps)
+    if pose != 'akimbo01': ps = untwist(P, ps)   # hands on hips need their twist
     if goals: G, T = skin(P, ps); FLOOR = deform(V, SI, SW, P, G, T)[np.unique(BQ[BM == MN.index('body')])][:, 1].min(); ps = reach(P, ps, goals)
     V0 = V; V = faceless(V) if blank else V
     G, T = skin(P, ps); X = deform(V, SI, SW, P, G, T); hide = np.zeros(len(V), bool); parts = []
