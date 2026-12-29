@@ -22,3 +22,5 @@ for p in P: # one or two short sentences per subtitle, long ones break at a comm
 open('output/channel_trailer.srt','w').write('\n'.join(f"{i+1}\n{f(a)} --> {f(b)}\n{x}\n" for i,(a,b,x) in enumerate(o)))
 P
 wait
+# the same film with the voice alone
+ffmpeg -nostdin -y -loglevel error -i output/channel_trailer_1080p.mp4 -i output/voice_without_gaps.wav -map 0:v -map 1:a -c:v copy -af "apad=whole_dur=89" -ac 2 -c:a aac -b:a 256k -t 89 -movflags +faststart output/channel_trailer_1080p_voice_only.mp4

@@ -5,6 +5,7 @@
 | | |
 |---|---|
 | `output/channel_trailer_1080p.mp4` | the film |
+| `output/channel_trailer_1080p_voice_only.mp4` | the film with the voice alone, no music, no effects |
 | `output/channel_trailer.srt` | subtitles |
 | `output/voice_without_gaps.wav` | the voice alone: repaired, pauses cut |
 | `output/channel_trailer_voice_and_effects_no_music.m4a` | soundtrack without music |
