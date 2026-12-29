@@ -1,0 +1,9 @@
+export const A = { img: {}, geo: {} }; let TL;
+/** start time of a phrase, or of a word in it; word#2 = second occurrence */
+export function C(id, word) { const p = TL.phrases.find(q => q.id === id); if (!p) throw new Error('phrase ' + id); if (!word) return p.t0; const [w0, n] = word.split('#'); const w = p.words.filter(q => q[0].toLowerCase().startsWith(w0.toLowerCase()))[(+n || 1) - 1]; if (!w) throw new Error(`word ${word} in ${id}`); return w[1]; }
+export const CE = id => TL.phrases.find(q => q.id === id).t1;
+export function eachRing(g, f) { const t = g.geometry; (t.type === 'Polygon' ? [t.coordinates] : t.coordinates).forEach(p => p.forEach(f)); }
+export async function load() {
+  const base = new URL('../', import.meta.url), j = async p => (await fetch(new URL(p, base))).json(); TL = await j('build/timeline.json'); C.dur = TL.duration; A.cuts = await j('build/cuts.json');
+  const ff = [['Archivo', 'Archivo.ttf', { weight: '100 900', stretch: '62% 125%' }], ['ISerif', 'InstrumentSerif.ttf', {}], ['ISerif', 'InstrumentSerif-Italic.ttf', { style: 'italic' }], ['JBMono', 'JetBrainsMono.ttf', { weight: '100 800' }]]; for (const [n, f, d] of ff) document.fonts.add(await new FontFace(n, `url(${new URL('assets/fonts/' + f, base)})`, d).load()); return TL;
+}
