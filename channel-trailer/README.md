@@ -11,7 +11,7 @@
 
 ## The voice
 
-`cut_voice.py`: the recording was 102.1 s long and overdriven (about 29,000 flattened samples). The peaks were rebuilt first. Then every pause was shortened to 0.07 s inside a thought and 0.26 s where a new thought starts, plus a short fade. One false start ("If you are interested in what's coming to...") was dropped, because the sentence follows again in full. Result: 85 s.
+`cut_voice.py`: the recording was 102.1 s long and overdriven (about 29,000 flattened samples). The peaks were rebuilt first. Then every pause was shortened: about 0.2 s inside a thought, at most 0.4 s where a new thought starts, with a short fade at every cut. One false start ("If you are interested in what's coming to...") was dropped, because the sentence follows again in full. Result: 85 s.
 
 ## What you see
 
