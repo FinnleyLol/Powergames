@@ -11,7 +11,7 @@ import json
 f=lambda s:f"{int(s//3600):02}:{int(s//60%60):02}:{int(s%60):02},{int(s%1*1000):03}"
 P=json.load(open('build/timeline.json'))['phrases']; o=[]
 for p in P: # one or two short sentences per subtitle, long ones break at a comma or before a small word
-    w=[x for x in p['words'] if any(q.isalnum() for q in x[0])]; t=p['text'].split(); assert len(t)==len(w),p['id']; L=lambda a,b: len(' '.join(t[a:b])); S=[0]+[k+1 for k,x in enumerate(t) if x[-1] in '.?']; Q=[]
+    w=[x for x in p['words'] if any(q.isalnum() for q in x[0])]; t=p['text'].split(); assert len(t)==len(w),p['id']; L=lambda a,b: len(' '.join(t[a:b])); S=sorted({0,len(t),*[k+1 for k,x in enumerate(t) if x[-1] in '.?!']}); Q=[]
     for a,b in zip(S,S[1:]):
         if L(a,b)>70:
             k=min(range(a+3,b-2),key=lambda k:abs(L(a,k)-L(a,b)/2)-(18 if t[k-1][-1]==',' else 0)-(9 if t[k] in('and','to','of','the','from','in','with','on','is','began','when','as','how') and t[k-1] not in('to','of','the','in','on','and') else 0)); Q+=[(a,k),(k,b)]
