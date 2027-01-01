@@ -1,5 +1,7 @@
 # The look: what Simplicissimus and fern do
 
+**Owner's rule since January 2027: no 3D puppets.** Everything below about faceless figures, clay extras and close-ups of people is out of use. Tell the story with objects, screens, products, type, charts and icons.
+
 **Read "The look today" first.** It comes from the third and largest study and overrules the older parts below where they differ.
 
 ## The look today (third study, December 2026)
